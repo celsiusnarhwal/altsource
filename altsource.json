@@ -215,9 +215,9 @@
           "version": "21.47.6",
           "date": "2026-11-23T05:44:08Z",
           "localizedDescription": "Bug fixes and improvements.",
-          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.1.9/YTKACE_1.1.9_YouTube_21.47.6.ipa",
-          "size": 143414110,
-          "sha256": "360497d360b2a94ac44a43c188c655462e5a3b4e1cd4e484840518b31a80c021",
+          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.2.0/YTKACE_1.2.0_YouTube_21.47.6.ipa",
+          "size": 143520669,
+          "sha256": "73e6de5a8066cc1b4171e754dfb4cefb8e8b10bf554171943c45e820ae97a75d",
           "minOSVersion": "17.0"
         },
         {
@@ -267,33 +267,33 @@
         }
       ],
       "appPermissions": {
-        "entitlements": [
-          "com.apple.developer.coremedia.allow-alternate-video-decoder-selection",
-          "com.apple.developer.group-session",
-          "com.apple.developer.networking.wifi-info",
-          "com.apple.developer.storekit.request-data",
-          "com.apple.developer.device-information.user-assigned-device-name",
-          "com.apple.developer.networking.multicast",
-          "keychain-access-groups",
-          "aps-environment",
-          "com.apple.developer.usernotifications.time-sensitive",
-          "com.apple.developer.siri",
-          "com.apple.developer.declared-age-range",
-          "com.apple.developer.associated-domains",
-          "com.apple.developer.usernotifications.communication",
-          "com.apple.security.application-groups"
-        ],
         "privacy": {
           "NSAppleMusicUsageDescription": "This lets you add your own audio files to your videos.",
-          "NSBluetoothPeripheralUsageDescription": "YouTube needs bluetooth access to scan for nearby Cast devices.",
           "NSCameraUsageDescription": "This lets you create videos using the app.",
+          "NSContactsUsageDescription": "Your contacts will be sent to YouTube servers to help you find friends to share videos with.",
           "NSPhotoLibraryUsageDescription": "This lets you upload media you've already created.",
+          "NSBluetoothPeripheralUsageDescription": "YouTube needs bluetooth access to scan for nearby Cast devices.",
           "NSLocationWhenInUseUsageDescription": "This enables local content discovery, improved recommendations, and enhanced search results.",
           "NSLocalNetworkUsageDescription": "Access to your network allows YouTube to discover and connect to devices such as your TV.",
-          "NSUserTrackingUsageDescription": "To personalize ads and provide ad measurement, YouTube will link activity from this app with activity from non-Google apps and websites.",
-          "NSContactsUsageDescription": "Your contacts will be sent to YouTube servers to help you find friends to share videos with.",
-          "NSMicrophoneUsageDescription": "This lets you include audio with your videos and search using your voice."
-        }
+          "NSMicrophoneUsageDescription": "This lets you include audio with your videos and search using your voice.",
+          "NSUserTrackingUsageDescription": "To personalize ads and provide ad measurement, YouTube will link activity from this app with activity from non-Google apps and websites."
+        },
+        "entitlements": [
+          "com.apple.developer.group-session",
+          "com.apple.developer.siri",
+          "com.apple.developer.declared-age-range",
+          "com.apple.developer.usernotifications.communication",
+          "com.apple.developer.usernotifications.time-sensitive",
+          "com.apple.developer.device-information.user-assigned-device-name",
+          "com.apple.developer.associated-domains",
+          "com.apple.developer.networking.wifi-info",
+          "com.apple.developer.coremedia.allow-alternate-video-decoder-selection",
+          "com.apple.developer.storekit.request-data",
+          "com.apple.security.application-groups",
+          "aps-environment",
+          "keychain-access-groups",
+          "com.apple.developer.networking.multicast"
+        ]
       }
     }
   ]
