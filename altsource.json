@@ -126,85 +126,85 @@
       "developerName": "Google and YTKACE contributors",
       "subtitle": "A free and open-source YouTube enhancer",
       "localizedDescription": "YTKACE is an enhancement mod for YouTube. For more information, visit YTKACE's repository: https://github.com/itzzace/ytkace",
-      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3c/40/e9/3c40e960-3fc8-beba-ad9a-b71ac5c9e59d/logo_youtube_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/100x100bb.jpg",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6c/4b/03/6c4b03a5-e5ed-bc74-e71f-e9f2bb3ec97b/logo_youtube_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/100x100bb.jpg",
       "tintColor": "#FF0033",
       "category": "photo-video",
       "screenshots": {
         "iphone": [
           {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a7/fb/50/a7fb5032-2323-ea24-7617-9191b01a0b51/f1192f1f-430d-469a-b032-cdf77b8b04c7_iOS-5.5-in_1.jpg/392x696bb.jpg",
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/82/83/4d/82834dd1-c65c-617e-6d9d-4301136c9d01/f8e9777b-ffa7-4739-a350-95f6f0f21327_iOS-5.5-in_1.jpg/392x696bb.jpg",
             "width": 392,
             "height": 696
           },
           {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/be/6a/24/be6a2427-86d7-a616-cf13-5c59f0633cd2/868afd15-b2e4-4923-b0f8-c5599327a3d7_iOS-5.5-in_2.jpg/392x696bb.jpg",
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/73/cf/6d/73cf6de5-d013-ff24-d69f-e79025e62d44/e232a521-9c49-41e1-b639-49b2e019b4ba_iOS-5.5-in_2.jpg/392x696bb.jpg",
             "width": 392,
             "height": 696
           },
           {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5f/3b/85/5f3b8583-f9e3-ccd7-6354-ccc1749ece0e/2930dbc3-4228-403b-b46d-e0066516ab6a_iOS-5.5-in_3.jpg/392x696bb.jpg",
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dc/60/e1/dc60e1a0-9a75-ced0-0f11-19cfaa7e71eb/86a82c25-4511-419d-8c83-8a401ce966b8_iOS-5.5-in_3.jpg/392x696bb.jpg",
             "width": 392,
             "height": 696
           },
           {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f9/f4/cf/f9f4cf8d-0d02-42bc-87e8-8be2420f104b/45519fca-0e0b-466e-9ed6-9a43232a0bf8_iOS-5.5-in_4.jpg/392x696bb.jpg",
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a2/b1/f7/a2b1f71b-9124-6013-8e63-5d8cfe837b0e/f55d6b1f-0579-451d-b2e7-1422c3f26e16_iOS-5.5-in_4.jpg/392x696bb.jpg",
             "width": 392,
             "height": 696
           },
           {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ea/1b/bb/ea1bbbf3-1351-252a-6078-7909ade936fa/bace9abd-71f3-4700-8adf-cedcba275a67_iOS-5.5-in_5.jpg/392x696bb.jpg",
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c3/ad/1a/c3ad1a2d-c618-9f75-0f71-7267e981f9fb/cf2a4c2c-6ad7-4dd6-87a6-059e09162309_iOS-5.5-in_5.jpg/392x696bb.jpg",
             "width": 392,
             "height": 696
           }
         ],
         "ipad": [
           {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/20/d0/dd/20d0ddd2-7cd2-6f3d-f052-be8135d25ae3/874e4458-7af3-45b9-8cd2-bf7ff6d03817_2048x2732bb__U00281_U0029.png/576x768bb.png",
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/09/bb/f4/09bbf4c5-e05e-4a3d-6531-20ba05e0d4e1/df299cce-3d7b-4614-b9d5-48b38a954fff_iOS-iPad-Pro_2ndgen_1.jpg/576x768bb.jpg",
             "width": 576,
             "height": 768
           },
           {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/de/32/a3/de32a320-ec43-8954-b7ec-dc42abee401c/mzl.soxnenam.jpg/576x768bb.jpg",
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/15/55/e1/1555e1a7-82ae-4022-6be3-4b334797c4b8/3d5131a5-478f-4e05-9f17-6c44048a84bb_iOS-iPad-Pro_2ndgen_2.jpg/576x768bb.jpg",
             "width": 576,
             "height": 768
           },
           {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9b/23/ed/9b23ed87-8fd9-4b5f-19e9-ce68de79676e/mzl.odjiekca.jpg/576x768bb.jpg",
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/aa/26/e3/aa26e330-ba48-e40d-7561-1290f6f6f072/0e03d8af-bb96-4a2c-b2b3-fdc757c8903f_iOS-iPad-Pro_2ndgen_3.jpg/576x768bb.jpg",
             "width": 576,
             "height": 768
           },
           {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/01/a2/4a/01a24aec-0b8f-aadf-e125-18d0650f8243/mzl.xgpxsdbq.jpg/576x768bb.jpg",
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ec/12/40/ec124006-19d1-3658-dcd2-7252a62c3aa6/6e6450c1-c77c-46c1-a581-2addfa4c7bbf_iOS-iPad-Pro_2ndgen_4.jpg/576x768bb.jpg",
             "width": 576,
             "height": 768
           },
           {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bc/b9/b4/bcb9b4c2-0b32-b837-072f-8cf6a95fb932/mzl.monqskwz.jpg/576x768bb.jpg",
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/81/48/0b/81480b9e-a42a-403c-9030-4ae211a0d9fd/fd3d6798-b147-473f-a444-f41528e65e55_iOS-iPad-Pro_2ndgen_5.jpg/576x768bb.jpg",
             "width": 576,
             "height": 768
           },
           {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/53/c5/34/53c534ed-81b8-6476-5f93-30941e347c93/iOS-iPad-Pro_2ndgen_1.jpg/576x768bb.jpg",
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c0/0c/e8/c00ce8aa-c6ce-561d-ea2c-00ff7e79eeb4/0da2b99c-c383-4bf6-a9fc-cb66681394ea_iOS-iPad-Pro_3rdgen_1.jpg/576x768bb.jpg",
             "width": 576,
             "height": 768
           },
           {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9f/3f/03/9f3f0383-ed78-ab10-db88-89146745a399/iOS-iPad-Pro_2ndgen_2.jpg/576x768bb.jpg",
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/05/bc/29/05bc29ef-de85-9bb6-ab4c-98b34ae43afd/02574e18-8dec-4aef-8f4e-08563d5d2f6f_iOS-iPad-Pro_3rdgen_2.jpg/576x768bb.jpg",
             "width": 576,
             "height": 768
           },
           {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/98/f6/21/98f6219a-00f8-7f37-c876-dc74597f55a0/iOS-iPad-Pro_2ndgen_3.jpg/576x768bb.jpg",
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/27/96/ac/2796acef-2a36-9de8-9931-3dce1c73b395/0bd38db2-40cc-4eb4-8180-5719f2da81da_iOS-iPad-Pro_3rdgen_3.jpg/576x768bb.jpg",
             "width": 576,
             "height": 768
           },
           {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/6a/69/7d6a692c-6556-dc10-beb9-5fe21871fee2/iOS-iPad-Pro_2ndgen_4.jpg/576x768bb.jpg",
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c2/9a/88/c29a8806-61f5-e7c8-6e79-8b8bca61152e/fb3386de-c00e-47ae-a187-7e6d6cc4aa0a_iOS-iPad-Pro_3rdgen_4.jpg/576x768bb.jpg",
             "width": 576,
             "height": 768
           },
           {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d8/9e/3d/d89e3d38-35d3-fd4c-7992-5c3e245578c9/iOS-iPad-Pro_2ndgen_5.jpg/576x768bb.jpg",
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ee/4d/58/ee4d5849-c5ac-5c4d-b9db-fe68a7d2b31e/483357ab-2694-4dc2-9951-ac36ae7d21e5_iOS-iPad-Pro_3rdgen_5.jpg/576x768bb.jpg",
             "width": 576,
             "height": 768
           }
@@ -267,33 +267,33 @@
         }
       ],
       "appPermissions": {
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Access to your network allows YouTube to discover and connect to devices such as your TV.",
+          "NSMicrophoneUsageDescription": "This lets you include audio with your videos and search using your voice.",
+          "NSPhotoLibraryUsageDescription": "This lets you upload media you've already created.",
+          "NSLocationWhenInUseUsageDescription": "This enables local content discovery, improved recommendations, and enhanced search results.",
+          "NSContactsUsageDescription": "Your contacts will be sent to YouTube servers to help you find friends to share videos with.",
+          "NSAppleMusicUsageDescription": "This lets you add your own audio files to your videos.",
+          "NSCameraUsageDescription": "This lets you create videos using the app.",
+          "NSUserTrackingUsageDescription": "To personalize ads and provide ad measurement, YouTube will link activity from this app with activity from non-Google apps and websites.",
+          "NSBluetoothPeripheralUsageDescription": "YouTube needs bluetooth access to scan for nearby Cast devices."
+        },
         "entitlements": [
+          "com.apple.developer.associated-domains",
+          "com.apple.developer.networking.multicast",
+          "com.apple.developer.device-information.user-assigned-device-name",
+          "com.apple.developer.coremedia.allow-alternate-video-decoder-selection",
+          "aps-environment",
           "com.apple.developer.group-session",
-          "com.apple.developer.usernotifications.communication",
+          "com.apple.developer.usernotifications.time-sensitive",
           "com.apple.developer.declared-age-range",
+          "com.apple.developer.siri",
+          "com.apple.developer.usernotifications.communication",
           "com.apple.developer.storekit.request-data",
           "keychain-access-groups",
-          "com.apple.developer.coremedia.allow-alternate-video-decoder-selection",
-          "com.apple.developer.siri",
-          "aps-environment",
-          "com.apple.developer.networking.multicast",
           "com.apple.developer.networking.wifi-info",
-          "com.apple.security.application-groups",
-          "com.apple.developer.device-information.user-assigned-device-name",
-          "com.apple.developer.associated-domains",
-          "com.apple.developer.usernotifications.time-sensitive"
-        ],
-        "privacy": {
-          "NSAppleMusicUsageDescription": "This lets you add your own audio files to your videos.",
-          "NSLocalNetworkUsageDescription": "Access to your network allows YouTube to discover and connect to devices such as your TV.",
-          "NSPhotoLibraryUsageDescription": "This lets you upload media you've already created.",
-          "NSContactsUsageDescription": "Your contacts will be sent to YouTube servers to help you find friends to share videos with.",
-          "NSLocationWhenInUseUsageDescription": "This enables local content discovery, improved recommendations, and enhanced search results.",
-          "NSBluetoothPeripheralUsageDescription": "YouTube needs bluetooth access to scan for nearby Cast devices.",
-          "NSUserTrackingUsageDescription": "To personalize ads and provide ad measurement, YouTube will link activity from this app with activity from non-Google apps and websites.",
-          "NSMicrophoneUsageDescription": "This lets you include audio with your videos and search using your voice.",
-          "NSCameraUsageDescription": "This lets you create videos using the app."
-        }
+          "com.apple.security.application-groups"
+        ]
       }
     }
   ]
