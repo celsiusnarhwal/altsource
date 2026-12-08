@@ -212,6 +212,15 @@
       },
       "versions": [
         {
+          "version": "21.49.5",
+          "date": "2026-12-08T09:47:46Z",
+          "localizedDescription": "Bug fixes and improvements.",
+          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.2.1/YTKACE_1.2.1_YouTube_21.49.5.ipa",
+          "size": 145153499,
+          "sha256": "4a4780ccd61bb62f857a43b4faf21b47854027b61026aea4ef52bd345c4b6453",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "21.47.6",
           "date": "2026-11-23T05:44:08Z",
           "localizedDescription": "Bug fixes and improvements.",
@@ -267,33 +276,33 @@
         }
       ],
       "appPermissions": {
-        "privacy": {
-          "NSLocalNetworkUsageDescription": "Access to your network allows YouTube to discover and connect to devices such as your TV.",
-          "NSMicrophoneUsageDescription": "This lets you include audio with your videos and search using your voice.",
-          "NSPhotoLibraryUsageDescription": "This lets you upload media you've already created.",
-          "NSLocationWhenInUseUsageDescription": "This enables local content discovery, improved recommendations, and enhanced search results.",
-          "NSContactsUsageDescription": "Your contacts will be sent to YouTube servers to help you find friends to share videos with.",
-          "NSAppleMusicUsageDescription": "This lets you add your own audio files to your videos.",
-          "NSCameraUsageDescription": "This lets you create videos using the app.",
-          "NSUserTrackingUsageDescription": "To personalize ads and provide ad measurement, YouTube will link activity from this app with activity from non-Google apps and websites.",
-          "NSBluetoothPeripheralUsageDescription": "YouTube needs bluetooth access to scan for nearby Cast devices."
-        },
         "entitlements": [
+          "keychain-access-groups",
+          "com.apple.developer.networking.wifi-info",
+          "com.apple.developer.group-session",
           "com.apple.developer.associated-domains",
           "com.apple.developer.networking.multicast",
           "com.apple.developer.device-information.user-assigned-device-name",
-          "com.apple.developer.coremedia.allow-alternate-video-decoder-selection",
           "aps-environment",
-          "com.apple.developer.group-session",
-          "com.apple.developer.usernotifications.time-sensitive",
-          "com.apple.developer.declared-age-range",
+          "com.apple.developer.coremedia.allow-alternate-video-decoder-selection",
           "com.apple.developer.siri",
-          "com.apple.developer.usernotifications.communication",
+          "com.apple.developer.usernotifications.time-sensitive",
           "com.apple.developer.storekit.request-data",
-          "keychain-access-groups",
-          "com.apple.developer.networking.wifi-info",
-          "com.apple.security.application-groups"
-        ]
+          "com.apple.developer.declared-age-range",
+          "com.apple.security.application-groups",
+          "com.apple.developer.usernotifications.communication"
+        ],
+        "privacy": {
+          "NSMicrophoneUsageDescription": "This lets you include audio with your videos and search using your voice.",
+          "NSLocalNetworkUsageDescription": "Access to your network allows YouTube to discover and connect to devices such as your TV.",
+          "NSUserTrackingUsageDescription": "To personalize ads and provide ad measurement, YouTube will link activity from this app with activity from non-Google apps and websites.",
+          "NSPhotoLibraryUsageDescription": "This lets you upload media you've already created.",
+          "NSCameraUsageDescription": "This lets you create videos using the app.",
+          "NSBluetoothPeripheralUsageDescription": "YouTube needs bluetooth access to scan for nearby Cast devices.",
+          "NSContactsUsageDescription": "Your contacts will be sent to YouTube servers to help you find friends to share videos with.",
+          "NSLocationWhenInUseUsageDescription": "This enables local content discovery, improved recommendations, and enhanced search results.",
+          "NSAppleMusicUsageDescription": "This lets you add your own audio files to your videos."
+        }
       }
     }
   ]
