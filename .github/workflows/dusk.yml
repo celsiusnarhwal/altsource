@@ -64,7 +64,7 @@ jobs:
         run: |
           uv run ${{ github.workspace }}/scripts/update.py \
           --ipa ${{ matrix.ipa }} \
-          --bundle-id com.celsiusnarhwal.dusk \
+          --bundle-id com.dusk-player.app \
           --description "Dusk is a free and open-source Plex client. For more information, visit Dusk's website: https://getdusk.app"
 
       - name: Create Pull Request
