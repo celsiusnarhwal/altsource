@@ -53,7 +53,7 @@ jobs:
           if "tvOS" in "${{ matrix.ipa }}":
               name += " for Apple TV"
           
-          echo "name=@(name)" >> $GITHUB_OUTPUT
+          echo f"name={name}" >> $GITHUB_OUTPUT
 
       - name: Download Dusk
         run: curl -fsSLO ${{ steps.ipa.outputs.url }}
