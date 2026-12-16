@@ -313,6 +313,99 @@
           "NSAppleMusicUsageDescription": "This lets you add your own audio files to your videos."
         }
       }
+    },
+    {
+      "name": "Dusk",
+      "bundleIdentifier": "com.celsiusnarhwal.dusk",
+      "developerName": "Marvin von Rappard and celsius narhwal",
+      "subtitle": "A free and open-source Plex client",
+      "localizedDescription": "Dusk is a free and open-source Plex client. For more information, visit Dusk's website: https://getdusk.app",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/33/30/7a/33307a3c-be41-ff1f-4fd5-ca012257a172/DuskIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
+      "tintColor": "#F99872",
+      "category": "entertainment",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f9/83/49/f983490d-64a6-fd9d-8ec8-1eb899925d2a/01-home.png/320x480bb.jpg",
+            "width": 221,
+            "height": 480
+          },
+          {
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/50/86/9a/50869aff-b286-4b72-ee86-c20476edae94/02-servers.png/320x480bb.jpg",
+            "width": 221,
+            "height": 480
+          },
+          {
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6b/26/89/6b2689fa-7e01-af7f-2071-370974b8d8f4/03-formats.png/320x480bb.jpg",
+            "width": 221,
+            "height": 480
+          },
+          {
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bb/c6/32/bbc63296-5c4e-5519-2804-ca9efc72d65a/04-downloads.png/320x480bb.jpg",
+            "width": 221,
+            "height": 480
+          },
+          {
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cd/8b/5b/cd8b5b17-ca26-66a0-60af-439f5595f653/05-search.png/320x480bb.jpg",
+            "width": 221,
+            "height": 480
+          },
+          {
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/21/23/09/21230996-89fd-9166-ec91-1d9f2ddfe1ff/06-up-next.png/320x480bb.jpg",
+            "width": 221,
+            "height": 480
+          }
+        ],
+        "ipad": [
+          {
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8e/50/d1/8e50d19d-1f87-68dd-58d5-cccd512e337b/01-home.png/360x480bb.jpg",
+            "width": 360,
+            "height": 270
+          },
+          {
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b6/9f/20/b69f207a-4af5-2d54-9df4-dcb3eeee9314/02-servers.png/360x480bb.jpg",
+            "width": 360,
+            "height": 270
+          },
+          {
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7f/5b/17/7f5b17d4-1b1b-0bfc-ebec-c65dce364eec/03-formats.png/360x480bb.jpg",
+            "width": 360,
+            "height": 270
+          },
+          {
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6f/f1/83/6ff183bb-200d-517d-e9b5-374f5fcc7445/04-downloads.png/360x480bb.jpg",
+            "width": 360,
+            "height": 270
+          },
+          {
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9c/16/3c/9c163c54-3fe8-74a3-61b3-79e8ed84dc2c/05-search.png/360x480bb.jpg",
+            "width": 360,
+            "height": 270
+          },
+          {
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/93/74/30/937430fb-00aa-1f1a-91da-d32b427598cb/06-up-next.png/360x480bb.jpg",
+            "width": 360,
+            "height": 270
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "2.0.3",
+          "date": "2026-12-16T12:40:13Z",
+          "localizedDescription": "Bug fixes and improvements.",
+          "downloadURL": "https://git.seika.computer/celsiusnarhwal/dusk-player/releases/download/latest/Dusk.ipa",
+          "size": 94259355,
+          "sha256": "0a4c4c014ce4e65c07ab76d0fe1be736d693a8c08ae8fea6a6a4cff78f97ea53",
+          "minOSVersion": "18.0"
+        }
+      ],
+      "appPermissions": {
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Dusk uses your local network to connect to media servers on your Wi-Fi."
+        },
+        "entitlements": []
+      }
     }
   ]
 }
