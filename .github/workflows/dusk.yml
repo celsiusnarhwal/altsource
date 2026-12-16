@@ -16,7 +16,7 @@ jobs:
       pull-requests: write
     strategy:
       matrix:
-        ipa: [Dusk.ipa]
+        ipa: [Dusk.ipa, Dusk-tvOS.ipa]
     steps:
       - name: Clone ${{ github.repository }}
         uses: actions/checkout@v7
