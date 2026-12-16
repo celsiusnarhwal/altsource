@@ -46,14 +46,14 @@ jobs:
         id: ipa
         shell: uvx xonsh {0}
         run: |
-          echo "url=https://git.seika.computer/celsiusnarhwal/dusk-player/releases/download/latest/${{ matrix.ipa }}" >> ${GITHUB_OUTPUT}
+          echo "url=https://git.seika.computer/celsiusnarhwal/dusk-player/releases/download/latest/${{ matrix.ipa }}" >> $GITHUB_OUTPUT
 
           name = "Dusk"
 
           if "tvOS" in "${{ matrix.ipa }}":
               name += " for Apple TV"
           
-          echo "name=@(name)" >> ${GITHUB_OUTPUT}
+          echo "name=@(name)" >> $GITHUB_OUTPUT
 
       - name: Download Dusk
         run: curl -fsSLO ${{ steps.ipa.outputs.url }}
