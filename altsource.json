@@ -12,7 +12,7 @@
       "developerName": "Discord Inc. and Rain contributors",
       "subtitle": "A Discord client mod for mobile",
       "localizedDescription": "Rain is a Discord client mod for mobile. For more information, visit Rain's repository: https://codeberg.org/raincord/rain",
-      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e9/8d/f9/e98df9c6-cd48-9dd4-5bdb-b50cbe708671/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4c/b5/81/4cb58180-f3b4-0fb8-7d4f-4b629872bdd5/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
       "tintColor": "#5865F2",
       "category": "social",
       "screenshots": {
@@ -94,29 +94,29 @@
       ],
       "appPermissions": {
         "privacy": {
-          "NSLocationAlwaysUsageDescription": "To enable services that require location",
-          "NSBluetoothAlwaysUsageDescription": "To connect to your devices",
           "NSCameraUsageDescription": "By allowing access to your camera, you can take pictures and others will be able to see you in voice and video calls.",
           "NSPhotoLibraryUsageDescription": "By allowing us access to your photos, you will be able to upload images as an avatar, server icon, and more, and you can send photos and videos to your friends and communities.",
-          "NSUserTrackingUsageDescription": "Allowing tracking helps us show you Quests for games you play or are interested in. You can opt out anytime in your iOS settings.",
-          "NSLocationWhenInUseUsageDescription": "To enable services that require location",
-          "NSBluetoothPeripheralUsageDescription": "To connect to your devices",
-          "NSLocationAlwaysAndWhenInUseUsageDescription": "To enable services that require location",
-          "NSContactsUsageDescription": "We can help you find people you know on Discord. Your contacts will be regularly sent to us so you can connect with friends. You can turn this off any time.",
-          "NSLocalNetworkUsageDescription": "Allow Discord access to your local network to find devices using the same internet connection.",
+          "NSBluetoothAlwaysUsageDescription": "To connect to your devices",
           "NSMicrophoneUsageDescription": "By allowing access to your microphone, you'll be able to talk in calls.",
-          "NSPhotoLibraryAddUsageDescription": "By allowing access to your library, you'll be able to download photos and videos."
+          "NSLocalNetworkUsageDescription": "Allow Discord access to your local network to find devices using the same internet connection.",
+          "NSUserTrackingUsageDescription": "Allowing tracking helps us show you Quests for games you play or are interested in. You can opt out anytime in your iOS settings.",
+          "NSContactsUsageDescription": "We can help you find people you know on Discord. Your contacts will be regularly sent to us so you can connect with friends. You can turn this off any time.",
+          "NSPhotoLibraryAddUsageDescription": "By allowing access to your library, you'll be able to download photos and videos.",
+          "NSLocationWhenInUseUsageDescription": "To enable services that require location",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "To enable services that require location",
+          "NSLocationAlwaysUsageDescription": "To enable services that require location",
+          "NSBluetoothPeripheralUsageDescription": "To connect to your devices"
         },
         "entitlements": [
           "com.apple.developer.storekit.request-data",
-          "com.apple.developer.declared-age-range",
-          "com.apple.developer.usernotifications.communication",
-          "com.apple.developer.avfoundation.multitasking-camera-access",
-          "com.apple.developer.networking.carrier-constrained.appcategory",
-          "com.apple.developer.kernel.increased-memory-limit",
           "com.apple.security.application-groups",
+          "com.apple.developer.usernotifications.communication",
+          "aps-environment",
           "com.apple.developer.associated-domains",
-          "aps-environment"
+          "com.apple.developer.declared-age-range",
+          "com.apple.developer.kernel.increased-memory-limit",
+          "com.apple.developer.avfoundation.multitasking-camera-access",
+          "com.apple.developer.networking.carrier-constrained.appcategory"
         ]
       }
     },
