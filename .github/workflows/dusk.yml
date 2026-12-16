@@ -41,15 +41,19 @@ jobs:
         run: |
           curl -fsSLO --retry 5 --retry-delay 5 https://files.seika.computer/altserver.zip
           unzip altserver.zip -d altserver
+      
+      - name: Set IPA URL
+        id: url
+        run: echo "url=https://git.seika.computer/celsiusnarhwal/dusk-player/releases/download/latest/${{ matrix.ipa }}" >> ${GITHUB_OUTPUT}
 
       - name: Download Dusk
-        run: curl -fsSLO https://git.seika.computer/celsiusnarhwal/dusk-player/releases/download/latest/${{ matrix.ipa }}
+        run: curl -fsSLO ${{ steps.url.outputs.url }}
 
       - name: Update AltSource (altsource CLI)
         run: |
           altserver/AltServer.app/Contents/MacOS/altsource update altsource.json \
           --ipa ${{ matrix.ipa }} \
-          --version-download-url ${{ steps.ipa.outputs.url }} \
+          --version-download-url ${{ steps.url.outputs.url }} \
           --app-name Dusk \
           --app-developer "Marvin von Rappard and celsius narhwal" \
           --app-subtitle "A free and open-source Plex client" \
@@ -59,7 +63,7 @@ jobs:
       - name: Update AltSource (Manual)
         run: |
           uv run ${{ github.workspace }}/scripts/update.py \
-          --ipa ${{ steps.ipa.outputs.name }} \
+          --ipa ${{ matrix.ipa }} \
           --bundle-id com.celsiusnarhwal.dusk \
           --description "Dusk is a free and open-source Plex client. For more information, visit Dusk's website: https://getdusk.app"
 
