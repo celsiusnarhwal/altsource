@@ -42,19 +42,28 @@ jobs:
           curl -fsSLO --retry 5 --retry-delay 5 https://files.seika.computer/altserver.zip
           unzip altserver.zip -d altserver
       
-      - name: Set IPA URL
-        id: url
-        run: echo "url=https://git.seika.computer/celsiusnarhwal/dusk-player/releases/download/latest/${{ matrix.ipa }}" >> ${GITHUB_OUTPUT}
+      - name: Get IPA Info
+        id: ipa
+        shell: uvx xonsh {0}
+        run: |
+          echo "url=https://git.seika.computer/celsiusnarhwal/dusk-player/releases/download/latest/${{ matrix.ipa }}" >> ${GITHUB_OUTPUT}
+
+          name = "Dusk"
+
+          if "tvOS" in "${{ matrix.ipa }}":
+              name += " for Apple TV"
+          
+          echo "name=@(name)" >> ${GITHUB_OUTPUT}
 
       - name: Download Dusk
-        run: curl -fsSLO ${{ steps.url.outputs.url }}
+        run: curl -fsSLO ${{ steps.ipa.outputs.url }}
 
       - name: Update AltSource (altsource CLI)
         run: |
           altserver/AltServer.app/Contents/MacOS/altsource update altsource.json \
           --ipa ${{ matrix.ipa }} \
-          --version-download-url ${{ steps.url.outputs.url }} \
-          --app-name Dusk \
+          --version-download-url ${{ steps.ipa.outputs.url }} \
+          --app-name ${{ steps.ipa.outputs.name }} \
           --app-developer "Marvin von Rappard and celsius narhwal" \
           --app-subtitle "A free and open-source Plex client" \
           --app-tint-color "#F99872" \
