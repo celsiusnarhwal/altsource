@@ -408,7 +408,7 @@
       }
     },
     {
-      "name": "Dusk",
+      "name": "Dusk for Apple TV",
       "bundleIdentifier": "com.celsiusnarhwal.dusk.tvos",
       "developerName": "Marvin von Rappard and celsius narhwal",
       "subtitle": "A free and open-source Plex client",
@@ -494,10 +494,10 @@
         }
       ],
       "appPermissions": {
-        "entitlements": [],
         "privacy": {
           "NSLocalNetworkUsageDescription": "Dusk uses your local network to connect to media servers on your Wi-Fi."
-        }
+        },
+        "entitlements": []
       }
     }
   ]
