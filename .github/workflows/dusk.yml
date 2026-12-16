@@ -63,7 +63,7 @@ jobs:
           altserver/AltServer.app/Contents/MacOS/altsource update altsource.json \
           --ipa ${{ matrix.ipa }} \
           --version-download-url ${{ steps.ipa.outputs.url }} \
-          --app-name "${{ steps.ipa.outputs.name }}"" \
+          --app-name "${{ steps.ipa.outputs.name }}" \
           --app-developer "Marvin von Rappard and celsius narhwal" \
           --app-subtitle "A free and open-source Plex client" \
           --app-tint-color "#F99872" \
