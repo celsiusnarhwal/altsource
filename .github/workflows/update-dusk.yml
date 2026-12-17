@@ -99,7 +99,7 @@ jobs:
         with:
           add-paths: altsource.json
           sign-commits: true
-          branch: create-pull-request/update-${{ matrix.branch-suffix }}
+          branch: create-pull-request/update-${{ matrix.branch-suffix }}-${{ github.run_id }}-${{ github.run_number }}-${{ github.run_attempt }}
           
       - name: Get GitHub Token for ${{ github.repository }}
         id: token
