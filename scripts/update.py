@@ -20,6 +20,7 @@ from PIL import Image
 parser = argparse.ArgumentParser()
 parser.add_argument("--ipa", required=True)
 parser.add_argument("--app-store-bundle-id", required=True)
+parser.add_argument("--marketing-version", default=None)
 parser.add_argument("--description", default="")
 args = parser.parse_args(sys.argv[1:])
 
@@ -50,6 +51,7 @@ app.update(
         "localizedDescription": args.description,
         "iconURL": itunes_metadata["artworkUrl100"],
         "buildVersion": info_plist["CFBundleVersion"],
+        "marketingVersion": args.marketing_version or info_plist["CFBundleShortVersionString"],
         "screenshots": {},
     }
 )
