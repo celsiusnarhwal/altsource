@@ -34,4 +34,4 @@ jobs:
           client = httpx.Client(base_url="https://mirror.seika.computer/api", headers={"x-api-key": "${{ secrets.GITEA_MIRROR_API_KEY }}"})
           repo_id = next(r["id"] for r in client.get("/github/repositories").raise_for_status().json()["repositories"] if r["fullName"] == "${{ github.repository }}")
 
-          client.post("/api/job/sync-repo", json={"repositoryIds": [repo_id]}).raise_for_status()
+          client.post("/job/sync-repo", json={"repositoryIds": [repo_id]}).raise_for_status()
