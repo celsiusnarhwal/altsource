@@ -10,6 +10,8 @@ jobs:
   sync:
     name: Sync Repository
     runs-on: ubuntu-latest
+    permissions:
+      id-token: write
     steps:
       - name: Connect to Tailscale
         uses: tailscale/github-action@v4
