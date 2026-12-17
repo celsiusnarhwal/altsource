@@ -395,8 +395,8 @@
           "date": "2026-12-16T12:40:13Z",
           "localizedDescription": "Bug fixes and improvements.",
           "downloadURL": "https://git.seika.computer/celsiusnarhwal/dusk-player/releases/download/latest/Dusk.ipa",
-          "size": 94259382,
-          "sha256": "48802d03a1434a949ae17875c4ecd38c6eb6714970dd134f6889beccb4adcf24",
+          "size": 94259119,
+          "sha256": "8d3564e59b844b9d38c3157f58848a607ad803c8e3763ae30a74edc8c7ffd8d4",
           "minOSVersion": "18.0"
         }
       ],
