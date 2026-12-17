@@ -44,9 +44,11 @@ jobs:
       
       - name: Get IPA Info
         id: ipa
-        shell: uvx xonsh {0}
+        shell: uvx --with semver xonsh {0}
         run: |
-          echo "url=https://git.seika.computer/celsiusnarhwal/dusk-player/releases/download/latest/${{ matrix.ipa }}" >> $GITHUB_OUTPUT
+          import semver
+          
+          echo "url=https://git.seika.computer/${{ github.repository }}/releases/download/latest/${{ matrix.ipa }}" >> $GITHUB_OUTPUT
 
           name = "Dusk"
 
@@ -54,6 +56,15 @@ jobs:
               name += " for Apple TV"
           
           echo f"name={name}" >> $GITHUB_OUTPUT
+
+          marketing_version = $(curl -fsSL https://git.seika.computer/api/v1/repos/${{ github.repository }}/releases/latest | jq -r .tag_name).lstrip("v")
+
+          try:
+            semver.Version.parse(marketing_version)
+          except ValueError:
+            pass
+          else:
+            echo f"marketing_version={marketing_version}" >> $GITHUB_OUTPUT
 
       - name: Download Dusk
         run: curl -fsSLO ${{ steps.ipa.outputs.url }}
@@ -74,6 +85,7 @@ jobs:
           uv run ${{ github.workspace }}/scripts/update.py \
           --ipa ${{ matrix.ipa }} \
           --app-store-bundle-id com.dusk-player.app \
+          --marketing-version ${{ steps.ipa.outputs.marketing_version }} \
           --description "Dusk is a free and open-source Plex client. For more information, visit Dusk's website: https://getdusk.app"
 
       - name: Create Pull Request
