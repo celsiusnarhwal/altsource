@@ -18,14 +18,6 @@ jobs:
       matrix:
         ipa: [Dusk.ipa, Dusk-tvOS.ipa]
     steps:
-      - name: Get GitHub Token
-        id: token
-        uses: qoomon/actions--access-token@v4
-        with:
-          permissions: |
-            contents: write
-            pull-requests: write
-
       - name: Clone ${{ github.repository }}
         uses: actions/checkout@v7
 
@@ -90,6 +82,14 @@ jobs:
         with:
           add-paths: altsource.json
           sign-commits: true
+          
+      - name: Get GitHub Token
+        id: token
+        uses: qoomon/actions--access-token@v4
+        with:
+          permissions: |
+            contents: write
+            pull-requests: write
 
       - name: Merge Pull Request
         if: ${{ steps.pr.outputs.pull-request-number }}
