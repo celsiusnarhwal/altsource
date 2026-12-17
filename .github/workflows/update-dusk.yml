@@ -16,7 +16,12 @@ jobs:
       pull-requests: write
     strategy:
       matrix:
-        ipa: [Dusk.ipa, Dusk-tvOS.ipa]
+        include:
+        - ipa: Dusk.ipa
+          branch-suffix: iOS
+  
+        - ipa: Dusk-tvOS.ipa
+          branch-suffix: tvOS
     steps:
       - name: Clone ${{ github.repository }}
         uses: actions/checkout@v7
@@ -94,6 +99,7 @@ jobs:
         with:
           add-paths: altsource.json
           sign-commits: true
+          branch: create-pull-request/patch/${{ matrix.branch-suffix }}
           
       - name: Get GitHub Token for ${{ github.repository }}
         id: token
