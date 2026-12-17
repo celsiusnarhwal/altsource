@@ -18,8 +18,17 @@ jobs:
       matrix:
         ipa: [Dusk.ipa, Dusk-tvOS.ipa]
     steps:
+      - name: Get GitHub Token
+        id: token
+        uses: qoomon/actions--access-token@v4
+        with:
+          permissions: |
+            contents: write
+            pull-requests: write
+
       - name: Clone ${{ github.repository }}
         uses: actions/checkout@v7
+        token: ${{ steps.token.outputs.token }}
 
       - name: Set Up uv
         uses: astral-sh/setup-uv@v10.2.0
@@ -82,9 +91,10 @@ jobs:
         with:
           add-paths: altsource.json
           sign-commits: true
+          token: ${{ steps.token.outputs.token }}
 
       - name: Merge Pull Request
         if: ${{ steps.pr.outputs.pull-request-number }}
         run: gh pr merge --squash ${{ steps.pr.outputs.pull-request-number }}
         env:
-          GH_TOKEN: ${{ github.token }}
+          GH_TOKEN: ${{ steps.token.outputs.token }}
