@@ -326,7 +326,7 @@
       "tintColor": "#F99872",
       "category": "entertainment",
       "screenshots": {
-        "iphone": [
+        "device": [
           {
             "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f9/83/49/f983490d-64a6-fd9d-8ec8-1eb899925d2a/01-home.png/320x480bb.jpg",
             "width": 221,
@@ -356,9 +356,7 @@
             "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/21/23/09/21230996-89fd-9166-ec91-1d9f2ddfe1ff/06-up-next.png/320x480bb.jpg",
             "width": 221,
             "height": 480
-          }
-        ],
-        "ipad": [
+          },
           {
             "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8e/50/d1/8e50d19d-1f87-68dd-58d5-cccd512e337b/01-home.png/360x480bb.jpg",
             "width": 360,
@@ -403,10 +401,10 @@
         }
       ],
       "appPermissions": {
-        "entitlements": [],
         "privacy": {
           "NSLocalNetworkUsageDescription": "Dusk uses your local network to connect to media servers on your Wi-Fi."
-        }
+        },
+        "entitlements": []
       },
       "buildVersion": "1.5",
       "marketingVersion": "2.0.3-fork.5"
