@@ -48,7 +48,7 @@ jobs:
         run: |
           import semver
           
-          echo "url=https://git.seika.computer/${{ github.repository }}/releases/download/latest/${{ matrix.ipa }}" >> $GITHUB_OUTPUT
+          echo "url=https://git.seika.computer/celsiusnarhwal/dusk-player/releases/download/latest/${{ matrix.ipa }}" >> $GITHUB_OUTPUT
 
           name = "Dusk"
 
@@ -57,7 +57,7 @@ jobs:
           
           echo f"name={name}" >> $GITHUB_OUTPUT
 
-          marketing_version = $(curl -fsSL https://git.seika.computer/api/v1/repos/${{ github.repository }}/releases/latest | jq -r .tag_name).lstrip("v")
+          marketing_version = $(curl -fsSL https://git.seika.computer/api/v1/repos/celsiusnarhwal/dusk-player/releases/latest | jq -r .tag_name).lstrip("v")
 
           try:
             semver.Version.parse(marketing_version)
