@@ -41,12 +41,24 @@ jobs:
 
       - name: Get IPA Info
         id: ipa
-        shell: uvx xonsh {0}
+        shell: uvx --with semver xonsh {0}
         run: |
           import json
 
-          assets = json.loads($(gh release view --json assets))["assets"]
+          import semver
+
+          release = json.loads($(gh release view --json assets,tagName))
+          assets = release["assets"]
           ipa = next(asset for asset in assets if asset["name"].endswith(".ipa"))
+
+          marketing_version = release["tagName"].lstrip("v")
+
+          try:
+            semver.Version.parse(marketing_version)
+          except ValueError:
+            pass
+          else:
+            ipa["marketing_version"] = marketing_version
           
           for key, value in ipa.items():
             echo f"{key}={value}" >> $GITHUB_OUTPUT
@@ -73,6 +85,7 @@ jobs:
           uv run ${{ github.workspace }}/scripts/update.py \
           --ipa ${{ steps.ipa.outputs.name }} \
           --app-store-bundle-id com.google.ios.youtube \
+          --marketing-version ${{ steps.ipa.outputs.marketing_version }} \
           --description "YTKACE is an enhancement mod for YouTube. For more information, visit YTKACE's repository: https://github.com/itzzace/ytkace"
 
       - name: Create Pull Request
