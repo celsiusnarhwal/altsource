@@ -28,7 +28,6 @@ jobs:
 
       - name: Clone ${{ github.repository }}
         uses: actions/checkout@v7
-        token: ${{ steps.token.outputs.token }}
 
       - name: Set Up uv
         uses: astral-sh/setup-uv@v10.2.0
@@ -91,7 +90,6 @@ jobs:
         with:
           add-paths: altsource.json
           sign-commits: true
-          token: ${{ steps.token.outputs.token }}
 
       - name: Merge Pull Request
         if: ${{ steps.pr.outputs.pull-request-number }}
