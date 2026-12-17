@@ -493,10 +493,10 @@
         }
       ],
       "appPermissions": {
+        "entitlements": [],
         "privacy": {
           "NSLocalNetworkUsageDescription": "Dusk uses your local network to connect to media servers on your Wi-Fi."
-        },
-        "entitlements": []
+        }
       },
       "buildVersion": "1.5",
       "marketingVersion": "2.0.3-fork.5"
