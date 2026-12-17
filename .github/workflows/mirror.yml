@@ -30,7 +30,6 @@ jobs:
       - name: Sync Repository
         shell: uv run --script --with httpx2 {0}
         run: |
-          import os
           import httpx2 as httpx
 
           client = httpx.Client(base_url="https://mirror.seika.computer/api", headers={"x-api-key": "${{ secrets.GITEA_MIRROR_API_KEY }}"})
