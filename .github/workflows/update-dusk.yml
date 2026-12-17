@@ -95,7 +95,7 @@ jobs:
           add-paths: altsource.json
           sign-commits: true
           
-      - name: Get GitHub Token
+      - name: Get GitHub Token for ${{ github.repository }}
         id: token
         uses: qoomon/actions--access-token@v4
         with:
