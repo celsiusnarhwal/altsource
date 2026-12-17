@@ -10,6 +10,7 @@ import argparse
 import json
 import plistlib
 import sys
+from collections import defaultdict
 from io import BytesIO
 from pathlib import Path
 from zipfile import ZipFile
@@ -52,7 +53,7 @@ app.update(
         "iconURL": itunes_metadata["artworkUrl100"],
         "buildVersion": info_plist["CFBundleVersion"],
         "marketingVersion": args.marketing_version or info_plist["CFBundleShortVersionString"],
-        "screenshots": {},
+        "screenshots": defaultdict(list),
     }
 )
 
@@ -64,7 +65,7 @@ for device in ["iphone", "ipad"]:
             BytesIO(httpx.get(screenshot_url).raise_for_status().content)
         )
 
-        app["screenshots"].setdefault(device, []).append(
+        app["screenshots"]["device"].append(
             {
                 "imageURL": screenshot_url,
                 "width": screenshot.width,
