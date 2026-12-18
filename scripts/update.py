@@ -3,10 +3,12 @@
 # dependencies = [
 #     "httpx2>=2.13.1",
 #     "pillow>=12.3.0",
+#     "pendulum>=3.3.0",
 # ]
 # ///
 
 import argparse
+import copy
 import json
 import plistlib
 import sys
@@ -16,6 +18,7 @@ from pathlib import Path
 from zipfile import ZipFile
 
 import httpx2 as httpx
+import pendulum
 from PIL import Image
 
 parser = argparse.ArgumentParser()
@@ -47,6 +50,8 @@ app = next(
     if app["bundleIdentifier"] == info_plist["CFBundleIdentifier"]
 )
 
+app_copy = copy.deepcopy(app)
+
 app.update(
     {
         "localizedDescription": args.description,
@@ -77,5 +82,8 @@ for device in ["iphone", "ipad"]:
                 "height": screenshot.height,
             }
         )
+
+if app != app_copy:
+    app[versions][0]["date"] = pendulum.now("utc").to_iso8601_string()
 
 altsource_file.write_text(json.dumps(altsource, indent=2))
