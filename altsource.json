@@ -394,14 +394,16 @@
           "downloadURL": "https://git.seika.computer/celsiusnarhwal/dusk-player/releases/download/latest/Dusk.ipa",
           "size": 94354959,
           "sha256": "56e67e34ff82db6bb70a36eb37e0dbc62aee4d55c9ce52823559ce631558b0ad",
-          "minOSVersion": "18.0"
+          "minOSVersion": "18.0",
+          "buildVersion": "1.8",
+          "marketingVersion": "2.0.3-fork.8"
         }
       ],
       "appPermissions": {
-        "entitlements": [],
         "privacy": {
           "NSLocalNetworkUsageDescription": "Dusk uses your local network to connect to media servers on your Wi-Fi."
-        }
+        },
+        "entitlements": []
       },
       "buildVersion": "1.8",
       "marketingVersion": "2.0.3-fork.8"
