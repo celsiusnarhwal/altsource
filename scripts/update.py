@@ -51,9 +51,14 @@ app.update(
     {
         "localizedDescription": args.description,
         "iconURL": itunes_metadata["artworkUrl100"],
+        "screenshots": defaultdict(list),
+    }
+)
+
+app["versions"][0].update(
+    {
         "buildVersion": info_plist["CFBundleVersion"],
         "marketingVersion": args.marketing_version or info_plist["CFBundleShortVersionString"],
-        "screenshots": defaultdict(list),
     }
 )
 
