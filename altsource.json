@@ -397,7 +397,7 @@
           "minOSVersion": "18.0",
           "buildVersion": "1.8",
           "marketingVersion": "2.0.3-fork.8"
-        },
+        }
       ],
       "appPermissions": {
         "entitlements": [],
