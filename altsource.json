@@ -487,7 +487,9 @@
           "downloadURL": "https://git.seika.computer/celsiusnarhwal/dusk-player/releases/download/latest/Dusk-tvOS.ipa",
           "size": 48339934,
           "sha256": "8973999bc9c475503350bfd7e43620d64ff2dcac4b9817cf22818ca95bcfde07",
-          "minOSVersion": "26.0"
+          "minOSVersion": "26.0",
+          "buildVersion": "1.8",
+          "marketingVersion": "2.0.3-fork.8"
         }
       ],
       "appPermissions": {
