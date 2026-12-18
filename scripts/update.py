@@ -50,7 +50,7 @@ app = next(
     if app["bundleIdentifier"] == info_plist["CFBundleIdentifier"]
 )
 
-version = app[versions][0]
+version = app["versions"][0]
 
 app_copy = copy.deepcopy(app)
 
