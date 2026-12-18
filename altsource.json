@@ -412,68 +412,68 @@
       "developerName": "Marvin von Rappard and celsius narhwal",
       "subtitle": "A free and open-source Plex client",
       "localizedDescription": "Dusk is a free and open-source Plex client. For more information, visit Dusk's website: https://getdusk.app",
-      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/33/30/7a/33307a3c-be41-ff1f-4fd5-ca012257a172/DuskIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b3/dc/0b/b3dc0b2e-c566-06f2-7f04-675de76b3ee3/DuskIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
       "tintColor": "#F99872",
       "category": "entertainment",
       "screenshots": {
         "device": [
           {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f9/83/49/f983490d-64a6-fd9d-8ec8-1eb899925d2a/01-home.png/320x480bb.jpg",
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f5/ee/7f/f5ee7f9c-edc4-b8fd-4ab2-2f894635301b/01-home.png/320x480bb.jpg",
             "width": 221,
             "height": 480
           },
           {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/50/86/9a/50869aff-b286-4b72-ee86-c20476edae94/02-servers.png/320x480bb.jpg",
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9b/d6/59/9bd65965-1ec8-fe76-0d1f-616ba157b95f/02-servers.png/320x480bb.jpg",
             "width": 221,
             "height": 480
           },
           {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6b/26/89/6b2689fa-7e01-af7f-2071-370974b8d8f4/03-formats.png/320x480bb.jpg",
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/42/dd/ee/42ddee66-d64f-efb1-c976-d0b346ea6020/03-formats.png/320x480bb.jpg",
             "width": 221,
             "height": 480
           },
           {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bb/c6/32/bbc63296-5c4e-5519-2804-ca9efc72d65a/04-downloads.png/320x480bb.jpg",
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ed/b8/5c/edb85c8e-515f-e85a-0c2a-81d2ccd28297/04-downloads.png/320x480bb.jpg",
             "width": 221,
             "height": 480
           },
           {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cd/8b/5b/cd8b5b17-ca26-66a0-60af-439f5595f653/05-search.png/320x480bb.jpg",
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6d/d3/49/6dd349db-63ad-79de-0422-e60c29982d9e/05-search.png/320x480bb.jpg",
             "width": 221,
             "height": 480
           },
           {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/21/23/09/21230996-89fd-9166-ec91-1d9f2ddfe1ff/06-up-next.png/320x480bb.jpg",
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f8/f5/59/f8f559d6-94b6-5d8b-aff9-338a5b39b554/06-up-next.png/320x480bb.jpg",
             "width": 221,
             "height": 480
           },
           {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8e/50/d1/8e50d19d-1f87-68dd-58d5-cccd512e337b/01-home.png/360x480bb.jpg",
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9c/fc/7b/9cfc7b53-39a4-4dfa-bf4f-77db1813de64/01-home.png/360x480bb.jpg",
             "width": 360,
             "height": 270
           },
           {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b6/9f/20/b69f207a-4af5-2d54-9df4-dcb3eeee9314/02-servers.png/360x480bb.jpg",
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/91/5a/3a/915a3a33-76d2-458d-36cc-087c595c2c27/02-servers.png/360x480bb.jpg",
             "width": 360,
             "height": 270
           },
           {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7f/5b/17/7f5b17d4-1b1b-0bfc-ebec-c65dce364eec/03-formats.png/360x480bb.jpg",
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/66/85/72/668572d8-0306-1e30-7ba6-b3f081952e7d/03-formats.png/360x480bb.jpg",
             "width": 360,
             "height": 270
           },
           {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6f/f1/83/6ff183bb-200d-517d-e9b5-374f5fcc7445/04-downloads.png/360x480bb.jpg",
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e8/00/74/e8007414-a9aa-411c-bb81-edba832a8764/04-downloads.png/360x480bb.jpg",
             "width": 360,
             "height": 270
           },
           {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9c/16/3c/9c163c54-3fe8-74a3-61b3-79e8ed84dc2c/05-search.png/360x480bb.jpg",
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/37/06/db/3706dba1-1028-2c2a-17ab-5ccfa4f5941f/05-search.png/360x480bb.jpg",
             "width": 360,
             "height": 270
           },
           {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/93/74/30/937430fb-00aa-1f1a-91da-d32b427598cb/06-up-next.png/360x480bb.jpg",
+            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0b/f1/95/0bf1953d-0756-3bb6-218b-e3146393e063/06-up-next.png/360x480bb.jpg",
             "width": 360,
             "height": 270
           }
@@ -485,8 +485,8 @@
           "date": "2026-12-16T12:57:24Z",
           "localizedDescription": "Bug fixes and improvements.",
           "downloadURL": "https://git.seika.computer/celsiusnarhwal/dusk-player/releases/download/latest/Dusk-tvOS.ipa",
-          "size": 48246909,
-          "sha256": "488b559ddc5b2b19f9096d78e847de31aa9563da83bdb13b706f18c17aae4591",
+          "size": 48339934,
+          "sha256": "8973999bc9c475503350bfd7e43620d64ff2dcac4b9817cf22818ca95bcfde07",
           "minOSVersion": "26.0"
         }
       ],
@@ -498,8 +498,8 @@
           "NSLocalNetworkUsageDescription": "Dusk uses your local network to connect to media servers on your Wi-Fi."
         }
       },
-      "buildVersion": "1.6",
-      "marketingVersion": "2.0.3-fork.6"
+      "buildVersion": "1.8",
+      "marketingVersion": "2.0.3-fork.8"
     }
   ]
 }
