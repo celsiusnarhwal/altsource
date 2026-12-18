@@ -394,8 +394,8 @@
           "date": "2026-12-16T12:40:13Z",
           "localizedDescription": "Bug fixes and improvements.",
           "downloadURL": "https://git.seika.computer/celsiusnarhwal/dusk-player/releases/download/latest/Dusk.ipa",
-          "size": 94270572,
-          "sha256": "7c7f1a09622b0736c5d82e22861ec02b928e43e8560ad785e676ee7e13b21320",
+          "size": 94270568,
+          "sha256": "e9434fa92d836436ffe7845d8c49f2e150419b1361b41802437efd37e48b4d6b",
           "minOSVersion": "18.0"
         }
       ],
@@ -405,8 +405,8 @@
           "NSLocalNetworkUsageDescription": "Dusk uses your local network to connect to media servers on your Wi-Fi."
         }
       },
-      "buildVersion": "1.5",
-      "marketingVersion": "2.0.3-fork.5"
+      "buildVersion": "1.6",
+      "marketingVersion": "2.0.3-fork.6"
     },
     {
       "name": "Dusk for Apple TV",
