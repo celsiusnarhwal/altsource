@@ -389,6 +389,17 @@
       "versions": [
         {
           "version": "2.0.3",
+          "date": "2026-12-19T03:39:20Z",
+          "localizedDescription": "Bug fixes and improvements.",
+          "downloadURL": "https://git.seika.computer/celsiusnarhwal/dusk-player/releases/download/latest/Dusk.ipa",
+          "size": 94355980,
+          "sha256": "942746cf95788103d337b1e58868ab93888748395aeb78318c01cc5bbb7454ca",
+          "minOSVersion": "18.0",
+          "buildVersion": "1.13",
+          "marketingVersion": "2.0.3-fork.13"
+        },
+        {
+          "version": "2.0.3",
           "date": "2026-12-19T02:55:46Z",
           "localizedDescription": "Bug fixes and improvements.",
           "downloadURL": "https://git.seika.computer/celsiusnarhwal/dusk-player/releases/download/latest/Dusk.ipa",
@@ -422,10 +433,10 @@
         }
       ],
       "appPermissions": {
+        "entitlements": [],
         "privacy": {
           "NSLocalNetworkUsageDescription": "Dusk uses your local network to connect to media servers on your Wi-Fi."
-        },
-        "entitlements": []
+        }
       },
       "buildVersion": "1.8",
       "marketingVersion": "2.0.3-fork.8"
