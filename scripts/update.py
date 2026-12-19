@@ -85,7 +85,4 @@ for device in ["iphone", "ipad"]:
             }
         )
 
-if app != app_copy and version["date"] == app_copy["versions"][0]["date"]:
-    version["date"] = pendulum.now("utc").to_iso8601_string()
-
 altsource_file.write_text(json.dumps(altsource, indent=2))
