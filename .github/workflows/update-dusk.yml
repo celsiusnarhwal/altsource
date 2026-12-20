@@ -22,6 +22,8 @@ jobs:
   
         - ipa: Dusk-tvOS.ipa
           branch-suffix: tvOS
+    concurrency:
+      group: ${{ github.workflow }}-${{ github.ref }}
     steps:
       - name: Clone ${{ github.repository }}
         uses: actions/checkout@v7
