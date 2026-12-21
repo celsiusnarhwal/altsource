@@ -24,15 +24,8 @@ jobs:
           args: --accept-dns=false
           ping: seika
 
-      - name: Set Up uv
-        uses: astral-sh/setup-uv@v10.4.2
-
       - name: Sync Repository
-        shell: uv run --script --with httpx2 {0}
-        run: |
-          import httpx2 as httpx
-
-          client = httpx.Client(base_url="https://mirror.seika.computer/api", headers={"x-api-key": "${{ secrets.GITEA_MIRROR_API_KEY }}"})
-          repo_id = next(r["id"] for r in client.get("/github/repositories").raise_for_status().json()["repositories"] if r["fullName"] == "${{ github.repository }}")
-
-          client.post("/job/sync-repo", json={"repositoryIds": [repo_id]}).raise_for_status()
+        uses: celsiusnarhwal/gitea-mirror-sync@main
+        with:
+          url: https://mirror.seika.computer
+          token: ${{ secrets.GITEA_MIRROR_API_TOKEN }}
