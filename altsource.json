@@ -212,7 +212,7 @@
       "versions": [
         {
           "version": "21.50.4",
-          "date": "2026-12-14T12:25:13Z",
+          "date": "2026-12-21T01:17:15Z",
           "localizedDescription": "Bug fixes and improvements.",
           "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.2.2/YTKACE_1.2.2_YouTube_21.50.4.ipa",
           "size": 146182910,
@@ -220,98 +220,35 @@
           "minOSVersion": "17.0",
           "buildVersion": "21.50.4",
           "marketingVersion": "1.2.2"
-        },
-        {
-          "version": "21.49.5",
-          "date": "2026-12-08T09:47:46Z",
-          "localizedDescription": "Bug fixes and improvements.",
-          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.2.1/YTKACE_1.2.1_YouTube_21.49.5.ipa",
-          "size": 145153499,
-          "sha256": "4a4780ccd61bb62f857a43b4faf21b47854027b61026aea4ef52bd345c4b6453",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "21.47.6",
-          "date": "2026-11-23T05:44:08Z",
-          "localizedDescription": "Bug fixes and improvements.",
-          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.2.0/YTKACE_1.2.0_YouTube_21.47.6.ipa",
-          "size": 143520669,
-          "sha256": "73e6de5a8066cc1b4171e754dfb4cefb8e8b10bf554171943c45e820ae97a75d",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "21.46.3",
-          "date": "2026-11-16T04:43:48Z",
-          "localizedDescription": "Bug fixes and improvements.",
-          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.1.8/YTKACE_1.1.8_YouTube_21.46.3.ipa",
-          "size": 141821255,
-          "sha256": "5b4570509eaee80672a10f7befdc8bcef692105b887d386494b0179de82d0c4d",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "21.45.4",
-          "date": "2026-11-11T04:41:17Z",
-          "localizedDescription": "Bug fixes and improvements.",
-          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.1.7/YTKACE_1.1.7_YouTube_21.45.4.ipa",
-          "size": 140303052,
-          "sha256": "c29cc9b35fd97a34e1f9f42e244ee12bf85fa67984c9aa3e926a73fe7baa91bb",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "21.44.4",
-          "date": "2026-11-04T04:49:39Z",
-          "localizedDescription": "Bug fixes and improvements.",
-          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.1.5/YTKACE_1.1.5_YouTube_21.44.4.ipa",
-          "size": 139496330,
-          "sha256": "1236ee0969c4a119e8269e1b211373ff4fdffa68799198c962f9be288dbd6d7e",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "21.42.4",
-          "date": "2026-11-01T04:21:26Z",
-          "localizedDescription": "Bug fixes and improvements.",
-          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.1.4/YTKACE_1.1.4_YouTube_21.42.4.ipa",
-          "size": 138006169,
-          "sha256": "a7bd1ab52d34254df33b5f2479b7969bfcd538fc0bf10fb61a0f8cf13f83180f",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "21.40.5",
-          "date": "2026-10-10T18:42:29Z",
-          "localizedDescription": "Bug fixes and improvements.",
-          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.1.2/YTKACE_1.1.2_YouTube_21.40.5.ipa",
-          "size": 137298992,
-          "sha256": "7f68e0f56acd5d18155c210be1c7d7dfd9d65529ea47466c7eae9b40d5ae688e",
-          "minOSVersion": "17.0"
         }
       ],
       "appPermissions": {
         "entitlements": [
-          "com.apple.developer.coremedia.allow-alternate-video-decoder-selection",
-          "com.apple.developer.networking.multicast",
-          "aps-environment",
-          "com.apple.developer.networking.wifi-info",
-          "com.apple.developer.declared-age-range",
+          "com.apple.developer.usernotifications.communication",
           "keychain-access-groups",
-          "com.apple.security.application-groups",
-          "com.apple.developer.siri",
-          "com.apple.developer.usernotifications.time-sensitive",
-          "com.apple.developer.associated-domains",
+          "com.apple.developer.device-information.user-assigned-device-name",
           "com.apple.developer.storekit.request-data",
           "com.apple.developer.group-session",
-          "com.apple.developer.device-information.user-assigned-device-name",
-          "com.apple.developer.usernotifications.communication"
+          "com.apple.developer.declared-age-range",
+          "com.apple.developer.usernotifications.time-sensitive",
+          "aps-environment",
+          "com.apple.developer.associated-domains",
+          "com.apple.developer.coremedia.allow-alternate-video-decoder-selection",
+          "com.apple.developer.siri",
+          "com.apple.developer.networking.wifi-info",
+          "com.apple.developer.networking.multicast",
+          "com.apple.security.application-groups"
         ],
         "privacy": {
           "NSPhotoLibraryUsageDescription": "This lets you upload media you've already created.",
           "NSUserTrackingUsageDescription": "To personalize ads and provide ad measurement, YouTube will link activity from this app with activity from non-Google apps and websites.",
           "NSMicrophoneUsageDescription": "This lets you include audio with your videos and search using your voice.",
-          "NSLocationWhenInUseUsageDescription": "This enables local content discovery, improved recommendations, and enhanced search results.",
           "NSLocalNetworkUsageDescription": "Access to your network allows YouTube to discover and connect to devices such as your TV.",
-          "NSBluetoothPeripheralUsageDescription": "YouTube needs bluetooth access to scan for nearby Cast devices.",
+          "NSCameraUsageDescription": "This lets you create videos using the app.",
           "NSAppleMusicUsageDescription": "This lets you add your own audio files to your videos.",
           "NSContactsUsageDescription": "Your contacts will be sent to YouTube servers to help you find friends to share videos with.",
-          "NSCameraUsageDescription": "This lets you create videos using the app."
+          "NSBluetoothPeripheralUsageDescription": "YouTube needs bluetooth access to scan for nearby Cast devices.",
+          "NSLocationWhenInUseUsageDescription": "This enables local content discovery, improved recommendations, and enhanced search results."
         }
       },
       "buildVersion": "21.50.4",
