@@ -30,3 +30,7 @@ jobs:
           url: https://mirror.seika.computer
           token: ${{ secrets.GITEA_MIRROR_API_TOKEN }}
           wait-until-finished: true
+          repos: |
+            ${{ github.repository }}
+            celsiusnarhwal/dusk-player
+            celsiusnarhwal/Feather
