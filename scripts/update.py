@@ -1,14 +1,4 @@
-# /// script
-# requires-python = ">=3.14"
-# dependencies = [
-#     "httpx2>=2.13.1",
-#     "pillow>=12.3.0",
-#     "pendulum>=3.3.0",
-# ]
-# ///
-
 import argparse
-import copy
 import json
 import plistlib
 import sys
@@ -18,7 +8,6 @@ from pathlib import Path
 from zipfile import ZipFile
 
 import httpx2 as httpx
-import pendulum
 from PIL import Image
 
 parser = argparse.ArgumentParser()
@@ -50,9 +39,9 @@ app = next(
     if app["bundleIdentifier"] == info_plist["CFBundleIdentifier"]
 )
 
-version = app["versions"][0]
-
-app_copy = copy.deepcopy(app)
+latest_version = app["versions"][0]
+app["versions"].clear()
+app["versions"].append(latest_version)
 
 app.update(
     {
@@ -65,7 +54,8 @@ app.update(
 app["versions"][0].update(
     {
         "buildVersion": info_plist["CFBundleVersion"],
-        "marketingVersion": args.marketing_version or info_plist["CFBundleShortVersionString"],
+        "marketingVersion": args.marketing_version
+        or info_plist["CFBundleShortVersionString"],
     }
 )
 

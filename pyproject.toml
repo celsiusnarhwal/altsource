@@ -1,0 +1,16 @@
+[project]
+name = "altsource"
+version = "0.1.0"
+authors = [
+    { name = "celsius narhwal", email = "hello@celsiusnarhwal.dev" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "httpx2>=2.18.1",
+    "pendulum>=3.3.0",
+    "pillow>=13.0.0",
+]
+
+[build-system]
+requires = ["pdm-backend"]
+build-backend = "pdm.backend"
