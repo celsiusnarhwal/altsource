@@ -29,3 +29,4 @@ jobs:
         with:
           url: https://mirror.seika.computer
           token: ${{ secrets.GITEA_MIRROR_API_TOKEN }}
+          wait-until-finished: true
