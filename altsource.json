@@ -425,14 +425,14 @@
       "versions": [
         {
           "version": "2.1.0",
-          "date": "2026-12-23T04:34:34Z",
+          "date": "2026-12-23T14:46:37Z",
           "localizedDescription": "Bug fixes and improvements.",
           "downloadURL": "https://git.seika.computer/celsiusnarhwal/dusk-player/releases/download/latest/Dusk-tvOS.ipa",
-          "size": 48552242,
-          "sha256": "48803d1795423bfcff09494645aa7990b6f87a3aacf60fd2801991a19ed3499f",
+          "size": 48575401,
+          "sha256": "16c6adab0958df085c7a923b9f85885ad9b7b4396d433e5e966858fccaba2a53",
           "minOSVersion": "26.0",
-          "buildVersion": "1.6",
-          "marketingVersion": "2.1.0-fork.6"
+          "buildVersion": "1.7",
+          "marketingVersion": "2.1.0-fork.7"
         }
       ],
       "appPermissions": {
