@@ -425,23 +425,23 @@
       "versions": [
         {
           "version": "2.1.0",
-          "date": "2026-12-23T20:54:07Z",
+          "date": "2026-12-23T22:05:12Z",
           "localizedDescription": "Bug fixes and improvements.",
           "downloadURL": "https://git.seika.computer/celsiusnarhwal/dusk-player/releases/download/latest/Dusk-tvOS.ipa",
-          "size": 48575401,
-          "sha256": "16c6adab0958df085c7a923b9f85885ad9b7b4396d433e5e966858fccaba2a53",
+          "size": 48359838,
+          "sha256": "ab281f0d80c39277650ed0835090a44b929c6314a7cfa9cb4a8f33adc95029f3",
           "minOSVersion": "26.0",
-          "buildVersion": "1.7",
-          "marketingVersion": "2.1.0-fork.7"
+          "buildVersion": "1.8",
+          "marketingVersion": "2.1.0-fork.8"
         }
       ],
       "appPermissions": {
-        "privacy": {
-          "NSLocalNetworkUsageDescription": "Dusk uses your local network to connect to media servers on your Wi-Fi."
-        },
         "entitlements": [
           "com.apple.security.application-groups"
-        ]
+        ],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Dusk uses your local network to connect to media servers on your Wi-Fi."
+        }
       },
       "buildVersion": "1.8",
       "marketingVersion": "2.0.3-fork.8"
