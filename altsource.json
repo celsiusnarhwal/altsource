@@ -330,14 +330,14 @@
       "versions": [
         {
           "version": "2.1.0",
-          "date": "2026-12-23T14:41:43Z",
+          "date": "2026-12-23T23:27:13Z",
           "localizedDescription": "Bug fixes and improvements.",
           "downloadURL": "https://git.seika.computer/celsiusnarhwal/dusk-player/releases/download/latest/Dusk.ipa",
-          "size": 87494382,
-          "sha256": "0a6c051d2c169ad7560aa9f921c34f2f69539e698a0be6a03bb181e3fa325ad4",
+          "size": 86357397,
+          "sha256": "491e99b264d724903d2897726e077d35943f3c777c3076b64842e88fb882c4a0",
           "minOSVersion": "18.0",
-          "buildVersion": "1.7",
-          "marketingVersion": "2.1.0-fork.7"
+          "buildVersion": "1.8",
+          "marketingVersion": "2.1.0-fork.8"
         }
       ],
       "appPermissions": {
