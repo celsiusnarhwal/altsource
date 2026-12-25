@@ -127,7 +127,7 @@
       "developerName": "Google and YTKACE contributors",
       "subtitle": "A free and open-source YouTube enhancer",
       "localizedDescription": "YTKACE is an enhancement mod for YouTube. For more information, visit YTKACE's repository: https://github.com/itzzace/ytkace",
-      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/01/77/e7/0177e7c3-4911-c8e3-3a9f-c3b4c25ccad0/logo_youtube_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/100x100bb.jpg",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cf/ba/d3/cfbad38b-4063-8c53-7905-955799cb51fa/logo_youtube_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/100x100bb.jpg",
       "tintColor": "#FF0033",
       "category": "photo-video",
       "screenshots": {
@@ -211,44 +211,44 @@
       },
       "versions": [
         {
-          "version": "21.50.4",
-          "date": "2026-12-21T01:17:15Z",
+          "version": "21.51.1",
+          "date": "2026-12-25T05:33:25Z",
           "localizedDescription": "Bug fixes and improvements.",
-          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.2.2/YTKACE_1.2.2_YouTube_21.50.4.ipa",
-          "size": 146182910,
-          "sha256": "6f12f3fe82c502b6b31543a9ab62ecf1de3fdb6d5a92f224a0d9b4ba3631345b",
+          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.1/YTKACE_1.3.1_YouTube_21.51.1.ipa",
+          "size": 146940564,
+          "sha256": "a8a282cec9a94c4c74ee213891549af2dde6fc5a9217078923124715ac16cf06",
           "minOSVersion": "17.0",
-          "buildVersion": "21.50.4",
-          "marketingVersion": "1.2.2"
+          "buildVersion": "21.51.1",
+          "marketingVersion": "1.3.1"
         }
       ],
       "appPermissions": {
         "entitlements": [
-          "com.apple.developer.usernotifications.communication",
-          "keychain-access-groups",
-          "com.apple.developer.device-information.user-assigned-device-name",
+          "aps-environment",
           "com.apple.developer.storekit.request-data",
           "com.apple.developer.group-session",
-          "com.apple.developer.declared-age-range",
-          "com.apple.developer.usernotifications.time-sensitive",
-          "aps-environment",
           "com.apple.developer.associated-domains",
-          "com.apple.developer.coremedia.allow-alternate-video-decoder-selection",
+          "com.apple.developer.device-information.user-assigned-device-name",
+          "com.apple.developer.usernotifications.time-sensitive",
+          "com.apple.developer.declared-age-range",
+          "com.apple.developer.usernotifications.communication",
+          "com.apple.developer.networking.multicast",
+          "com.apple.security.application-groups",
+          "keychain-access-groups",
           "com.apple.developer.siri",
           "com.apple.developer.networking.wifi-info",
-          "com.apple.developer.networking.multicast",
-          "com.apple.security.application-groups"
+          "com.apple.developer.coremedia.allow-alternate-video-decoder-selection"
         ],
         "privacy": {
-          "NSPhotoLibraryUsageDescription": "This lets you upload media you've already created.",
-          "NSUserTrackingUsageDescription": "To personalize ads and provide ad measurement, YouTube will link activity from this app with activity from non-Google apps and websites.",
-          "NSMicrophoneUsageDescription": "This lets you include audio with your videos and search using your voice.",
-          "NSLocalNetworkUsageDescription": "Access to your network allows YouTube to discover and connect to devices such as your TV.",
-          "NSCameraUsageDescription": "This lets you create videos using the app.",
-          "NSAppleMusicUsageDescription": "This lets you add your own audio files to your videos.",
           "NSContactsUsageDescription": "Your contacts will be sent to YouTube servers to help you find friends to share videos with.",
+          "NSLocalNetworkUsageDescription": "Access to your network allows YouTube to discover and connect to devices such as your TV.",
           "NSBluetoothPeripheralUsageDescription": "YouTube needs bluetooth access to scan for nearby Cast devices.",
-          "NSLocationWhenInUseUsageDescription": "This enables local content discovery, improved recommendations, and enhanced search results."
+          "NSPhotoLibraryUsageDescription": "This lets you upload media you've already created.",
+          "NSMicrophoneUsageDescription": "This lets you include audio with your videos and search using your voice.",
+          "NSLocationWhenInUseUsageDescription": "This enables local content discovery, improved recommendations, and enhanced search results.",
+          "NSAppleMusicUsageDescription": "This lets you add your own audio files to your videos.",
+          "NSUserTrackingUsageDescription": "To personalize ads and provide ad measurement, YouTube will link activity from this app with activity from non-Google apps and websites.",
+          "NSCameraUsageDescription": "This lets you create videos using the app."
         }
       },
       "buildVersion": "21.50.4",
