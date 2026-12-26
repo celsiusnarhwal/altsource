@@ -212,7 +212,7 @@
       "versions": [
         {
           "version": "21.51.1",
-          "date": "2026-12-25T05:33:25Z",
+          "date": "2026-12-26T05:34:08Z",
           "localizedDescription": "Bug fixes and improvements.",
           "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.1/YTKACE_1.3.1_YouTube_21.51.1.ipa",
           "size": 146940564,
@@ -223,33 +223,33 @@
         }
       ],
       "appPermissions": {
-        "entitlements": [
-          "aps-environment",
-          "com.apple.developer.storekit.request-data",
-          "com.apple.developer.group-session",
-          "com.apple.developer.associated-domains",
-          "com.apple.developer.device-information.user-assigned-device-name",
-          "com.apple.developer.usernotifications.time-sensitive",
-          "com.apple.developer.declared-age-range",
-          "com.apple.developer.usernotifications.communication",
-          "com.apple.developer.networking.multicast",
-          "com.apple.security.application-groups",
-          "keychain-access-groups",
-          "com.apple.developer.siri",
-          "com.apple.developer.networking.wifi-info",
-          "com.apple.developer.coremedia.allow-alternate-video-decoder-selection"
-        ],
         "privacy": {
-          "NSContactsUsageDescription": "Your contacts will be sent to YouTube servers to help you find friends to share videos with.",
-          "NSLocalNetworkUsageDescription": "Access to your network allows YouTube to discover and connect to devices such as your TV.",
-          "NSBluetoothPeripheralUsageDescription": "YouTube needs bluetooth access to scan for nearby Cast devices.",
-          "NSPhotoLibraryUsageDescription": "This lets you upload media you've already created.",
-          "NSMicrophoneUsageDescription": "This lets you include audio with your videos and search using your voice.",
-          "NSLocationWhenInUseUsageDescription": "This enables local content discovery, improved recommendations, and enhanced search results.",
+          "NSCameraUsageDescription": "This lets you create videos using the app.",
           "NSAppleMusicUsageDescription": "This lets you add your own audio files to your videos.",
           "NSUserTrackingUsageDescription": "To personalize ads and provide ad measurement, YouTube will link activity from this app with activity from non-Google apps and websites.",
-          "NSCameraUsageDescription": "This lets you create videos using the app."
-        }
+          "NSLocalNetworkUsageDescription": "Access to your network allows YouTube to discover and connect to devices such as your TV.",
+          "NSBluetoothPeripheralUsageDescription": "YouTube needs bluetooth access to scan for nearby Cast devices.",
+          "NSLocationWhenInUseUsageDescription": "This enables local content discovery, improved recommendations, and enhanced search results.",
+          "NSContactsUsageDescription": "Your contacts will be sent to YouTube servers to help you find friends to share videos with.",
+          "NSMicrophoneUsageDescription": "This lets you include audio with your videos and search using your voice.",
+          "NSPhotoLibraryUsageDescription": "This lets you upload media you've already created."
+        },
+        "entitlements": [
+          "com.apple.developer.storekit.request-data",
+          "com.apple.developer.networking.multicast",
+          "aps-environment",
+          "com.apple.developer.coremedia.allow-alternate-video-decoder-selection",
+          "com.apple.developer.group-session",
+          "com.apple.developer.networking.wifi-info",
+          "com.apple.developer.declared-age-range",
+          "com.apple.developer.device-information.user-assigned-device-name",
+          "com.apple.developer.usernotifications.time-sensitive",
+          "com.apple.developer.associated-domains",
+          "com.apple.developer.usernotifications.communication",
+          "keychain-access-groups",
+          "com.apple.security.application-groups",
+          "com.apple.developer.siri"
+        ]
       },
       "buildVersion": "21.50.4",
       "marketingVersion": "1.2.2"
