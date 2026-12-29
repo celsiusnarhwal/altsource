@@ -53,12 +53,12 @@ s3 = boto3.client(
     aws_secret_access_key=os.getenv("BUCKET_SECRET_ACCESS_KEY"),
 )
 
-s3.upload_file(app_icon.resolve(), os.getenv("BUCKET_NAME"), app["bundleIdentifier"])
+s3.upload_file(app_icon.resolve(), os.getenv("BUCKET_NAME"), app["bundleIdentifier"] + ".png")
 
 app.update(
     {
         "localizedDescription": args.description,
-        "iconURL": f"https://altsource-icons.celsiusnarhwal.dev/{app["bundleIdentifier"]}",
+        "iconURL": f"https://altsource-icons.celsiusnarhwal.dev/{app["bundleIdentifier"]}.png",
         # "screenshots": defaultdict(list),
     }
 )
