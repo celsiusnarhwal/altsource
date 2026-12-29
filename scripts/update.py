@@ -54,7 +54,7 @@ s3 = boto3.client(
     aws_secret_access_key=os.getenv("BUCKET_SECRET_ACCESS_KEY"),
 )
 
-s3.upload_file(app_icon.resolve(), os.getenv("BUCKET_NAME"), app["bundleIdentifier"] + app_icon.suffix, ExtraArtgs={"ContentType": mimetypes.guess_type(app_icon)[0]})
+s3.upload_file(app_icon.resolve(), os.getenv("BUCKET_NAME"), app["bundleIdentifier"] + app_icon.suffix, ExtraArgs={"ContentType": mimetypes.guess_type(app_icon)[0]})
 
 app.update(
     {
