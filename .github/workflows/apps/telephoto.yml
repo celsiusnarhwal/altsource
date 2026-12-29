@@ -1,0 +1,105 @@
+name: Update Telephoto
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+
+  workflow_dispatch:
+
+jobs:
+  update:
+    name: Update Telephoto
+    runs-on: macos-26-intel
+    permissions:
+      id-token: write
+      contents: write
+      pull-requests: write
+    steps:
+      - name: Clone ${{ github.repository }}
+        uses: actions/checkout@v7
+
+      - name: Set Up uv
+        uses: astral-sh/setup-uv@v10.2.0
+
+      - name: Connect to Tailscale
+        uses: tailscale/github-action@v4
+        with:
+          oauth-client-id: ${{ secrets.TS_CLIENT_ID }}
+          audience: ${{ secrets.TS_AUDIENCE }}
+          tags: tag:github-actions
+          args: --accept-dns=false
+          ping: seika
+
+        # https://github.com/tailscale/github-action/issues/315
+      - name: Restore DNS
+        run: sudo networksetup -setdnsservers Ethernet Empty
+
+      - name: Download AltServer
+        run: |
+          curl -fsSLO --retry 5 --retry-delay 5 https://files.seika.computer/altserver.zip
+          unzip altserver.zip -d altserver
+      
+      - name: Get IPA Info
+        id: ipa
+        shell: uvx --with semver xonsh {0}
+        run: |
+          import semver
+          
+          echo "url=https://git.seika.computer/celsiusnarhwal/telephoto/releases/download/latest/Telephoto.ipa" >> $GITHUB_OUTPUT
+
+          marketing_version = $(curl -fsSL https://git.seika.computer/api/v1/repos/celsiusnarhwal/dusk-player/releases/latest | jq -r .tag_name).lstrip("v")
+
+          try:
+            semver.Version.parse(marketing_version)
+          except ValueError:
+            pass
+          else:
+            echo f"marketing_version={marketing_version}" >> $GITHUB_OUTPUT
+
+      - name: Download Telephoto
+        run: curl -fsSLO ${{ steps.ipa.outputs.url }}
+
+      - name: Update AltSource (altsource CLI)
+        run: |
+          altserver/AltServer.app/Contents/MacOS/altsource update altsource.json \
+          --ipa ${{ matrix.ipa }} \
+          --version-download-url ${{ steps.ipa.outputs.url }} \
+          --app-name "Telephoto" \
+          --app-developer "celsius narhwal" \
+          --app-subtitle "Take screenshots of your Apple TV" \
+          --app-tint-color "#352DB0" \
+          --app-category utilities
+
+      - name: Update AltSource (Manual)
+        run: |
+          uv run ${{ github.workspace }}/scripts/update.py \
+          --ipa ${{ matrix.ipa }} \
+          --marketing-version ${{ steps.ipa.outputs.marketing_version }} \
+        env:
+          BUCKET_NAME: ${{ secrets.BUCKET_NAME }}
+          BUCKET_ENDPOINT_URL: ${{ secrets.BUCKET_ENDPOINT_URL }}
+          BUCKET_ACCESS_KEY_ID: ${{ secrets.BUCKET_ACCESS_KEY_ID }}
+          BUCKET_SECRET_ACCESS_KEY: ${{ secrets.BUCKET_SECRET_ACCESS_KEY }}
+
+
+      - name: Create Pull Request
+        id: pr
+        uses: peter-evans/create-pull-request@v8
+        with:
+          add-paths: altsource.json
+          sign-commits: true
+          branch: create-pull-request/update-${{ github.run_id }}-${{ github.run_attempt }}-${{ matrix.ipa }}
+          
+      - name: Get GitHub Token for ${{ github.repository }}
+        id: token
+        uses: qoomon/actions--access-token@v4
+        with:
+          permissions: |
+            contents: write
+            pull-requests: write
+
+      - name: Merge Pull Request
+        if: ${{ steps.pr.outputs.pull-request-number }}
+        run: gh pr merge --squash --delete-branch ${{ steps.pr.outputs.pull-request-number }}
+        env:
+          GH_TOKEN: ${{ steps.token.outputs.token }}
