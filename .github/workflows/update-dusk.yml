@@ -87,6 +87,12 @@ jobs:
           --app-store-bundle-id com.dusk-player.app \
           --marketing-version ${{ steps.ipa.outputs.marketing_version }} \
           --description "Dusk is a free and open-source Plex client. For more information, visit Dusk's website: https://getdusk.app"
+        env:
+          BUCKET_NAME: ${{ secrets.BUCKET_NAME }}
+          BUCKET_ENDPOINT_URL: ${{ secrets.BUCKET_ENDPOINT_URL }}
+          BUCKET_ACCESS_KEY_ID: ${{ secrets.BUCKET_ACCESS_KEY_ID }}
+          BUCKET_SECRET_ACCESS_KEY: ${{ secrets.BUCKET_SECRET_ACCESS_KEY }}
+
 
       - name: Create Pull Request
         id: pr
