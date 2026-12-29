@@ -445,6 +445,53 @@
       },
       "buildVersion": "1.8",
       "marketingVersion": "2.0.3-fork.8"
+    },
+    {
+      "name": "Telephoto",
+      "bundleIdentifier": "com.celsiusnarhwal.telephoto",
+      "developerName": "celsius narhwal",
+      "subtitle": "Take screenshots of your Apple TV",
+      "localizedDescription": "",
+      "iconURL": "https://altsource-icons.celsiusnarhwal.dev/com.celsiusnarhwal.telephoto.png",
+      "tintColor": "#352DB0",
+      "category": "utilities",
+      "screenshots": [
+        {
+          "imageURL": "https://picsum.photos/seed/com.celsiusnarhwal.telephoto_1/1284/2778",
+          "height": 2778,
+          "width": 1284
+        },
+        {
+          "imageURL": "https://picsum.photos/seed/com.celsiusnarhwal.telephoto_2/1284/2778",
+          "height": 2778,
+          "width": 1284
+        },
+        {
+          "imageURL": "https://picsum.photos/seed/com.celsiusnarhwal.telephoto_3/1284/2778",
+          "height": 2778,
+          "width": 1284
+        }
+      ],
+      "versions": [
+        {
+          "version": "0.1.1",
+          "date": "2026-12-29T21:28:34Z",
+          "localizedDescription": "Bug fixes and improvements.",
+          "downloadURL": "https://git.seika.computer/celsiusnarhwal/telephoto/releases/download/latest/Telephoto.ipa",
+          "size": 1047919,
+          "sha256": "9c8adb684d29f1ffc70148fbcd924a4dedd0a5d728db06e4d3ca7f43bfc52e1a",
+          "minOSVersion": "17.0",
+          "buildVersion": "5",
+          "marketingVersion": "2.1.0-fork.25"
+        }
+      ],
+      "appPermissions": {
+        "privacy": {
+          "NSPhotoLibraryAddUsageDescription": "Telephoto saves a screenshot to your photo library when you ask it to.",
+          "NSLocalNetworkUsageDescription": "Telephoto uses your local network to find your Apple TV and take screenshots of it."
+        },
+        "entitlements": []
+      }
     }
   ]
 }
