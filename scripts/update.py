@@ -14,7 +14,7 @@ import mimetypes
 
 parser = argparse.ArgumentParser()
 parser.add_argument("--ipa", required=True)
-parser.add_argument("--app-store-bundle-id", required=True)
+parser.add_argument("--app-store-bundle-id", required=False)
 parser.add_argument("--marketing-version", default=None)
 parser.add_argument("--description", default="")
 args = parser.parse_args(sys.argv[1:])
