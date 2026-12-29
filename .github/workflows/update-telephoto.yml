@@ -62,7 +62,7 @@ jobs:
       - name: Update AltSource (altsource CLI)
         run: |
           altserver/AltServer.app/Contents/MacOS/altsource update altsource.json \
-          --ipa ${{ matrix.ipa }} \
+          --ipa Telephoto.ipa \
           --version-download-url ${{ steps.ipa.outputs.url }} \
           --app-name "Telephoto" \
           --app-developer "celsius narhwal" \
@@ -73,7 +73,7 @@ jobs:
       - name: Update AltSource (Manual)
         run: |
           uv run ${{ github.workspace }}/scripts/update.py \
-          --ipa ${{ matrix.ipa }} \
+          --ipa Telephoto.ipa \
           --marketing-version ${{ steps.ipa.outputs.marketing_version }} \
         env:
           BUCKET_NAME: ${{ secrets.BUCKET_NAME }}
