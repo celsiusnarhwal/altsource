@@ -1,0 +1,24 @@
+- name: Rain
+  repo: https://github.com/ra1ncord/raintweak
+  pattern: 'RainTweak\.ipa'
+  description: A client modification for Discord
+  developer: Discord Inc. and Rain contributors
+  color: '#5865F2'
+  category: social
+  app-store-bundle-id: com.hammerandchisel.rain
+
+- name: YTKACE
+  repo: https://github.com/itzzace/ytkace
+  pattern: 'YTKACE_\d+\.\d+\.\d+_YouTube_\d+\.\d+\.\d+\.ipa'
+  description: A free and open-source YouTube enhancer
+  developer: Google and YTKACE contributors
+  color: '#FF0033'
+  category: photo-video
+  app-store-bundle-id: com.google.ios.youtube
+
+- name: Dusk
+  repo: https://github.com/celsiusnarhwal/dusk
+  app-store-bundle-id: com.dusk-player-app
+
+- name: Telephoto
+  repo: https://github.com/celsiusnarhwal/telephoto

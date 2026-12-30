@@ -1,0 +1,146 @@
+name: Update Apps
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+
+  workflow_dispatch:
+    inputs:
+      app:
+        description: The app to update. Leave empty for all apps.
+        type: string
+        required: false
+
+
+jobs:
+  select-apps:
+    name: Select Apps
+    runs-on: ubuntu-latest
+    steps:
+      - name: Clone ${{ github.repository }}
+        uses: actions/checkout@v7
+
+      - name: Set Up uv
+        uses: astral-sh/setup-uv@v10.2.0
+
+      - name: Select Apps
+        id: apps
+        run: uv run ${{ github.workspace }}/altsource/select_app.py
+
+    outputs:
+      apps: ${{ steps.apps.outputs.apps }}
+
+  update-apps:
+    name: Update ${{ matrix.app.name }}
+    runs-on: macos-26-intel
+    needs: select-apps
+    permissions:
+      contents: read
+      id-token: write
+    env:
+      me: celsiusnarhwal
+    strategy:
+      matrix:
+        app: ${{ fromJSON(needs.select-apps.outputs.apps) }}
+
+    steps:
+      - name: Clone ${{ github.repository }}
+        uses: actions/checkout@v7
+
+      - name: Set up uv
+        uses: astral-sh/setup-uv@v10.2.0
+
+      - name: Connect to Tailscale
+        uses: tailscale/github-action@v4
+        with:
+          oauth-client-id: ${{ secrets.TS_CLIENT_ID }}
+          audience: ${{ secrets.TS_AUDIENCE }}
+          tags: tag:github-actions
+          args: --accept-dns=false
+          ping: seika
+
+        # https://github.com/tailscale/github-action/issues/315
+      - name: Restore DNS
+        run: sudo networksetup -setdnsservers Ethernet Empty
+
+      - name: Download AltServer
+        if: ${{ !matrix.app.is_private }}
+        run: |
+          curl -fsSLO https://files.seika.computer/altserver.zip
+          unzip altserver.zip -d altserver
+
+      - name: Get release info
+        id: release-obj
+        if: ${{ !matrix.app.is_private }}
+        run: uv run ${{ github.workspace }}/altsource/get_release_info.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+
+      - name: Convert release info to GitHub object
+        id: release
+        if: ${{ !matrix.app.is_private }}
+        run: echo "release=${{ fromJSON(steps.release-obj.outputs.release) }}" >> ${GITHUB_OUTPUT}
+
+      - name: Download ${{ matrix.app.name }}
+        if: ${{ !matrix.app.is_private }}
+        run: curl -fsSL0 ${{ steps.release.outputs.release.ipa_url }}
+
+      - name: Update AltSource (altsource CLI)
+        if: ${{ !matrix.app.is_private }}
+        run: |
+          altserver/AltServer.app/Contents/MacOS/altsource update altsource.json \
+          --ipa "${{ steps.release.outputs.release.ipa_name }}" \
+          --version-download-url "${{ steps.release.outputs.release.ipa_url }}" \
+          --app-name "${{ matrix.app.name }} "\
+          --app-developer "${{ matrix.app.developer }}"
+          --app-subtitle "${{ matrix.app.description }}"
+          --app-tint-color "${{ matrix.app.color }}"
+          --app-category "${{ matrix.app.category }} \
+
+      - name: Get GitHub token for app repository
+        id: app-repo-token
+        if: ${{ matrix.app.is_private }}
+        uses: qoomon/actions--access-token@v4
+        with:
+          repositories: ${{ matrix.app.repo_slug }}
+          permissions: |
+            contents: read
+
+      - name: Update AltSource (manual)
+        run: |
+          uv run ${{ github.workspace }}/altsource/update.py \
+          --app "${{ toJSON(matrix.app) }}" \
+          --release "${{ steps.release-obj.outputs.release }}"
+        env:
+          GH_TOKEN: ${{ steps.app-repo-token.outputs.token }}
+
+      - name: Create pull request
+        id: pr
+        uses: peter-evans/create-pull-request@v8
+        with:
+          add-paths: altsource.json
+          sign-commits: true
+
+      - name: Get GitHub token for ${{ github.repository }}
+        id: this-repo-token
+        if: ${{ steps.pr.outputs.pull-request-number }}
+        uses: qoomon/actions--access-token@v4
+        with:
+          permissions: |
+            contents: write
+            pull-requests: write
+
+      - name: Merge pull request
+        if: ${{ steps.pr.outputs.pull-request.number }}
+        run: gh pr merge --squash --delete ${{ steps.pr.outputs.pull-request-number }}
+        env:
+          GH_TOKEN: ${{ steps.token.outputs.token }}
+          
+          
+          
+          
+          
+          
+          
+          
+          

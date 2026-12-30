@@ -10,20 +10,22 @@ from zipfile import ZipFile
 import httpx2 as httpx
 from PIL import Image
 
+from altsource.types import App
+
 parser = argparse.ArgumentParser()
 parser.add_argument("--ipa", required=True)
-parser.add_argument("--app-store-bundle-id", required=True)
-parser.add_argument("--marketing-version", default=None)
-parser.add_argument("--description", default="")
+parser.add_argument("--app", required=True)
 args = parser.parse_args(sys.argv[1:])
 
 altsource_file = Path("altsource.json")
 altsource = json.loads(altsource_file.read_text())
 
+app = App.model_validate(args.app)
+
 itunes_metadata = (
     httpx.get(
         "https://itunes.apple.com/lookup",
-        params={"bundleId": args.app_store_bundle_id},
+        params={"bundleId": args.app},
     )
     .raise_for_status()
     .json()["results"][0]
