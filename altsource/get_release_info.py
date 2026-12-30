@@ -28,7 +28,7 @@ if app.is_private:
     body = release_info.body
 
     altstore_json_url = next(
-        a.browser_download_url for a in release_info.assets if a.name == "altstore_json"
+        a.browser_download_url for a in release_info.assets if a.name == "altstore.json"
     )
     altstore_json = httpx.get(altstore_json_url).raise_for_status().json()
 else:
