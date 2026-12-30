@@ -1,27 +1,34 @@
 import re
 import typing as t
 
-import semver
-from pydantic import BaseModel, HttpUrl, computed_field
+from pydantic import (
+    BaseModel,
+    HttpUrl,
+    computed_field,
+    model_validator,
+)
 from pydantic_extra_types.semantic_version import SemanticVersion
 
 
 class App(BaseModel):
     name: str
     repo: HttpUrl
-    developer: str
+    developer: str | None = None
     pattern: re.Pattern | None = None
     description: str | None = None
-    category: t.Literal[
-        "developer",
-        "entertainment",
-        "games",
-        "lifestyle",
-        "other",
-        "photo-video",
-        "social",
-        "utilities",
-    ]
+    category: (
+        t.Literal[
+            "developer",
+            "entertainment",
+            "games",
+            "lifestyle",
+            "other",
+            "photo-video",
+            "social",
+            "utilities",
+        ]
+        | None
+    ) = None
     app_store_bundle_id: str | None = None
 
     @computed_field
@@ -43,6 +50,15 @@ class App(BaseModel):
     @property
     def is_private(self) -> bool:
         return self.repo_owner == "celsiusnarhwal"
+
+    @model_validator(mode="after")
+    def validate_public_fields(self) -> t.Self:
+        if not self.is_private:
+            for field in ["developer", "pattern", "category", "description"]:
+                if getattr(self, field) is None:
+                    raise ValueError(f"Field {field} is required for public apps")
+
+        return self
 
 
 class Release(BaseModel):
