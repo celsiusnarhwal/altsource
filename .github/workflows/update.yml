@@ -125,7 +125,6 @@ jobs:
 
       - name: Get GitHub token for ${{ github.repository }}
         id: this-repo-token
-        if: ${{ steps.pr.outputs.pull-request-number }}
         uses: qoomon/actions--access-token@v4
         with:
           permissions: |
