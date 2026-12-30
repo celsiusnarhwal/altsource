@@ -81,6 +81,7 @@ jobs:
         if: ${{ !matrix.app.is_private }}
         run: uv run ${{ github.workspace }}/altsource/get_release_info.py
         env:
+          APP: ${{ matrix.app }}
           GH_TOKEN: ${{ github.token }}
 
       - name: Convert release info to GitHub object
