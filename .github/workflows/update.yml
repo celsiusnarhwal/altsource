@@ -41,6 +41,8 @@ jobs:
     strategy:
       matrix:
         app: ${{ fromJSON(needs.select-apps.outputs.apps) }}
+    concurrency:
+      group: ${{ matrix.app.repo }}
     env:
       APP: ${{ toJSON(matrix.app) }}
     steps:
