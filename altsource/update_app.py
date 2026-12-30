@@ -93,7 +93,9 @@ else:
     with ZipFile(release.ipa_name) as archive:
         app_icon = BytesIO(
             archive.read(
-                fnmatch.filter(archive.namelist(), "Payload/*.app/AppIcon60x60@2x")[0]
+                fnmatch.filter(archive.namelist(), "Payload/*.app/AppIcon60x60@2x.png")[
+                    0
+                ]
             )
         )
 
