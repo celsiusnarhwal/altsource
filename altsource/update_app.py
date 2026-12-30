@@ -28,11 +28,6 @@ with ZipFile(release.ipa_name) as archive:
 
 if app.is_private:
     hachitool.notice(f"Getting altstore.json file for {app.repo_slug}")
-
-    forgejo = PyforgejoApi(
-        base_url="https://git.seika.computer/api/v1", api_key=os.getenv("FORGEJO_TOKEN")
-    )
-
     altsource: dict = always_merger.merge(altsource, release.altstore_json)  # ty: ignore[invalid-assignment]
 
 app_entry: dict = next(
