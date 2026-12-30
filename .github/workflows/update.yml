@@ -101,7 +101,7 @@ jobs:
           --app-developer "${{ matrix.app.developer }}" \
           --app-subtitle "${{ matrix.app.description }}" \
           --app-tint-color "${{ matrix.app.color }}" \
-          --app-category "${{ matrix.app.category }} \
+          --app-category "${{ matrix.app.category }}" \
 
       - name: Get GitHub token for app repository
         id: app-repo-token
