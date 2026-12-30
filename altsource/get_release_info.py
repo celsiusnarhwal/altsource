@@ -19,7 +19,7 @@ if app.is_private:
         app.repo_owner, app.repo_name
     )
 
-    ipa = next(a for a in release_info.assets if re.match(app.pattern, a["name"]))  # ty: ignore[no-matching-overload]
+    ipa = next(a for a in release_info.assets if re.match(app.pattern, a.name))  # ty: ignore[no-matching-overload]
 
     ipa_name = ipa.name
     ipa_url = ipa.browser_download_url
