@@ -22,14 +22,14 @@
   slug: dusk
   repo: https://github.com/celsiusnarhwal/dusk-player
   include: [dusk-tvos]
-  app_store_bundle_id: com.dusk-player-app
+  app_store_bundle_id: com.dusk-player.app
   pattern: 'Dusk\.ipa'
 
 - name: Dusk for Apple TV
   slug: dusk-tvos
   repo: https://github.com/celsiusnarhwal/dusk-player
   include: [dusk]
-  app_store_bundle_id: com.dusk-player-app
+  app_store_bundle_id: com.dusk-player.app
   pattern: 'Dusk-tvOS\.ipa'
 
 - name: Telephoto
