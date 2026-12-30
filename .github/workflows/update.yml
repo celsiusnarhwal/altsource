@@ -95,7 +95,7 @@ jobs:
         if: ${{ !matrix.app.is_private }}
         run: |
           altserver/AltServer.app/Contents/MacOS/altsource update altsource.json \
-          --ipa "${{ fromJSON(steps.release.outputs.release.)ipa_name }}" \
+          --ipa "${{ fromJSON(steps.release.outputs.release).ipa_name }}" \
           --version-download-url "${{ fromJSON(steps.release.outputs.release).ipa_url }}" \
           --app-name "${{ matrix.app.name }} "\
           --app-developer "${{ matrix.app.developer }}"
