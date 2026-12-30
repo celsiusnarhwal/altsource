@@ -123,13 +123,6 @@ jobs:
           S3_SECRET_ACCESS_KEY: ${{ secrets.S3_SECRET_ACCESS_KEY }}
           GH_TOKEN: ${{ steps.app-repo-token.outputs.token }}
 
-      - name: Create pull request
-        id: pr
-        uses: peter-evans/create-pull-request@v8
-        with:
-          add-paths: altsource.json
-          sign-commits: true
-
       - name: Get GitHub token for ${{ github.repository }}
         id: this-repo-token
         if: ${{ steps.pr.outputs.pull-request-number }}
@@ -138,6 +131,15 @@ jobs:
           permissions: |
             contents: write
             pull-requests: write
+
+
+      - name: Create pull request
+        id: pr
+        uses: peter-evans/create-pull-request@v8
+        with:
+          add-paths: altsource.json
+          sign-commits: true
+          token: ${{ steps.this-repo-token.outputs.token }}
 
       - name: Merge pull request
         if: ${{ steps.pr.outputs.pull-request.number }}
