@@ -75,12 +75,20 @@ jobs:
           curl -fsSLO https://files.seika.computer/altserver.zip
           unzip altserver.zip -d altserver
 
+      - name: Get GitHub token for app repository
+        id: app-repo-token
+        if: ${{ matrix.app.is_private }}
+        uses: qoomon/actions--access-token@v4
+        with:
+          repositories: ${{ matrix.app.repo_slug }}
+          permissions: |
+            contents: read
+
       - name: Get release info
         id: release
-        if: ${{ !matrix.app.is_private }}
         run: uv run ${{ github.workspace }}/altsource/get_release_info.py
         env:
-          GH_TOKEN: ${{ github.token }}
+          GH_TOKEN: ${{ steps.app-repo-token.outputs.token || github.token }}
 
 #      - name: Convert release info to GitHub object
 #        id: release
@@ -102,15 +110,6 @@ jobs:
           --app-subtitle "${{ matrix.app.subtitle }}" \
           --app-tint-color "${{ matrix.app.color }}" \
           --app-category "${{ matrix.app.category }}" \
-
-      - name: Get GitHub token for app repository
-        id: app-repo-token
-        if: ${{ matrix.app.is_private }}
-        uses: qoomon/actions--access-token@v4
-        with:
-          repositories: ${{ matrix.app.repo_slug }}
-          permissions: |
-            contents: read
 
       - name: Update AltSource (manual)
         run: |

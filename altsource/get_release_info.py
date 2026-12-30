@@ -5,6 +5,7 @@ import subprocess
 
 import hachitool
 import semver
+from yarl import URL
 
 from altsource.models import App, Release
 
@@ -27,7 +28,9 @@ except ValueError:
 
 release = Release(
     ipa_name=ipa["name"],
-    ipa_url=ipa["url"],
+    ipa_url=str(URL(ipa["url"]).with_host("git.seika.computer"))
+    if app.is_private
+    else ipa["url"],
     marketing_version=marketing_version,
     release_notes=release_info["body"],
 )
