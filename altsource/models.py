@@ -17,7 +17,7 @@ class App(BaseModel):
     repo: HttpUrl
     developer: str | None = None
     pattern: re.Pattern | None = None
-    description: str | None = None
+    subtitle: str | None = None
     color: Color | None = None
     category: (
         t.Literal[

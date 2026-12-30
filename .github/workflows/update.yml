@@ -99,7 +99,7 @@ jobs:
           --version-download-url "${{ fromJSON(steps.release.outputs.release).ipa_url }}" \
           --app-name "${{ matrix.app.name }}" \
           --app-developer "${{ matrix.app.developer }}" \
-          --app-subtitle "${{ matrix.app.description }}" \
+          --app-subtitle "${{ matrix.app.subtitle }}" \
           --app-tint-color "${{ matrix.app.color }}" \
           --app-category "${{ matrix.app.category }}" \
 
