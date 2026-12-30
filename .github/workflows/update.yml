@@ -137,10 +137,11 @@ jobs:
         with:
           add-paths: altsource.json
           sign-commits: true
+          branch-suffix: random
           token: ${{ steps.this-repo-token.outputs.token }}
 
       - name: Merge pull request
-        if: ${{ steps.pr.outputs.pull-request.number }}
+        if: ${{ steps.pr.outputs.pull-request-number }}
         run: gh pr merge --squash --delete ${{ steps.pr.outputs.pull-request-number }}
         env:
           GH_TOKEN: ${{ steps.this-repo-token.outputs.token }}
