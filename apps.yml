@@ -17,7 +17,7 @@
   app_store_bundle_id: com.google.ios.youtube
 
 - name: Dusk
-  repo: https://github.com/celsiusnarhwal/dusk
+  repo: https://github.com/celsiusnarhwal/dusk-player
   app_store_bundle_id: com.dusk-player-app
 
 - name: Telephoto
