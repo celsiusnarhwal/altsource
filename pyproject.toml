@@ -13,6 +13,7 @@ dependencies = [
     "httpx2>=2.18.1",
     "pydantic>=2.14.4",
     "pydantic-extra-types>=2.11.1",
+    "pyforgejo>=2.0.7",
     "pyyaml>=6.0.5",
     "semver>=3.2.2",
     "yarl>=1.25.1",

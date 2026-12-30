@@ -5,34 +5,52 @@ import subprocess
 
 import hachitool
 import semver
-from yarl import URL
+from pyforgejo import PyforgejoApi
 
 from altsource.models import App, Release
 
 app = App.model_validate_json(os.getenv("APP"))  # ty: ignore[invalid-argument-type]
 
-release_info = json.loads(
-    subprocess.check_output(
-        ["gh", "release", "view", "--json", "assets,tagName,body"],
-        text=True,
-        env={**os.environ, "GH_REPO": app.repo_slug},
+if app.is_private:
+    forgejo = PyforgejoApi(
+        base_url="https://git.seika.computer", api_key=os.getenv("FORGEJO_TOKEN")
     )
-)
-assets = release_info["assets"]
-ipa = next(a for a in assets if re.match(app.pattern, a["name"]))  # ty: ignore[no-matching-overload]
+    release_info = forgejo.repository.repo_get_latest_release(
+        app.repo_owner, app.repo_name
+    )
+
+    ipa = next(a for a in release_info.assets if re.match(app.pattern, a["name"]))  # ty: ignore[no-matching-overload]
+
+    ipa_name = ipa.name
+    ipa_url = ipa.browser_download_url
+    tag_name = release_info.tag_name
+    body = release_info.body
+else:
+    release_info = json.loads(
+        subprocess.check_output(
+            ["gh", "release", "view", "--json", "assets,tagName,body"],
+            text=True,
+            env={**os.environ, "GH_REPO": app.repo_slug},
+        )
+    )
+    assets = release_info["assets"]
+    ipa = next(a for a in assets if re.match(app.pattern, a["name"]))  # ty: ignore[no-matching-overload]
+
+    ipa_name = ipa["name"]
+    ipa_url = ipa["url"]
+    tag_name = release_info["tagName"]
+    body = release_info["body"]
 
 try:
-    marketing_version = semver.Version.parse(release_info["tagName"].lstrip("v"))
+    marketing_version = semver.Version.parse(tag_name.lstrip("v"))
 except ValueError:
     marketing_version = None
 
 release = Release(
-    ipa_name=ipa["name"],
-    ipa_url=str(URL(ipa["url"]).with_host("git.seika.computer"))
-    if app.is_private
-    else ipa["url"],
+    ipa_name=ipa_name,
+    ipa_url=ipa_url,
     marketing_version=marketing_version,
-    release_notes=release_info["body"],
+    release_notes=body,
 )
 
 hachitool.set_output("release", release.model_dump_json())
