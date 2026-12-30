@@ -75,25 +75,12 @@ jobs:
           curl -fsSLO https://files.seika.computer/altserver.zip
           unzip altserver.zip -d altserver
 
-      - name: Get GitHub token for app repository
-        id: app-repo-token
-        if: ${{ matrix.app.is_private }}
-        uses: qoomon/actions--access-token@v4
-        with:
-          repositories: ${{ matrix.app.repo_slug }}
-          permissions: |
-            contents: read
-
       - name: Get release info
         id: release
         run: uv run ${{ github.workspace }}/altsource/get_release_info.py
         env:
-          GH_TOKEN: ${{ steps.app-repo-token.outputs.token || github.token }}
-
-#      - name: Convert release info to GitHub object
-#        id: release
-#        if: ${{ !matrix.app.is_private }}
-#        run: echo "release=${{ fromJSON(steps.release-obj.outputs.release) }}" >> ${GITHUB_OUTPUT}
+          GH_TOKEN: ${{ github.token }}
+          FORGEJO_TOKEN: ${{ secrets.FORGEJO_TOKEN }}
 
       - name: Download ${{ matrix.app.name }}
         if: ${{ !matrix.app.is_private }}
@@ -111,6 +98,15 @@ jobs:
           --app-tint-color "${{ matrix.app.color }}" \
           --app-category "${{ matrix.app.category }}" \
 
+      - name: Get GitHub token for app repository
+        id: app-repo-token
+        if: ${{ matrix.app.is_private }}
+        uses: qoomon/actions--access-token@v4
+        with:
+          repositories: ${{ matrix.app.repo_slug }}
+          permissions: |
+            contents: read
+
       - name: Update AltSource (manual)
         run: |
           uv run ${{ github.workspace }}/altsource/update_app.py
@@ -121,7 +117,6 @@ jobs:
           S3_ACCESS_KEY_ID: ${{ secrets.S3_ACCESS_KEY_ID }}
           S3_SECRET_ACCESS_KEY: ${{ secrets.S3_SECRET_ACCESS_KEY }}
           GH_TOKEN: ${{ steps.app-repo-token.outputs.token }}
-
       - name: Get GitHub token for ${{ github.repository }}
         id: this-repo-token
         uses: qoomon/actions--access-token@v4
