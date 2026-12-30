@@ -18,7 +18,7 @@ class App(BaseModel):
     developer: str | None = None
     pattern: re.Pattern | None = None
     description: str | None = None
-    color: Color
+    color: Color | None = None
     category: (
         t.Literal[
             "developer",
