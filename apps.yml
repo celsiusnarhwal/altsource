@@ -1,4 +1,5 @@
 - name: Rain
+  slug: rain
   repo: https://github.com/ra1ncord/raintweak
   pattern: 'RainTweak\.ipa'
   subtitle: A client modification for Discord
@@ -8,6 +9,7 @@
   app_store_bundle_id: com.hammerandchisel.discord
 
 - name: YTKACE
+  slug: ytkace
   repo: https://github.com/itzzace/ytkace
   pattern: 'YTKACE_\d+\.\d+\.\d+_YouTube_\d+\.\d+\.\d+\.ipa'
   subtitle: A free and open-source YouTube enhancer
@@ -17,8 +19,20 @@
   app_store_bundle_id: com.google.ios.youtube
 
 - name: Dusk
+  slug: dusk
   repo: https://github.com/celsiusnarhwal/dusk-player
+  include: [dusk-tvos]
   app_store_bundle_id: com.dusk-player-app
+  pattern: 'Dusk\.ipa'
+
+- name: Dusk for Apple TV
+  slug: dusk-tvos
+  repo: https://github.com/celsiusnarhwal/dusk-player
+  include: [dusk]
+  app_store_bundle_id: com.dusk-player-app
+  pattern: 'Dusk-tvOS\.ipa'
+
 
 - name: Telephoto
+  slug: telephoto
   repo: https://github.com/celsiusnarhwal/telephoto

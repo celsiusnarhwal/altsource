@@ -3,6 +3,7 @@ import typing as t
 
 from pydantic import (
     BaseModel,
+    Field,
     HttpUrl,
     computed_field,
     field_serializer,
@@ -15,6 +16,8 @@ from pydantic_extra_types.semantic_version import SemanticVersion
 class App(BaseModel):
     name: str
     repo: HttpUrl
+    slug: str
+    include: list[str] = Field(default_factory=list)
     developer: str | None = None
     pattern: re.Pattern | None = None
     subtitle: str | None = None
