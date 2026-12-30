@@ -22,6 +22,7 @@ class App(BaseModel):
             validation_alias=pydantic.alias_generators.to_snake
         )
     )
+
     name: str
     repo: HttpUrl
     developer: str | None = None
