@@ -70,6 +70,7 @@ if not app.is_private:
             "buildVersion": info_plist["CFBundleVersion"],
             "marketingVersion": str(release.marketing_version)
             or app_entry["versions"][0]["version"],
+            "localizedDescription": release.release_notes,
         }
     )
 
