@@ -27,14 +27,14 @@ with ZipFile(release.ipa_name) as archive:
 if app.is_private:
     hachitool.notice(f"Getting altstore.json file for {app.repo_slug}")
 
-    if current_entry := next(
+    altsource["apps"] = [
         a
         for a in altsource["apps"]
-        if a["bundleIdentifier"] == info_plist["CFBundleIdentifier"]
-    ):
-        altsource["apps"].remove(current_entry)
+        if a["bundleIdentifier"] != info_plist["CFBundleIdentifier"]
+    ]
 
-    altsource: dict = always_merger.merge(altsource, release.altstore_json)  # ty: ignore[invalid-assignment]
+    for a in release.altstore_json["apps"]:
+        altsource["apps"].append(a)
 
 app_entry: dict = next(
     a
