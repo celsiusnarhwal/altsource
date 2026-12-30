@@ -77,3 +77,4 @@ class Release(BaseModel):
     ipa_url: HttpUrl
     marketing_version: SemanticVersion | None
     release_notes: str
+    altstore_json: dict | None = None

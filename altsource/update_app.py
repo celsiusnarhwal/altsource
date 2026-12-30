@@ -11,6 +11,7 @@ import boto3
 import hachitool
 import httpx2 as httpx
 from deepmerge import always_merger
+from pyforgejo import PyforgejoApi
 
 from altsource.models import App, Release
 
@@ -28,26 +29,11 @@ with ZipFile(release.ipa_name) as archive:
 if app.is_private:
     hachitool.notice(f"Getting altstore.json file for {app.repo_slug}")
 
-    release_assets = json.loads(
-        subprocess.check_output(
-            ["gh", "release", "view", "--json", "assets"],
-            text=True,
-            env={**os.environ, "GH_REPO": app.repo_slug},
-        )
-    )
-    altstore_json_url = next(
-        a["apiUrl"] for a in release_assets if a["name"] == "altstore.json"
-    )
-    altstore_json = json.loads(
-        httpx.get(
-            altstore_json_url,
-            headers={"Authorization": f"Bearer {os.getenv('GH_TOKEN')}"},
-        )
-        .raise_for_status()
-        .text
+    forgejo = PyforgejoApi(
+        base_url="https://git.seika.computer/api/v1", api_key=os.getenv("FORGEJO_TOKEN")
     )
 
-    altsource = always_merger.merge(altsource, altstore_json)
+    altsource: dict = always_merger.merge(altsource, release.altstore_json)  # ty: ignore[invalid-assignment]
 
 app_entry: dict = next(
     a

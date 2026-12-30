@@ -4,6 +4,7 @@ import re
 import subprocess
 
 import hachitool
+import httpx2 as httpx
 import semver
 from pyforgejo import PyforgejoApi
 
@@ -25,6 +26,11 @@ if app.is_private:
     ipa_url = ipa.browser_download_url
     tag_name = release_info.tag_name
     body = release_info.body
+
+    altstore_json_url = next(
+        a.browser_download_url for a in release_info.assets if a.name == "altstore_json"
+    )
+    altstore_json = httpx.get(altstore_json_url).raise_for_status().json()
 else:
     release_info = json.loads(
         subprocess.check_output(
@@ -41,6 +47,8 @@ else:
     tag_name = release_info["tagName"]
     body = release_info["body"]
 
+    altstore_json = None
+
 try:
     marketing_version = semver.Version.parse(tag_name.lstrip("v"))
 except ValueError:
@@ -51,6 +59,7 @@ release = Release(
     ipa_url=ipa_url,
     marketing_version=marketing_version,
     release_notes=body,
+    altstore_json=altstore_json,
 )
 
 hachitool.set_output("release", release.model_dump_json())
