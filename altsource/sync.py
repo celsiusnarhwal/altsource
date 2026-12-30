@@ -5,7 +5,7 @@ import httpx2 as httpx
 
 from altsource.models import App
 
-app = App.model_validate(os.getenv("APP"))
+app = App.model_validate_json(os.getenv("APP"))  # ty: ignore[invalid-argument-type]
 
 client = httpx.Client(
     base_url="https://mirror.seika.computer/api",

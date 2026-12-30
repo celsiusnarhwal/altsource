@@ -8,7 +8,7 @@ import semver
 
 from altsource.models import App, Release
 
-app = App.model_validate(os.getenv("APP"))
+app = App.model_validate_json(os.getenv("APP"))  # ty: ignore[invalid-argument-type]
 
 release_info = json.loads(
     subprocess.check_output(
