@@ -21,15 +21,8 @@ app = App.model_validate_json(os.getenv("APP"))  # ty: ignore[invalid-argument-t
 release = Release.model_validate_json(os.getenv("RELEASE"))  # ty: ignore[invalid-argument-type]
 
 with ZipFile(release.ipa_name) as archive:
-    hachitool.notice("Reading Info.plist and app icon")
-
     info_plist = plistlib.loads(
         archive.read(fnmatch.filter(archive.namelist(), "Payload/*.app/Info.plist")[0])
-    )
-    app_icon = BytesIO(
-        archive.read(
-            fnmatch.filter(archive.namelist(), "Payload/*.app/AppIcon60x60@2x")[0]
-        )
     )
 
 if app.is_private:
@@ -96,6 +89,13 @@ if app.app_store_bundle_id:
 else:
     hachitool.notice("Uploading app icon to altsource-icons.celsiusnarhwal.dev")
     file_key = info_plist["CFBundleIdentifier"] + ".png"
+
+    with ZipFile(release.ipa_name) as archive:
+        app_icon = BytesIO(
+            archive.read(
+                fnmatch.filter(archive.namelist(), "Payload/*.app/AppIcon60x60@2x")[0]
+            )
+        )
 
     s3 = boto3.client(
         "s3",
