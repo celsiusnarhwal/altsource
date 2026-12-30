@@ -3,6 +3,7 @@ import typing as t
 
 import semver
 from pydantic import BaseModel, HttpUrl, computed_field
+from pydantic_extra_types.semantic_version import SemanticVersion
 
 
 class App(BaseModel):
@@ -47,5 +48,5 @@ class App(BaseModel):
 class Release(BaseModel):
     ipa_name: str
     ipa_url: HttpUrl
-    marketing_version: semver.Version | None
+    marketing_version: SemanticVersion | None
     release_notes: str
