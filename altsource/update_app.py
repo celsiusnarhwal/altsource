@@ -30,7 +30,7 @@ if app.is_private:
     altsource["apps"] = [
         a
         for a in altsource["apps"]
-        if a["bundleIdentifier"] != info_plist["CFBundleIdentifier"]
+        if info_plist["CFBundleIdentifier"].startswith('.'.join(a["bundleIdentifier"].split(".")[:3]))
     ]
 
     for a in release.altstore_json["apps"]:
