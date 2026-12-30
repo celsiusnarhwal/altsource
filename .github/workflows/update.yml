@@ -142,7 +142,7 @@ jobs:
 
       - name: Merge pull request
         if: ${{ steps.pr.outputs.pull-request-number }}
-        run: gh pr merge --squash --delete ${{ steps.pr.outputs.pull-request-number }}
+        run: gh pr merge --squash --delete-branch ${{ steps.pr.outputs.pull-request-number }}
         env:
           GH_TOKEN: ${{ steps.this-repo-token.outputs.token }}
           
