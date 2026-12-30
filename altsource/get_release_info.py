@@ -13,7 +13,7 @@ app = App.model_validate_json(os.getenv("APP"))  # ty: ignore[invalid-argument-t
 
 if app.is_private:
     forgejo = PyforgejoApi(
-        base_url="https://git.seika.computer", api_key=os.getenv("FORGEJO_TOKEN")
+        base_url="https://git.seika.computer/api/v1", api_key=os.getenv("FORGEJO_TOKEN")
     )
     release_info = forgejo.repository.repo_get_latest_release(
         app.repo_owner, app.repo_name
