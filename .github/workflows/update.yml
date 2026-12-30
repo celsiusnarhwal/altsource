@@ -26,7 +26,8 @@ jobs:
       - name: Select Apps
         id: apps
         run: uv run ${{ github.workspace }}/altsource/select_app.py
-
+        env:
+          INPUT_APP: ${{ inputs.app }}
     outputs:
       apps: ${{ steps.apps.outputs.apps }}
 
