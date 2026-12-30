@@ -114,7 +114,7 @@ jobs:
 
       - name: Update AltSource (manual)
         run: |
-          uv run ${{ github.workspace }}/altsource/update.py --release "${{ steps.release.outputs.release }}"
+          uv run ${{ github.workspace }}/altsource/update_app.py --release "${{ steps.release.outputs.release }}"
         env:
           GH_TOKEN: ${{ steps.app-repo-token.outputs.token }}
 
