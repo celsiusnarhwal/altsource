@@ -68,7 +68,7 @@ if not app.is_private:
     app_entry["versions"][0].update(
         {
             "buildVersion": info_plist["CFBundleVersion"],
-            "marketingVersion": release.marketing_version
+            "marketingVersion": str(release.marketing_version)
             or app_entry["versions"][0]["version"],
         }
     )
