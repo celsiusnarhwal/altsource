@@ -1,8 +1,12 @@
 import re
 import typing as t
 
+import pydantic
+import pydantic.alias_generators
 from pydantic import (
+    AliasGenerator,
     BaseModel,
+    ConfigDict,
     HttpUrl,
     computed_field,
     field_serializer,
@@ -13,6 +17,11 @@ from pydantic_extra_types.semantic_version import SemanticVersion
 
 
 class App(BaseModel):
+    model_config = ConfigDict(
+        alias_generator=AliasGenerator(
+            validation_alias=pydantic.alias_generators.to_snake
+        )
+    )
     name: str
     repo: HttpUrl
     developer: str | None = None
