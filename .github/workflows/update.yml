@@ -124,7 +124,7 @@ jobs:
         with:
           add-paths: altsource.json
           sign-commits: true
-          branch-suffix: random
+          branch: create-pull-request/patch/${{ matrix.app.repo_slug }}-${{ github.run_id }}-${{ github.run_attempt }}
           token: ${{ steps.this-repo-token.outputs.token }}
 
       - name: Merge pull request
