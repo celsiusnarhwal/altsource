@@ -474,23 +474,23 @@
       ],
       "versions": [
         {
-          "version": "0.1.1",
-          "date": "2026-12-29T21:28:34Z",
+          "version": "0.1.2",
+          "date": "2026-12-30T04:17:28Z",
           "localizedDescription": "Bug fixes and improvements.",
           "downloadURL": "https://git.seika.computer/celsiusnarhwal/telephoto/releases/download/latest/Telephoto.ipa",
-          "size": 1047919,
-          "sha256": "9c8adb684d29f1ffc70148fbcd924a4dedd0a5d728db06e4d3ca7f43bfc52e1a",
+          "size": 1047921,
+          "sha256": "67ebede2a2d205fd3167a562f420878598e374a8d015cee19618f2192098b5fb",
           "minOSVersion": "17.0",
-          "buildVersion": "5",
-          "marketingVersion": "2.1.0-fork.25"
+          "buildVersion": "9",
+          "marketingVersion": "2.1.0-fork.27"
         }
       ],
       "appPermissions": {
+        "entitlements": [],
         "privacy": {
           "NSPhotoLibraryAddUsageDescription": "Telephoto saves a screenshot to your photo library when you ask it to.",
           "NSLocalNetworkUsageDescription": "Telephoto uses your local network to find your Apple TV and take screenshots of it."
-        },
-        "entitlements": []
+        }
       }
     }
   ]
