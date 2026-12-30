@@ -18,4 +18,4 @@ if input_app := os.getenv("INPUT_APP"):
 else:
     output_apps = apps
 
-hachitool.set_output("apps", json.dumps(ta.dump_json(output_apps)))  # type: ignore[unbound-local-variable]
+hachitool.set_output("apps", ta.dump_json(output_apps).decode())  # type: ignore[unbound-local-variable]
