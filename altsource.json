@@ -492,6 +492,62 @@
           "NSLocalNetworkUsageDescription": "Telephoto uses your local network to find your Apple TV and take screenshots of it."
         }
       }
+    },
+    {
+      "name": "Dusk",
+      "developerName": "Marvin von Rappard and celsius narhwal",
+      "subtitle": "A beautiful, native, Plex client for Apple platforms",
+      "tintColor": "#F99872",
+      "category": "entertainment",
+      "bundleIdentifier": "com.celsiusnarhwal.dusk",
+      "versions": [
+        {
+          "version": "2.1.0.29",
+          "buildVersion": "1.29",
+          "marketingVersion": "2.1.0-fork.29",
+          "date": "2026-12-30T20:52:58Z",
+          "localizedDescription": "The app is unchanged from fork 28 except for its version number, now 2.1.0.29.",
+          "downloadURL": "https://git.seika.computer/celsiusnarhwal/dusk-player/releases/download/v2.1.0-fork.29/Dusk.ipa",
+          "size": 86504397,
+          "sha256": "34ac786fc16c4d28e814104a8ed7787591735ec52f1773edfe5231d75c0b2926",
+          "minOSVersion": "18.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Dusk uses your local network to connect to media servers on your Wi-Fi."
+        }
+      }
+    },
+    {
+      "name": "Dusk for Apple TV",
+      "developerName": "Marvin von Rappard and celsius narhwal",
+      "subtitle": "A beautiful, native, Plex client for Apple platforms",
+      "tintColor": "#F99872",
+      "category": "entertainment",
+      "bundleIdentifier": "com.celsiusnarhwal.dusk.tvos",
+      "versions": [
+        {
+          "version": "2.1.0.29",
+          "buildVersion": "1.29",
+          "marketingVersion": "2.1.0-fork.29",
+          "date": "2026-12-30T20:52:58Z",
+          "localizedDescription": "The app is unchanged from fork 28 except for its version number, now 2.1.0.29.",
+          "downloadURL": "https://git.seika.computer/celsiusnarhwal/dusk-player/releases/download/v2.1.0-fork.29/Dusk-tvOS.ipa",
+          "size": 48574904,
+          "sha256": "b6308fc67065699cee0c049066cea46745ab77f3a5f6d6cf17e569ca0e6ae08d",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Dusk uses your local network to connect to media servers on your Wi-Fi."
+        }
+      }
     }
   ]
 }
