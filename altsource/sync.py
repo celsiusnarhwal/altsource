@@ -5,7 +5,7 @@ import sys
 import hachitool
 import httpx2 as httpx
 
-from altsource.types import App
+from altsource.models import App
 
 parser = argparse.ArgumentParser()
 parser.add_argument("--app", required=True)

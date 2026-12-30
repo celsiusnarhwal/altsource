@@ -10,7 +10,7 @@ from zipfile import ZipFile
 import httpx2 as httpx
 from PIL import Image
 
-from altsource.types import App
+from altsource.models import App
 
 parser = argparse.ArgumentParser()
 parser.add_argument("--ipa", required=True)

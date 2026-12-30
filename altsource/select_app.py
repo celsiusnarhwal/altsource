@@ -5,7 +5,7 @@ import hachitool
 import yaml
 from pydantic import TypeAdapter
 
-from altsource.types import App
+from altsource.models import App
 
 apps = TypeAdapter(list[App]).validate_python(yaml.safe_load(open("apps.yml")))
 

@@ -6,7 +6,7 @@ import subprocess
 import hachitool
 import semver
 
-from altsource.types import App, Release
+from altsource.models import App, Release
 
 app = App.model_validate(os.getenv("APP"))
 

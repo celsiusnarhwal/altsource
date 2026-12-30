@@ -14,7 +14,7 @@ import hachitool
 import httpx2 as httpx
 from deepmerge import always_merger
 
-from altsource.types import App, Release
+from altsource.models import App, Release
 
 parser = argparse.ArgumentParser()
 parser.add_argument("--app", required=True)
