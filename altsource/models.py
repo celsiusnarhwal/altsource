@@ -1,8 +1,7 @@
 import re
 import typing as t
 
-import pydantic
-import pydantic.alias_generators
+import casefy
 from pydantic import (
     AliasGenerator,
     BaseModel,
@@ -18,9 +17,7 @@ from pydantic_extra_types.semantic_version import SemanticVersion
 
 class App(BaseModel):
     model_config = ConfigDict(
-        alias_generator=AliasGenerator(
-            validation_alias=pydantic.alias_generators.to_snake
-        )
+        alias_generator=AliasGenerator(validation_alias=casefy.kebabcase)
     )
 
     name: str
