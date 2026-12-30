@@ -32,7 +32,6 @@
   app_store_bundle_id: com.dusk-player-app
   pattern: 'Dusk-tvOS\.ipa'
 
-
 - name: Telephoto
   slug: telephoto
   repo: https://github.com/celsiusnarhwal/telephoto
