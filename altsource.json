@@ -302,94 +302,6 @@
       }
     },
     {
-      "name": "Dusk for Apple TV",
-      "developerName": "Marvin von Rappard and celsius narhwal",
-      "subtitle": "A beautiful, native, Plex client for Apple platforms",
-      "tintColor": "#F99872",
-      "category": "entertainment",
-      "bundleIdentifier": "com.celsiusnarhwal.dusk.tvos",
-      "versions": [
-        {
-          "version": "2.1.0.29",
-          "buildVersion": "1.29",
-          "marketingVersion": "2.1.0-fork.29",
-          "date": "2026-12-30T20:52:58Z",
-          "localizedDescription": "The app is unchanged from fork 28 except for its version number, now 2.1.0.29.",
-          "downloadURL": "https://git.seika.computer/celsiusnarhwal/dusk-player/releases/download/v2.1.0-fork.29/Dusk-tvOS.ipa",
-          "size": 48574904,
-          "sha256": "b6308fc67065699cee0c049066cea46745ab77f3a5f6d6cf17e569ca0e6ae08d",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          "com.apple.security.application-groups"
-        ],
-        "privacy": {
-          "NSLocalNetworkUsageDescription": "Dusk uses your local network to connect to media servers on your Wi-Fi."
-        }
-      }
-    },
-    {
-      "name": "Dusk for Apple TV",
-      "developerName": "Marvin von Rappard and celsius narhwal",
-      "subtitle": "A beautiful, native, Plex client for Apple platforms",
-      "tintColor": "#F99872",
-      "category": "entertainment",
-      "bundleIdentifier": "com.celsiusnarhwal.dusk.tvos",
-      "versions": [
-        {
-          "version": "2.1.0.29",
-          "buildVersion": "1.29",
-          "marketingVersion": "2.1.0-fork.29",
-          "date": "2026-12-30T20:52:58Z",
-          "localizedDescription": "The app is unchanged from fork 28 except for its version number, now 2.1.0.29.",
-          "downloadURL": "https://git.seika.computer/celsiusnarhwal/dusk-player/releases/download/v2.1.0-fork.29/Dusk-tvOS.ipa",
-          "size": 48574904,
-          "sha256": "b6308fc67065699cee0c049066cea46745ab77f3a5f6d6cf17e569ca0e6ae08d",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          "com.apple.security.application-groups"
-        ],
-        "privacy": {
-          "NSLocalNetworkUsageDescription": "Dusk uses your local network to connect to media servers on your Wi-Fi."
-        }
-      }
-    },
-    {
-      "name": "Dusk for Apple TV",
-      "developerName": "Marvin von Rappard and celsius narhwal",
-      "subtitle": "A beautiful, native, Plex client for Apple platforms",
-      "tintColor": "#F99872",
-      "category": "entertainment",
-      "bundleIdentifier": "com.celsiusnarhwal.dusk.tvos",
-      "versions": [
-        {
-          "version": "2.1.0.29",
-          "buildVersion": "1.29",
-          "marketingVersion": "2.1.0-fork.29",
-          "date": "2026-12-30T20:52:58Z",
-          "localizedDescription": "The app is unchanged from fork 28 except for its version number, now 2.1.0.29.",
-          "downloadURL": "https://git.seika.computer/celsiusnarhwal/dusk-player/releases/download/v2.1.0-fork.29/Dusk-tvOS.ipa",
-          "size": 48574904,
-          "sha256": "b6308fc67065699cee0c049066cea46745ab77f3a5f6d6cf17e569ca0e6ae08d",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          "com.apple.security.application-groups"
-        ],
-        "privacy": {
-          "NSLocalNetworkUsageDescription": "Dusk uses your local network to connect to media servers on your Wi-Fi."
-        }
-      },
-      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b3/dc/0b/b3dc0b2e-c566-06f2-7f04-675de76b3ee3/DuskIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg"
-    },
-    {
       "name": "Dusk",
       "developerName": "Marvin von Rappard and celsius narhwal",
       "subtitle": "A beautiful, native, Plex client for Apple platforms",
@@ -411,6 +323,36 @@
       ],
       "appPermissions": {
         "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Dusk uses your local network to connect to media servers on your Wi-Fi."
+        }
+      },
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b3/dc/0b/b3dc0b2e-c566-06f2-7f04-675de76b3ee3/DuskIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg"
+    },
+    {
+      "name": "Dusk for Apple TV",
+      "developerName": "Marvin von Rappard and celsius narhwal",
+      "subtitle": "A beautiful, native, Plex client for Apple platforms",
+      "tintColor": "#F99872",
+      "category": "entertainment",
+      "bundleIdentifier": "com.celsiusnarhwal.dusk.tvos",
+      "versions": [
+        {
+          "version": "2.1.0.29",
+          "buildVersion": "1.29",
+          "marketingVersion": "2.1.0-fork.29",
+          "date": "2026-12-30T20:52:58Z",
+          "localizedDescription": "The app is unchanged from fork 28 except for its version number, now 2.1.0.29.",
+          "downloadURL": "https://git.seika.computer/celsiusnarhwal/dusk-player/releases/download/v2.1.0-fork.29/Dusk-tvOS.ipa",
+          "size": 48574904,
+          "sha256": "b6308fc67065699cee0c049066cea46745ab77f3a5f6d6cf17e569ca0e6ae08d",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
         "privacy": {
           "NSLocalNetworkUsageDescription": "Dusk uses your local network to connect to media servers on your Wi-Fi."
         }
