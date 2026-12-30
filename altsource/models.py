@@ -5,8 +5,10 @@ from pydantic import (
     BaseModel,
     HttpUrl,
     computed_field,
+    field_serializer,
     model_validator,
 )
+from pydantic_extra_types.color import Color
 from pydantic_extra_types.semantic_version import SemanticVersion
 
 
@@ -16,6 +18,7 @@ class App(BaseModel):
     developer: str | None = None
     pattern: re.Pattern | None = None
     description: str | None = None
+    color: Color
     category: (
         t.Literal[
             "developer",
@@ -50,6 +53,11 @@ class App(BaseModel):
     @property
     def is_private(self) -> bool:
         return self.repo_owner == "celsiusnarhwal"
+
+    @classmethod
+    @field_serializer("color")
+    def serialize_color(cls, v: Color) -> str:
+        return v.as_hex()
 
     @model_validator(mode="after")
     def validate_public_fields(self) -> t.Self:

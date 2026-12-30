@@ -97,10 +97,10 @@ jobs:
           altserver/AltServer.app/Contents/MacOS/altsource update altsource.json \
           --ipa "${{ fromJSON(steps.release.outputs.release).ipa_name }}" \
           --version-download-url "${{ fromJSON(steps.release.outputs.release).ipa_url }}" \
-          --app-name "${{ matrix.app.name }} "\
-          --app-developer "${{ matrix.app.developer }}"
-          --app-subtitle "${{ matrix.app.description }}"
-          --app-tint-color "${{ matrix.app.color }}"
+          --app-name "${{ matrix.app.name }}" \
+          --app-developer "${{ matrix.app.developer }}" \
+          --app-subtitle "${{ matrix.app.description }}" \
+          --app-tint-color "${{ matrix.app.color }}" \
           --app-category "${{ matrix.app.category }} \
 
       - name: Get GitHub token for app repository
