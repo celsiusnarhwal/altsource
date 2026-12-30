@@ -89,7 +89,7 @@ jobs:
 
       - name: Download ${{ matrix.app.name }}
         if: ${{ !matrix.app.is_private }}
-        run: curl -fsSL0 ${{ fromJSON(steps.release.outputs.release).ipa_url }}
+        run: curl -fsSLO ${{ fromJSON(steps.release.outputs.release).ipa_url }}
 
       - name: Update AltSource (altsource CLI)
         if: ${{ !matrix.app.is_private }}
