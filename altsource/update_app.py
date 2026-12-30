@@ -30,11 +30,12 @@ if app.is_private:
     altsource["apps"] = [
         a
         for a in altsource["apps"]
-        if info_plist["CFBundleIdentifier"].startswith('.'.join(a["bundleIdentifier"].split(".")[:3]))
+        if a["bundleIdentifier"] != info_plist["CFBundleIdentifier"]
     ]
 
     for a in release.altstore_json["apps"]:
-        altsource["apps"].append(a)
+        if a["bundleIdentifier"] == info_plist["CFBundleIdentifier"]:
+            altsource["apps"].append(a)
 
 app_entry: dict = next(
     a
