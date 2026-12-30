@@ -131,7 +131,6 @@ jobs:
             contents: write
             pull-requests: write
 
-
       - name: Create pull request
         id: pr
         uses: peter-evans/create-pull-request@v8
