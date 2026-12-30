@@ -9,7 +9,6 @@ source = { editable = "." }
 dependencies = [
     { name = "boto3" },
     { name = "boto3-stubs" },
-    { name = "casefy" },
     { name = "deepmerge" },
     { name = "hachitool" },
     { name = "httpx2" },
@@ -23,7 +22,6 @@ dependencies = [
 requires-dist = [
     { name = "boto3", specifier = ">=1.45.10" },
     { name = "boto3-stubs", specifier = "~=1.45.10" },
-    { name = "casefy", specifier = ">=1.1.1" },
     { name = "deepmerge", specifier = ">=4.0.1" },
     { name = "hachitool", specifier = ">=1.0.2" },
     { name = "httpx2", specifier = ">=2.18.1" },
@@ -103,15 +101,6 @@ source = { registry = "https://pypi.org/simple" }
 sdist = { url = "https://files.pythonhosted.org/packages/8c/7a/717e3dec2e4721f76621ddb397b4035ec1aff0c174b80f5c439512a352e9/botocore_stubs-1.43.126.tar.gz", hash = "sha256:15b14ba9066f6eec50a5861407fede151b4395e986036c8d564f4b908835f820", size = 42882, upload-time = "2026-11-06T22:57:14.723Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/66/23/10b0f6ce12d3d85cfaf24d2e420f76e8e744970289e447d43846e51db32d/botocore_stubs-1.43.126-py3-none-any.whl", hash = "sha256:07f1b96c89d787b95ebf0cc5f22fc2b7f61c179e704c289b377505d8d61d5d49", size = 67248, upload-time = "2026-11-06T22:57:12.732Z" },
-]
-
-[[package]]
-name = "casefy"
-version = "1.1.1"
-source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/0f/6f/536d379bb057566e16851d38a543c3358354c9216c53ac83b88c6ce9177f/casefy-1.1.1.tar.gz", hash = "sha256:77cbee2abfbe49685db01165dea0dfe4a08c3a1cc33935122da6edf3c5fe02b5", size = 124084, upload-time = "2026-12-16T13:33:20.239Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/df/91/5af49c3e8269c2be2664d3d910226fef465b5cc6bfeb6a16912f8b06d7a8/casefy-1.1.1-py3-none-any.whl", hash = "sha256:695b9247a48d9fe9b93b924126993ee040d338066daf93f0a192773e9c72306a", size = 6507, upload-time = "2026-12-16T13:33:18.929Z" },
 ]
 
 [[package]]

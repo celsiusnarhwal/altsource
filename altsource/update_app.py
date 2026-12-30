@@ -73,7 +73,6 @@ if not app.is_private:
         }
     )
 
-hachitool.warning(app.app_store_bundle_id)
 if app.app_store_bundle_id:
     hachitool.notice("Looking up app icon via the iTunes API")
 

@@ -1,11 +1,8 @@
 import re
 import typing as t
 
-import casefy
 from pydantic import (
-    AliasGenerator,
     BaseModel,
-    ConfigDict,
     HttpUrl,
     computed_field,
     field_serializer,
@@ -16,10 +13,6 @@ from pydantic_extra_types.semantic_version import SemanticVersion
 
 
 class App(BaseModel):
-    model_config = ConfigDict(
-        alias_generator=AliasGenerator(validation_alias=casefy.kebabcase)
-    )
-
     name: str
     repo: HttpUrl
     developer: str | None = None
