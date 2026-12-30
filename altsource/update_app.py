@@ -2,7 +2,6 @@ import fnmatch
 import json
 import os
 import plistlib
-import subprocess
 from io import BytesIO
 from pathlib import Path
 from zipfile import ZipFile
@@ -11,7 +10,6 @@ import boto3
 import hachitool
 import httpx2 as httpx
 from deepmerge import always_merger
-from pyforgejo import PyforgejoApi
 
 from altsource.models import App, Release
 
@@ -28,6 +26,14 @@ with ZipFile(release.ipa_name) as archive:
 
 if app.is_private:
     hachitool.notice(f"Getting altstore.json file for {app.repo_slug}")
+
+    if current_entry := next(
+        a
+        for a in altsource["apps"]
+        if a["bundleIdentifier"] == info_plist["CFBundleIdentifier"]
+    ):
+        altsource["apps"].remove(current_entry)
+
     altsource: dict = always_merger.merge(altsource, release.altstore_json)  # ty: ignore[invalid-assignment]
 
 app_entry: dict = next(
