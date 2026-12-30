@@ -1,10 +1,8 @@
-import argparse
 import fnmatch
 import json
 import os
 import plistlib
 import subprocess
-import sys
 from io import BytesIO
 from pathlib import Path
 from zipfile import ZipFile
@@ -16,16 +14,11 @@ from deepmerge import always_merger
 
 from altsource.models import App, Release
 
-parser = argparse.ArgumentParser()
-parser.add_argument("--release", required=True)
-
-args = parser.parse_args(sys.argv[1:])
-
 altsource_file = Path("altsource.json")
 altsource = json.loads(altsource_file.read_text())
 
 app = App.model_validate_json(os.getenv("APP"))  # ty: ignore[invalid-argument-type]
-release = Release.model_validate_json(args.release)
+release = Release.model_validate_json(os.getenv("RELEASE"))  # ty: ignore[invalid-argument-type]
 
 with ZipFile(release.ipa_name) as archive:
     hachitool.notice("Reading Info.plist and app icon")
