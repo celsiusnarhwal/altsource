@@ -255,103 +255,6 @@
       "marketingVersion": "1.2.2"
     },
     {
-      "name": "Dusk for Apple TV",
-      "bundleIdentifier": "com.celsiusnarhwal.dusk.tvos",
-      "developerName": "Marvin von Rappard and celsius narhwal",
-      "subtitle": "A free and open-source Plex client",
-      "localizedDescription": "Dusk is a free and open-source Plex client. For more information, visit Dusk's website: https://getdusk.app",
-      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b3/dc/0b/b3dc0b2e-c566-06f2-7f04-675de76b3ee3/DuskIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
-      "tintColor": "#F99872",
-      "category": "entertainment",
-      "screenshots": {
-        "device": [
-          {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f5/ee/7f/f5ee7f9c-edc4-b8fd-4ab2-2f894635301b/01-home.png/320x480bb.jpg",
-            "width": 221,
-            "height": 480
-          },
-          {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9b/d6/59/9bd65965-1ec8-fe76-0d1f-616ba157b95f/02-servers.png/320x480bb.jpg",
-            "width": 221,
-            "height": 480
-          },
-          {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/42/dd/ee/42ddee66-d64f-efb1-c976-d0b346ea6020/03-formats.png/320x480bb.jpg",
-            "width": 221,
-            "height": 480
-          },
-          {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ed/b8/5c/edb85c8e-515f-e85a-0c2a-81d2ccd28297/04-downloads.png/320x480bb.jpg",
-            "width": 221,
-            "height": 480
-          },
-          {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6d/d3/49/6dd349db-63ad-79de-0422-e60c29982d9e/05-search.png/320x480bb.jpg",
-            "width": 221,
-            "height": 480
-          },
-          {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f8/f5/59/f8f559d6-94b6-5d8b-aff9-338a5b39b554/06-up-next.png/320x480bb.jpg",
-            "width": 221,
-            "height": 480
-          },
-          {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9c/fc/7b/9cfc7b53-39a4-4dfa-bf4f-77db1813de64/01-home.png/360x480bb.jpg",
-            "width": 360,
-            "height": 270
-          },
-          {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/91/5a/3a/915a3a33-76d2-458d-36cc-087c595c2c27/02-servers.png/360x480bb.jpg",
-            "width": 360,
-            "height": 270
-          },
-          {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/66/85/72/668572d8-0306-1e30-7ba6-b3f081952e7d/03-formats.png/360x480bb.jpg",
-            "width": 360,
-            "height": 270
-          },
-          {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e8/00/74/e8007414-a9aa-411c-bb81-edba832a8764/04-downloads.png/360x480bb.jpg",
-            "width": 360,
-            "height": 270
-          },
-          {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/37/06/db/3706dba1-1028-2c2a-17ab-5ccfa4f5941f/05-search.png/360x480bb.jpg",
-            "width": 360,
-            "height": 270
-          },
-          {
-            "imageURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0b/f1/95/0bf1953d-0756-3bb6-218b-e3146393e063/06-up-next.png/360x480bb.jpg",
-            "width": 360,
-            "height": 270
-          }
-        ]
-      },
-      "versions": [
-        {
-          "version": "2.1.0.25",
-          "date": "2026-12-29T05:47:12Z",
-          "localizedDescription": "Bug fixes and improvements.",
-          "downloadURL": "https://git.seika.computer/celsiusnarhwal/dusk-player/releases/download/latest/Dusk-tvOS.ipa",
-          "size": 48638577,
-          "sha256": "a659090e4174688b49f1a47cb4d9ca5157ea8b2122fa585dc5b688467cb4334b",
-          "minOSVersion": "26.0",
-          "buildVersion": "1.25",
-          "marketingVersion": "2.1.0-fork.25"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          "com.apple.security.application-groups"
-        ],
-        "privacy": {
-          "NSLocalNetworkUsageDescription": "Dusk uses your local network to connect to media servers on your Wi-Fi."
-        }
-      },
-      "buildVersion": "1.8",
-      "marketingVersion": "2.0.3-fork.8"
-    },
-    {
       "name": "Telephoto",
       "bundleIdentifier": "com.celsiusnarhwal.telephoto",
       "developerName": "celsius narhwal",
@@ -399,35 +302,6 @@
       }
     },
     {
-      "name": "Dusk for Apple TV",
-      "developerName": "Marvin von Rappard and celsius narhwal",
-      "subtitle": "A beautiful, native, Plex client for Apple platforms",
-      "tintColor": "#F99872",
-      "category": "entertainment",
-      "bundleIdentifier": "com.celsiusnarhwal.dusk.tvos",
-      "versions": [
-        {
-          "version": "2.1.0.29",
-          "buildVersion": "1.29",
-          "marketingVersion": "2.1.0-fork.29",
-          "date": "2026-12-30T20:52:58Z",
-          "localizedDescription": "The app is unchanged from fork 28 except for its version number, now 2.1.0.29.",
-          "downloadURL": "https://git.seika.computer/celsiusnarhwal/dusk-player/releases/download/v2.1.0-fork.29/Dusk-tvOS.ipa",
-          "size": 48574904,
-          "sha256": "b6308fc67065699cee0c049066cea46745ab77f3a5f6d6cf17e569ca0e6ae08d",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          "com.apple.security.application-groups"
-        ],
-        "privacy": {
-          "NSLocalNetworkUsageDescription": "Dusk uses your local network to connect to media servers on your Wi-Fi."
-        }
-      }
-    },
-    {
       "name": "Dusk",
       "developerName": "Marvin von Rappard and celsius narhwal",
       "subtitle": "A beautiful, native, Plex client for Apple platforms",
@@ -456,12 +330,12 @@
       "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b3/dc/0b/b3dc0b2e-c566-06f2-7f04-675de76b3ee3/DuskIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg"
     },
     {
-      "name": "Dusk for Apple TV",
+      "name": "Dusk",
       "developerName": "Marvin von Rappard and celsius narhwal",
       "subtitle": "A beautiful, native, Plex client for Apple platforms",
       "tintColor": "#F99872",
       "category": "entertainment",
-      "bundleIdentifier": "com.celsiusnarhwal.dusk.tvos",
+      "bundleIdentifier": "com.celsiusnarhwal.dusk",
       "versions": [
         {
           "version": "2.1.0.29",
@@ -469,16 +343,14 @@
           "marketingVersion": "2.1.0-fork.29",
           "date": "2026-12-30T20:52:58Z",
           "localizedDescription": "The app is unchanged from fork 28 except for its version number, now 2.1.0.29.",
-          "downloadURL": "https://git.seika.computer/celsiusnarhwal/dusk-player/releases/download/v2.1.0-fork.29/Dusk-tvOS.ipa",
-          "size": 48574904,
-          "sha256": "b6308fc67065699cee0c049066cea46745ab77f3a5f6d6cf17e569ca0e6ae08d",
-          "minOSVersion": "26.0"
+          "downloadURL": "https://git.seika.computer/celsiusnarhwal/dusk-player/releases/download/v2.1.0-fork.29/Dusk.ipa",
+          "size": 86504397,
+          "sha256": "34ac786fc16c4d28e814104a8ed7787591735ec52f1773edfe5231d75c0b2926",
+          "minOSVersion": "18.0"
         }
       ],
       "appPermissions": {
-        "entitlements": [
-          "com.apple.security.application-groups"
-        ],
+        "entitlements": [],
         "privacy": {
           "NSLocalNetworkUsageDescription": "Dusk uses your local network to connect to media servers on your Wi-Fi."
         }
@@ -538,7 +410,8 @@
         "privacy": {
           "NSLocalNetworkUsageDescription": "Dusk uses your local network to connect to media servers on your Wi-Fi."
         }
-      }
+      },
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b3/dc/0b/b3dc0b2e-c566-06f2-7f04-675de76b3ee3/DuskIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg"
     }
   ]
 }
