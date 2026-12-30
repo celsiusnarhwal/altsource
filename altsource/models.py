@@ -62,7 +62,7 @@ class App(BaseModel):
     @model_validator(mode="after")
     def validate_public_fields(self) -> t.Self:
         if not self.is_private:
-            for field in ["developer", "pattern", "category", "description", "color"]:
+            for field in ["developer", "pattern", "category", "subtitle", "color"]:
                 if getattr(self, field) is None:
                     raise ValueError(f"Field {field} is required for public apps")
 
