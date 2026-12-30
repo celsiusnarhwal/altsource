@@ -17,7 +17,6 @@ from deepmerge import always_merger
 from altsource.models import App, Release
 
 parser = argparse.ArgumentParser()
-parser.add_argument("--app", required=True)
 parser.add_argument("--release", required=True)
 
 args = parser.parse_args(sys.argv[1:])
@@ -25,7 +24,7 @@ args = parser.parse_args(sys.argv[1:])
 altsource_file = Path("altsource.json")
 altsource = json.loads(altsource_file.read_text())
 
-app = App.model_validate(args.app)
+app = App.model_validate(os.getenv("APP"))
 release = Release.model_validate(args.release)
 
 with ZipFile(release.ipa_name) as archive:

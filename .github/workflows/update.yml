@@ -38,12 +38,11 @@ jobs:
     permissions:
       contents: read
       id-token: write
-    env:
-      me: celsiusnarhwal
     strategy:
       matrix:
         app: ${{ fromJSON(needs.select-apps.outputs.apps) }}
-
+    env:
+      APP: ${{ toJSON(matrix.app) }}
     steps:
       - name: Clone ${{ github.repository }}
         uses: actions/checkout@v7
@@ -81,7 +80,6 @@ jobs:
         if: ${{ !matrix.app.is_private }}
         run: uv run ${{ github.workspace }}/altsource/get_release_info.py
         env:
-          APP: ${{ matrix.app }}
           GH_TOKEN: ${{ github.token }}
 
       - name: Convert release info to GitHub object
@@ -116,9 +114,7 @@ jobs:
 
       - name: Update AltSource (manual)
         run: |
-          uv run ${{ github.workspace }}/altsource/update.py \
-          --app "${{ toJSON(matrix.app) }}" \
-          --release "${{ steps.release-obj.outputs.release }}"
+          uv run ${{ github.workspace }}/altsource/update.py --release "${{ steps.release-obj.outputs.release }}"
         env:
           GH_TOKEN: ${{ steps.app-repo-token.outputs.token }}
 

@@ -1,20 +1,14 @@
-import argparse
 import json
 import os
 import re
 import subprocess
-import sys
 
 import hachitool
 import semver
 
 from altsource.models import App, Release
 
-parser = argparse.ArgumentParser()
-parser.add_argument("--app", required=True)
-args = parser.parse_args(sys.argv)
-
-app = App.model_validate(args.app)
+app = App.model_validate(os.getenv("APP"))
 
 release_info = json.loads(
     subprocess.check_output(

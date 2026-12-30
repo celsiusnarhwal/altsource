@@ -1,17 +1,11 @@
-import argparse
 import os
-import sys
 
 import hachitool
 import httpx2 as httpx
 
 from altsource.models import App
 
-parser = argparse.ArgumentParser()
-parser.add_argument("--app", required=True)
-args = parser.parse_args(sys.argv[1:])
-
-app = App.model_validate(args.app)
+app = App.model_validate(os.getenv("APP"))
 
 client = httpx.Client(
     base_url="https://mirror.seika.computer/api",
