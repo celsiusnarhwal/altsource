@@ -36,7 +36,7 @@ jobs:
     runs-on: macos-26-intel
     needs: select-apps
     permissions:
-      contents: read
+      contents: write
       id-token: write
       pull-requests: write
     strategy:
