@@ -126,6 +126,7 @@ jobs:
         with:
           add-paths: altsource.json
           sign-commits: true
+          title: Update ${{ matrix.app.name }}
           branch: ${{ steps.pr-branch-prefix.outputs.prefix }}-${{ matrix.app.slug }}
     outputs:
       pull-request-number: ${{ steps.pr.outputs.pull-request-number }}
