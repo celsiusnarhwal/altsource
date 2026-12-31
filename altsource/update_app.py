@@ -35,7 +35,7 @@ with ZipFile(release.ipa_name) as archive:
             )
         case "tvos":
             subprocess.run(["acextract", "-i", "Payload/*.app/Assets.car", "-o", "."])
-            app_icon = BytesIO(Path("App Icon 1280x768.png").read_bytes())
+            app_icon = BytesIO(Path("App Icon1280x768.png").read_bytes())
 
 app_entry: dict = next(
     a
