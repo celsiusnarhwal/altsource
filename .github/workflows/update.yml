@@ -102,7 +102,7 @@ jobs:
 
       - name: Install acextract
         if: ${{ matrix.app.platform == 'tvos' }}
-        run: mise use -g bartoszj/acextract -g
+        run: mise use -g github:bartoszj/acextract
 
       - name: Update AltSource (manual)
         run: |
