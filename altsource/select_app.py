@@ -10,7 +10,7 @@ ta = TypeAdapter(list[App])
 apps = ta.validate_python(yaml.safe_load(open("apps.yml")))
 
 if input_apps := os.getenv("INPUT_APPS"):
-    selected_apps = [a for a in apps if a.slug in input_apps.split(",")]
+    selected_apps = [a for a in apps if a.enabled and a.slug in input_apps.split(",")]
 else:
     selected_apps = apps
 
