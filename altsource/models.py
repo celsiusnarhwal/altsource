@@ -21,8 +21,7 @@ class App(BaseModel):
     pattern: re.Pattern
     subtitle: str
     color: Color
-    category: (
-        t.Literal[
+    category: t.Literal[
             "developer",
             "entertainment",
             "games",
