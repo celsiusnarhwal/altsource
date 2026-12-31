@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       app:
-        description: The app to update. Leave empty for all apps.
+        description: A comma-separated list of apps to update. Leave empty for all apps.
         type: string
         required: false
 
