@@ -128,7 +128,6 @@ jobs:
         with:
           add-paths: altsource.json
           sign-commits: true
-          branch-suffix: random
           token: ${{ steps.token.outputs.token }}
 
       - name: Merge pull request
