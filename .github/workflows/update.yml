@@ -76,7 +76,7 @@ jobs:
           curl -fsSLO https://files.seika.computer/altserver.zip
           unzip altserver.zip -d altserver
 
-        id: release
+      - name: Get Release Info
         run: uv run ${{ github.workspace }}/altsource/get_release_info.py
         env:
           GH_TOKEN: ${{ github.token }}
