@@ -97,11 +97,11 @@ jobs:
           --app-category "${{ matrix.app.category }}" \
 
       - name: Install mise
-        if: ${{ matrix.app.platform == tvos }}
+        if: ${{ matrix.app.platform == 'tvos' }}
         uses: jdx/mise-action@v5
 
       - name: Install acextract
-        if: ${{ matrix.app.platform == tvos }}
+        if: ${{ matrix.app.platform == 'tvos' }}
         run: mise use -g github:bartoszj/acextract
 
       - name: Update AltSource (manual)
