@@ -283,7 +283,7 @@
       "versions": [
         {
           "version": "0.1.2",
-          "date": "2026-12-31T20:52:12Z",
+          "date": "2026-12-31T20:56:56Z",
           "localizedDescription": "> \ud83d\udcc5 **Originally published on GitHub:** Wed, 30 Dec 2026 03:27:40 GMT\n> \ud83c\udff7\ufe0f  **Git tag created:** Wed, 30 Dec 2026 03:21:17 GMT\n\n## What's Changed\n* Add altstore.json to every release by @celsiusnarhwal in https://github.com/celsiusnarhwal/telephoto/pull/1\n* Release 0.1.2 by @celsiusnarhwal in https://github.com/celsiusnarhwal/telephoto/pull/2\n\n## New Contributors\n* @celsiusnarhwal made their first contribution in https://github.com/celsiusnarhwal/telephoto/pull/1\n\n**Full Changelog**: https://github.com/celsiusnarhwal/telephoto/compare/v0.1.1...v0.1.2",
           "downloadURL": "https://git.seika.computer/celsiusnarhwal/telephoto/releases/download/v0.1.2/Telephoto.ipa",
           "size": 1047921,
@@ -388,7 +388,7 @@
       "versions": [
         {
           "version": "1.7.5",
-          "date": "2026-12-31T19:33:53Z",
+          "date": "2026-12-31T20:57:03Z",
           "localizedDescription": "> \ud83d\udcc5 **Originally published on GitHub:** Thu, 31 Dec 2026 12:47:19 GMT\n> \ud83c\udff7\ufe0f  **Git tag created:** Thu, 31 Dec 2026 12:33:39 GMT\n\n- Installs, updates and refreshes go on while you use another app or lock the screen.\n- On iOS 26 or newer a Live Activity shows how far they are. Its stop button cancels them.\n- Refreshing BariStore itself no longer makes a list inside the app longer each time.\n",
           "downloadURL": "https://git.seika.computer/celsiusnarhwal/BariStore/releases/download/v1.7.5-standalone.6/BariStore.ipa",
           "size": 23194698,
@@ -399,12 +399,56 @@
         }
       ],
       "appPermissions": {
-        "entitlements": [],
         "privacy": {
-          "NSLocalNetworkUsageDescription": "BariStore pairs with this device and installs apps on it over the local network.",
           "NSCameraUsageDescription": "To take a picture you add to a report or use as an app's icon.",
-          "NSMicrophoneUsageDescription": "To record a video you add to a report."
+          "NSMicrophoneUsageDescription": "To record a video you add to a report.",
+          "NSLocalNetworkUsageDescription": "BariStore pairs with this device and installs apps on it over the local network."
+        },
+        "entitlements": []
+      }
+    },
+    {
+      "name": "Indie Wiki Buddy",
+      "bundleIdentifier": "com.celsiusnarhwal.indiewikibuddy",
+      "developerName": "Kevin Payravi and celsius narhwal",
+      "subtitle": "A Safari extension that redirects you to independent wikis",
+      "localizedDescription": "My amazing app description.",
+      "iconURL": "https://altsource-icons.celsiusnarhwal.dev/com.celsiusnarhwal.indiewikibuddy.png",
+      "tintColor": "#a9d7ff",
+      "category": "utilities",
+      "screenshots": [
+        {
+          "height": 2778,
+          "width": 1284,
+          "imageURL": "https://picsum.photos/seed/com.celsiusnarhwal.indiewikibuddy_1/1284/2778"
+        },
+        {
+          "height": 2778,
+          "width": 1284,
+          "imageURL": "https://picsum.photos/seed/com.celsiusnarhwal.indiewikibuddy_2/1284/2778"
+        },
+        {
+          "height": 2778,
+          "width": 1284,
+          "imageURL": "https://picsum.photos/seed/com.celsiusnarhwal.indiewikibuddy_3/1284/2778"
         }
+      ],
+      "versions": [
+        {
+          "version": "4.0.1",
+          "date": "2026-12-31T20:57:27Z",
+          "localizedDescription": "> \ud83d\udcc5 **Originally published on GitHub:** Sat, 19 Dec 2026 23:35:31 GMT\n> \ud83c\udff7\ufe0f  **Git tag created:** Sat, 19 Dec 2026 23:34:43 GMT\n\nThis is Indie Wiki Buddy 4.0.1 for Safari. For release notes, see the [official changelog](https://getindie.wiki/changelog/). Not all features work in Safari.",
+          "downloadURL": "https://git.seika.computer/celsiusnarhwal/Indie-Wiki-Buddy-Safari/releases/download/v4.0.1/IndieWikiBuddy.ipa",
+          "size": 1403121,
+          "sha256": "9331d1c10e95b02c0c5e156b6723d58e6975eb949f267091deb5dd3493a97e24",
+          "minOSVersion": "16.4",
+          "buildVersion": "4.0.1",
+          "marketingVersion": "4.0.1"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
       }
     }
   ]
