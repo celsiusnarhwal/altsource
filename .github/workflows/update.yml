@@ -139,6 +139,7 @@ jobs:
     if: ${{ !cancelled() && contains(fromJSON('["success", "failure"]'), needs.update-apps.result) && needs.update-apps.outputs.pull-request-number }}
     permissions:
       id-token: write
+      contents: write
       pull-requests: write
     steps:
       - name: Checkout ${{ github.repository }}
