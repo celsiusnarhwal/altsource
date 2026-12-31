@@ -17,7 +17,7 @@ repo_id = next(
     for r in client.get("/github/repositories")
     .raise_for_status()
     .json()["repositories"]
-    if r["fullName"] == app.repo_slug
+    if r["fullName"].casefold() == app.repo_slug.casefold()
 )
 
 hachitool.notice(f"Gitea Mirror repository ID: {repo_id}")

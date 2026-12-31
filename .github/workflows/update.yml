@@ -14,7 +14,7 @@ on:
 
 jobs:
   select-apps:
-    name: Select Apps
+    name: Select apps
     runs-on: ubuntu-latest
     steps:
       - name: Clone ${{ github.repository }}
@@ -41,6 +41,7 @@ jobs:
     strategy:
       matrix:
         app: ${{ fromJSON(needs.select-apps.outputs.apps) }}
+      fail-fast: false
     env:
       APP: ${{ toJSON(matrix.app) }}
     steps:
@@ -130,11 +131,46 @@ jobs:
           sign-commits: true
           token: ${{ steps.token.outputs.token }}
 
-      - name: Merge pull request
+      - name: Create pull request artifact
         if: ${{ steps.pr.outputs.pull-request-number }}
-        run: gh pr merge --squash --delete-branch ${{ steps.pr.outputs.pull-request-number }}
+        run: echo ${{ steps.pr.outputs.pull-request-number }} >> pr-${{ matrix.app.slug }}.txt
+
+      - name: Upload pull request artifact
+        if: ${{ steps.pr.outputs.pull-request-number }}
+        uses: actions/upload-artifact@v7
+        with:
+          name: pr-${{ matrix.app.slug }}
+          path: pr-${{ matrix.app.slug }}.txt
+
+  merge-prs:
+    name: Merge pull requests
+    needs: update-apps
+    runs-on: ubuntu-latest
+    permissions:
+      pull-requests: write
+    steps:
+      - name: Set Up uv
+        uses: astral-sh/setup-uv@v10.2.0
+
+      - name: Download pull request artifacts
+        uses: actions/download-artifact@v7
+        with:
+          pattern: pr-*
+          path: prs
+          merge-multiple: true
+
+      - name: Merge pull requests
+        shell: uvx xonsh {0}
+        run: |
+          from pathlib import Path
+          
+          for pr in {f.read_text() for f in Path("prs").glob("pr-*.txt")}:
+            gh pr merge --sqaush --delete-branch @(pr)
         env:
-          GH_TOKEN: ${{ steps.token.outputs.token }}
+          GH_TOKEN: ${{ github.token
+        
+
+
           
           
           
