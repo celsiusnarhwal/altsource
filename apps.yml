@@ -70,6 +70,7 @@
 
 - name: Stylus
   slug: stylus
+  enabled: false
   developer: Stylus Team and celsius narhwal
   subtitle: A userstyles manager for Safari
   repo: https://github.com/celsiusnarhwal/stylus-safari
