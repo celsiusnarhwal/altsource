@@ -23,7 +23,7 @@ jobs:
       - name: Set Up uv
         uses: astral-sh/setup-uv@v10.2.0
 
-      - name: Select Apps
+      - name: Select apps
         id: apps
         run: uv run ${{ github.workspace }}/altsource/select_app.py
         env:
