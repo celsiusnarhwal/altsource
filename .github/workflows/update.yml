@@ -129,7 +129,7 @@ jobs:
         with:
           add-paths: altsource.json
           sign-commits: true
-          branch: create-pull-request/patch-${{ github.run_id }}-${{ github.run_attempt }}-${{ matrix.app.slug }}
+          branch: create-pull-request/patch-${{ github.run_id }}-${{ matrix.app.slug }}
           token: ${{ steps.token.outputs.token }}
     outputs:
       pull-request-number: ${{ steps.pr.outputs.pull-request-number }}
@@ -152,7 +152,7 @@ jobs:
       - name: Merge pull requests
         run: |
           npx @github/copilot -p "Merge all PRs from branches matching the pattern 
-          create-pull-request/patch-${{ github.run_id }}-${{ github.run_attempt }}-*. 
+          create-pull-request/patch-${{ github.run_id }}-*. 
           Resolve merge conflicts as needed. Squash commits. Delete the source branches 
           once the PRs are merged."
         env:
