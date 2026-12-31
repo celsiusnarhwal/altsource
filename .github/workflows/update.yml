@@ -149,10 +149,10 @@ jobs:
         id: merge
         continue-on-error: true
         run: |
-          gh pr list \ 
-          --search "head:${{ needs.update-apps.outputs.pr-branch-prefix }}" \
-          --json number \
-          --jq '.[].number' \
+          gh pr list \
+          --limit 1000
+          --json number,headRefName \
+          --jq '.[] | select(.headRefName | startswith(${{ needs.update-apps.outputs.pr-branch-prefix }})) | .number' \
           | xargs -I {} gh pr merge --squash --delete-branch {}
         env:
           GH_TOKEN: ${{ github.token }}
@@ -173,7 +173,6 @@ jobs:
             Merge all PRs from branches with the prefix ${{ needs.update-apps.outputs.pr-branch-prefix }}. 
             Resolve merge conflicts as needed. Squash commits. Delete the source branches 
             once the PRs are merged.
-
 
           
           
