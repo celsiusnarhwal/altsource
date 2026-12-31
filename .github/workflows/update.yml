@@ -123,16 +123,21 @@ jobs:
             contents: write
             pull-requests: write
 
+      - name: Set PR branch prefix
+        id: pr-branch-prefix
+        run: echo "prefix=create-pull-request/patch-${{ github.run_id }}" >> ${GITHUB_OUTPUT}
+
       - name: Create pull request
         id: pr
         uses: peter-evans/create-pull-request@v8
         with:
           add-paths: altsource.json
           sign-commits: true
-          branch: create-pull-request/patch-${{ github.run_id }}-${{ matrix.app.slug }}
+          branch: ${{ steps.pr-branch-prefix.outputs.prefix }}-${{ matrix.app.slug }}
           token: ${{ steps.token.outputs.token }}
     outputs:
       pull-request-number: ${{ steps.pr.outputs.pull-request-number }}
+      pr-branch-prefix: ${{ steps.pr-branch-prefix.outputs.prefix }}
 
   merge-prs:
     name: Merge pull requests
@@ -148,6 +153,17 @@ jobs:
           fetch-depth: 0
 
       - name: Merge pull requests
+        continue-on-error: true
+        run: |
+          gh pr \ 
+          --list \ 
+          --search "head:${{ needs.update-apps.outputs.pr-branch-prefix }}" \
+          --json number \
+          --jq '.[].number' \
+          | xargs -I {} gh pr merge --squash --delete-branch {}
+
+      - name: Merge pull requests (fallback)
+        if: ${{ steps.merge.outcome == 'failure' }}
         uses: anthropics/claude-code-action@v1
         with:
           anthropic_federation_rule_id: fdrl_01BWLvUbUJNScz2knrgLYhXy
