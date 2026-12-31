@@ -146,10 +146,10 @@ jobs:
           fetch-depth: 0
 
       - name: Merge pull requests
+        id: merge
         continue-on-error: true
         run: |
-          gh pr \ 
-          --list \ 
+          gh pr list \ 
           --search "head:${{ needs.update-apps.outputs.pr-branch-prefix }}" \
           --json number \
           --jq '.[].number' \
