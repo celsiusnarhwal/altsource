@@ -35,3 +35,4 @@
 - name: Telephoto
   slug: telephoto
   repo: https://github.com/celsiusnarhwal/telephoto
+  pattern: 'Telephoto\.ipa'

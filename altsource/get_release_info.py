@@ -62,4 +62,4 @@ release = Release(
     altstore_json=altstore_json,
 )
 
-hachitool.set_output("release", release.model_dump_json())
+hachitool.set_env("RELEASE", release.model_dump_json())
