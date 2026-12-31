@@ -1,3 +1,4 @@
+import contextlib
 import fnmatch
 import json
 import os
@@ -5,6 +6,7 @@ import plistlib
 import subprocess
 from io import BytesIO
 from pathlib import Path
+from tempfile import TemporaryDirectory
 from zipfile import ZipFile
 
 import boto3
@@ -34,8 +36,11 @@ with ZipFile(release.ipa_name) as archive:
                 )
             )
         case "tvos":
-            subprocess.run(["acextract", "-i", "Payload/*.app/Assets.car", "-o", "."])
-            app_icon = BytesIO(Path("App Icon1280x768.png").read_bytes())
+            with TemporaryDirectory() as tmpdir, contextlib.chdir(tmpdir):
+                subprocess.run(
+                    ["acextract", "-i", "Payload/*.app/Assets.car", "-o", "."]
+                )
+                app_icon = BytesIO(Path("App Icon1280x768.png").read_bytes())
 
 app_entry: dict = next(
     a
