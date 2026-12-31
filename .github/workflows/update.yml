@@ -150,7 +150,7 @@ jobs:
         continue-on-error: true
         run: |
           gh pr list \
-          --limit 1000
+          --limit 1000 \
           --json number,headRefName \
           --jq '.[] | select(.headRefName | startswith(${{ needs.update-apps.outputs.pr-branch-prefix }})) | .number' \
           | xargs -I {} gh pr merge --squash --delete-branch {}
