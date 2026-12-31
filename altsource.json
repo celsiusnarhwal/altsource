@@ -388,7 +388,7 @@
       "versions": [
         {
           "version": "1.7.5",
-          "date": "2026-12-31T19:33:53Z",
+          "date": "2026-12-31T19:59:11Z",
           "localizedDescription": "> \ud83d\udcc5 **Originally published on GitHub:** Thu, 31 Dec 2026 12:47:19 GMT\n> \ud83c\udff7\ufe0f  **Git tag created:** Thu, 31 Dec 2026 12:33:39 GMT\n\n- Installs, updates and refreshes go on while you use another app or lock the screen.\n- On iOS 26 or newer a Live Activity shows how far they are. Its stop button cancels them.\n- Refreshing BariStore itself no longer makes a list inside the app longer each time.\n",
           "downloadURL": "https://git.seika.computer/celsiusnarhwal/BariStore/releases/download/v1.7.5-standalone.6/BariStore.ipa",
           "size": 23194698,
@@ -399,12 +399,12 @@
         }
       ],
       "appPermissions": {
-        "entitlements": [],
         "privacy": {
           "NSLocalNetworkUsageDescription": "BariStore pairs with this device and installs apps on it over the local network.",
           "NSCameraUsageDescription": "To take a picture you add to a report or use as an app's icon.",
           "NSMicrophoneUsageDescription": "To record a video you add to a report."
-        }
+        },
+        "entitlements": []
       }
     }
   ]
