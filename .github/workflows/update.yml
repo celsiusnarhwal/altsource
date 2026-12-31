@@ -142,8 +142,12 @@ jobs:
     permissions:
       id-token: write
     steps:
-      - name: Checkout ${{ github.repository }}
-        uses: actions/checkout@v7
+      - name: Get GitHub token for ${{ github.repository }}
+        id: token
+        uses: qoomon/actions--access-token@v4
+        with:
+          permissions: |
+            pull-requests: write
 
       - name: Merge pull requests
         uses: anthropics/claude-code-action@v1
@@ -151,12 +155,17 @@ jobs:
           anthropic_federation_rule_id: fdrl_01BWLvUbUJNScz2knrgLYhXy
           anthropic_organization_id: a196e082-78a8-4576-a643-da1f3de7b06e
           anthropic_service_account_id: svac_01Q3LzjjTTp1C34tWoPBmkj4
+          show_full_output: true
           claude_args: |
             --model claude-haiku-5-5
+            --allow-dangerously-skip-permissions
           prompt: |
             Merge all PRs from branches matching the pattern reate-pull-request/patch-${{ github.run_id }}-*. 
             Resolve merge conflicts as needed. Squash commits. Delete the source branches 
             once the PRs are merged.
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
         
 
 
