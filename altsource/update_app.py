@@ -1,12 +1,9 @@
-import contextlib
 import json
 import os
 import plistlib
 import subprocess
 from io import BytesIO
 from pathlib import Path
-from tempfile import TemporaryDirectory
-from zipfile import ZipFile
 
 import boto3
 import hachitool
@@ -18,8 +15,6 @@ altsource = json.loads(altsource_file.read_text())
 
 app = App.model_validate_json(os.getenv("APP"))  # ty: ignore[invalid-argument-type]
 release = Release.model_validate_json(os.getenv("RELEASE"))  # ty: ignore[invalid-argument-type]
-
-ZipFile(release.ipa_name).extractall()
 
 info_plist = plistlib.loads(
     next(Path.cwd().glob("Payload/*.app/Info.plist")).read_bytes()

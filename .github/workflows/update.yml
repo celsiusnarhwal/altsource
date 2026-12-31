@@ -81,7 +81,9 @@ jobs:
           FORGEJO_TOKEN: ${{ secrets.FORGEJO_TOKEN }}
 
       - name: Download ${{ matrix.app.name }}
-        run: curl -fsSLO ${{ fromJSON(env.RELEASE).ipa_url }}
+        run: |
+          curl -fsSLO ${{ fromJSON(env.RELEASE).ipa_url }}
+          unzip ${{ fromJSON(env.RELEASE).ipa_name }}
 
       - name: Update AltSource (altsource CLI)
         run: |
