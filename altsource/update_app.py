@@ -40,6 +40,8 @@ with ZipFile(release.ipa_name) as archive:
                 subprocess.run(
                     ["acextract", "-i", "Payload/*.app/Assets.car", "-o", "."]
                 )
+                path = Path("App Icon1280x768.png")
+                hachitool.warning(path.resolve().as_posix())
                 app_icon = BytesIO(Path("App Icon1280x768.png").read_bytes())
 
 app_entry: dict = next(
