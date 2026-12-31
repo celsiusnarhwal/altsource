@@ -283,7 +283,7 @@
       "versions": [
         {
           "version": "0.1.2",
-          "date": "2026-12-31T20:56:56Z",
+          "date": "2026-12-31T21:25:12Z",
           "localizedDescription": "> \ud83d\udcc5 **Originally published on GitHub:** Wed, 30 Dec 2026 03:27:40 GMT\n> \ud83c\udff7\ufe0f  **Git tag created:** Wed, 30 Dec 2026 03:21:17 GMT\n\n## What's Changed\n* Add altstore.json to every release by @celsiusnarhwal in https://github.com/celsiusnarhwal/telephoto/pull/1\n* Release 0.1.2 by @celsiusnarhwal in https://github.com/celsiusnarhwal/telephoto/pull/2\n\n## New Contributors\n* @celsiusnarhwal made their first contribution in https://github.com/celsiusnarhwal/telephoto/pull/1\n\n**Full Changelog**: https://github.com/celsiusnarhwal/telephoto/compare/v0.1.1...v0.1.2",
           "downloadURL": "https://git.seika.computer/celsiusnarhwal/telephoto/releases/download/v0.1.2/Telephoto.ipa",
           "size": 1047921,
@@ -294,11 +294,11 @@
         }
       ],
       "appPermissions": {
+        "entitlements": [],
         "privacy": {
-          "NSPhotoLibraryAddUsageDescription": "Telephoto saves a screenshot to your photo library when you ask it to.",
-          "NSLocalNetworkUsageDescription": "Telephoto uses your local network to find your Apple TV and take screenshots of it."
-        },
-        "entitlements": []
+          "NSLocalNetworkUsageDescription": "Telephoto uses your local network to find your Apple TV and take screenshots of it.",
+          "NSPhotoLibraryAddUsageDescription": "Telephoto saves a screenshot to your photo library when you ask it to."
+        }
       }
     },
     {
@@ -388,7 +388,7 @@
       "versions": [
         {
           "version": "1.7.5",
-          "date": "2026-12-31T20:57:03Z",
+          "date": "2026-12-31T21:25:04Z",
           "localizedDescription": "> \ud83d\udcc5 **Originally published on GitHub:** Thu, 31 Dec 2026 12:47:19 GMT\n> \ud83c\udff7\ufe0f  **Git tag created:** Thu, 31 Dec 2026 12:33:39 GMT\n\n- Installs, updates and refreshes go on while you use another app or lock the screen.\n- On iOS 26 or newer a Live Activity shows how far they are. Its stop button cancels them.\n- Refreshing BariStore itself no longer makes a list inside the app longer each time.\n",
           "downloadURL": "https://git.seika.computer/celsiusnarhwal/BariStore/releases/download/v1.7.5-standalone.6/BariStore.ipa",
           "size": 23194698,
@@ -399,12 +399,12 @@
         }
       ],
       "appPermissions": {
+        "entitlements": [],
         "privacy": {
+          "NSLocalNetworkUsageDescription": "BariStore pairs with this device and installs apps on it over the local network.",
           "NSCameraUsageDescription": "To take a picture you add to a report or use as an app's icon.",
-          "NSMicrophoneUsageDescription": "To record a video you add to a report.",
-          "NSLocalNetworkUsageDescription": "BariStore pairs with this device and installs apps on it over the local network."
-        },
-        "entitlements": []
+          "NSMicrophoneUsageDescription": "To record a video you add to a report."
+        }
       }
     },
     {
@@ -436,7 +436,7 @@
       "versions": [
         {
           "version": "4.0.1",
-          "date": "2026-12-31T20:57:27Z",
+          "date": "2026-12-31T21:25:38Z",
           "localizedDescription": "> \ud83d\udcc5 **Originally published on GitHub:** Sat, 19 Dec 2026 23:35:31 GMT\n> \ud83c\udff7\ufe0f  **Git tag created:** Sat, 19 Dec 2026 23:34:43 GMT\n\nThis is Indie Wiki Buddy 4.0.1 for Safari. For release notes, see the [official changelog](https://getindie.wiki/changelog/). Not all features work in Safari.",
           "downloadURL": "https://git.seika.computer/celsiusnarhwal/Indie-Wiki-Buddy-Safari/releases/download/v4.0.1/IndieWikiBuddy.ipa",
           "size": 1403121,
