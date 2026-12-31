@@ -62,15 +62,6 @@ class App(BaseModel):
     def serialize_color(cls, v: Color) -> str:
         return v.as_hex()
 
-    @model_validator(mode="after")
-    def validate_public_fields(self) -> t.Self:
-        if not self.is_private:
-            for field in ["developer", "pattern", "category", "subtitle", "color"]:
-                if getattr(self, field) is None:
-                    raise ValueError(f"Field {field} is required for public apps")
-
-        return self
-
 
 class Release(BaseModel):
     ipa_name: str

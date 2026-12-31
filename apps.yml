@@ -20,19 +20,31 @@
 
 - name: Dusk
   slug: dusk
+  developer: Marvin von Rappard and celsius narhwal
+  subtitle: A beautiful native Plex client for Apple platforms
   repo: https://github.com/celsiusnarhwal/dusk-player
   include: [dusk-tvos]
   app_store_bundle_id: com.dusk-player.app
   pattern: 'Dusk\.ipa'
+  color: '#F99872'
+  category: entertainment
 
 - name: Dusk for Apple TV
   slug: dusk-tvos
+  developer: Marvin von Rappard and celsius narhwal
+  subtitle: A beautiful native Plex client for Apple platforms
   repo: https://github.com/celsiusnarhwal/dusk-player
   include: [dusk]
   app_store_bundle_id: com.dusk-player.app
   pattern: 'Dusk-tvOS\.ipa'
+  color: '#F99872'
+  category: entertainment
 
 - name: Telephoto
   slug: telephoto
+  developer: celsius narhwal
+  subtitle: Take screenshots of your Apple TV
   repo: https://github.com/celsiusnarhwal/telephoto
   pattern: 'Telephoto\.ipa'
+  color: "#352DB0"
+  category: utilities
