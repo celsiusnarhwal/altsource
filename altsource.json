@@ -261,7 +261,7 @@
       "subtitle": "Take screenshots of your Apple TV",
       "localizedDescription": "",
       "iconURL": "https://altsource-icons.celsiusnarhwal.dev/com.celsiusnarhwal.telephoto.png",
-      "tintColor": "#352DB0",
+      "tintColor": "#352db0",
       "category": "utilities",
       "screenshots": [
         {
@@ -283,22 +283,22 @@
       "versions": [
         {
           "version": "0.1.2",
-          "date": "2026-12-30T04:17:28Z",
-          "localizedDescription": "Bug fixes and improvements.",
-          "downloadURL": "https://git.seika.computer/celsiusnarhwal/telephoto/releases/download/latest/Telephoto.ipa",
+          "date": "2026-12-31T18:39:17Z",
+          "localizedDescription": "> \ud83d\udcc5 **Originally published on GitHub:** Wed, 30 Dec 2026 03:27:40 GMT\n> \ud83c\udff7\ufe0f  **Git tag created:** Wed, 30 Dec 2026 03:21:17 GMT\n\n## What's Changed\n* Add altstore.json to every release by @celsiusnarhwal in https://github.com/celsiusnarhwal/telephoto/pull/1\n* Release 0.1.2 by @celsiusnarhwal in https://github.com/celsiusnarhwal/telephoto/pull/2\n\n## New Contributors\n* @celsiusnarhwal made their first contribution in https://github.com/celsiusnarhwal/telephoto/pull/1\n\n**Full Changelog**: https://github.com/celsiusnarhwal/telephoto/compare/v0.1.1...v0.1.2",
+          "downloadURL": "https://git.seika.computer/celsiusnarhwal/telephoto/releases/download/v0.1.2/Telephoto.ipa",
           "size": 1047921,
           "sha256": "67ebede2a2d205fd3167a562f420878598e374a8d015cee19618f2192098b5fb",
           "minOSVersion": "17.0",
           "buildVersion": "9",
-          "marketingVersion": "2.1.0-fork.27"
+          "marketingVersion": "0.1.2"
         }
       ],
       "appPermissions": {
-        "entitlements": [],
         "privacy": {
           "NSPhotoLibraryAddUsageDescription": "Telephoto saves a screenshot to your photo library when you ask it to.",
           "NSLocalNetworkUsageDescription": "Telephoto uses your local network to find your Apple TV and take screenshots of it."
-        }
+        },
+        "entitlements": []
       }
     },
     {
