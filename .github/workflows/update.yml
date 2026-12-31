@@ -159,6 +159,14 @@ jobs:
           path: prs
           merge-multiple: true
 
+      - name: Get GitHub token for ${{ github.repository }}
+        id: token
+        uses: qoomon/actions--access-token@v4
+        with:
+          permissions: |
+            contents: write
+            pull-requests: write
+
       - name: Merge pull requests
         shell: uvx xonsh {0}
         run: |
@@ -167,7 +175,7 @@ jobs:
           for pr in {f.read_text() for f in Path("prs").glob("pr-*.txt")}:
             gh pr merge --sqaush --delete-branch @(pr)
         env:
-          GH_TOKEN: ${{ github.token
+          GH_TOKEN: ${{ steps.token.outputs.token }}
         
 
 
