@@ -19,32 +19,32 @@ altsource = json.loads(altsource_file.read_text())
 app = App.model_validate_json(os.getenv("APP"))  # ty: ignore[invalid-argument-type]
 release = Release.model_validate_json(os.getenv("RELEASE"))  # ty: ignore[invalid-argument-type]
 
-with TemporaryDirectory() as tmpdir, contextlib.chdir(tmpdir):
-    ZipFile(release.ipa_name).extractall()
-    info_plist = plistlib.loads(
-        next(Path.cwd().glob("Payload/*.app/Info.plist")).read_bytes()
-    )
+ZipFile(release.ipa_name).extractall()
 
-    match app.platform:
-        case "ios":
-            app_icon = BytesIO(
-                next(
-                    Path.cwd().glob(
-                        f"Payload/*.app/{info_plist['CFBundleIcons']['CFBundlePrimaryIcon']['CFBundleIconFiles'][0]}@2x.png"
-                    )
-                ).read_bytes()
-            )
-        case "tvos":
-            subprocess.run(
-                [
-                    "swift",
-                    "icon.swift",
-                    next(Path.cwd().glob("Payload/*.app")),
-                    "tvos_icon.png",
-                ]
-            )
+info_plist = plistlib.loads(
+    next(Path.cwd().glob("Payload/*.app/Info.plist")).read_bytes()
+)
 
-            app_icon = BytesIO(Path("tvos_icon.png").read_bytes())
+match app.platform:
+    case "ios":
+        app_icon = BytesIO(
+            next(
+                Path.cwd().glob(
+                    f"Payload/*.app/{info_plist['CFBundleIcons']['CFBundlePrimaryIcon']['CFBundleIconFiles'][0]}@2x.png"
+                )
+            ).read_bytes()
+        )
+    case "tvos":
+        subprocess.run(
+            [
+                "swift",
+                "icon.swift",
+                next(Path.cwd().glob("Payload/*.app")),
+                "tvos_icon.png",
+            ]
+        )
+
+        app_icon = BytesIO(Path("tvos_icon.png").read_bytes())
 
 app_entry: dict = next(
     a
