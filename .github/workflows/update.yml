@@ -153,7 +153,7 @@ jobs:
           --json number \
           --jq '.[].number' \
           | xargs -I {} gh pr merge --squash --delete-branch {}
-        with:
+        env:
           GH_TOKEN: ${{ github.token }}
 
       - name: Merge pull requests (fallback)
