@@ -68,6 +68,7 @@
   slug: indie-wiki-buddy
   developer: Kevin Payravi and celsius narhwal
   subtitle: A Safari extension that redirects you to independent wikis
+  repo: https://github.com/celsiusnarhwal/indie-wiki-buddy-safari
   pattern: 'IndieWikiBuddy\.ipa'
   color: '#a9d7ff'
   category: utilities
@@ -75,8 +76,9 @@
 
 - name: Stylus
   slug: stylus
-  developer: Stylus Team and celsisu narhwal
+  developer: Stylus Team and celsius narhwal
   subtitle: A userstyles manager for Safari
+  repo: https://github.com/celsiusnarhwal/stylus-safari
   pattern: 'Stylus\.ipa'
   color: '#285959'
   category: utilities
