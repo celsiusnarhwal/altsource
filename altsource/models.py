@@ -32,9 +32,8 @@ class App(BaseModel):
             "social",
             "utilities",
         ]
-        | None
-    ) = None
     platform: t.Literal["ios", "tvos"]
+    enabled: bool = True
 
     @computed_field
     @property
