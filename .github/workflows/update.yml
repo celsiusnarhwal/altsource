@@ -148,7 +148,7 @@ jobs:
       - name: Merge pull requests
         uses: anthropics/claude-code-action@v1
         with:
-          anthropic_federation_rule_id: fdis_011SDPSaMZUJbLoPqv6FLwvz
+          anthropic_federation_rule_id: fdrl_01BWLvUbUJNScz2knrgLYhXy
           anthropic_organization_id: a196e082-78a8-4576-a643-da1f3de7b06e
           anthropic_service_account_id: svac_01Q3LzjjTTp1C34tWoPBmkj4
           claude_args: |
