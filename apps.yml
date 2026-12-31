@@ -70,6 +70,7 @@
   subtitle: A Safari extension that redirects you to independent wikis
   color: '#a9d7ff'
   category: utilities
+  platform: ios
 
 - name: Stylus
   slug: stylus
@@ -77,3 +78,4 @@
   subtitle: A userstyles manager for Safari
   color: '#285959'
   category: utilities
+  platform: ios
