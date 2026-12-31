@@ -26,11 +26,6 @@ if app.is_private:
     ipa_url = ipa.browser_download_url
     tag_name = release_info.tag_name
     body = release_info.body
-
-    altstore_json_url = next(
-        a.browser_download_url for a in release_info.assets if a.name == "altstore.json"
-    )
-    altstore_json = httpx.get(altstore_json_url).raise_for_status().json()
 else:
     release_info = json.loads(
         subprocess.check_output(
@@ -59,7 +54,6 @@ release = Release(
     ipa_url=ipa_url,
     marketing_version=marketing_version,
     release_notes=body,
-    altstore_json=altstore_json,
 )
 
 hachitool.set_env("RELEASE", release.model_dump_json())

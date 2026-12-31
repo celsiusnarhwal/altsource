@@ -132,8 +132,11 @@ jobs:
           token: ${{ steps.token.outputs.token }}
 
       - name: Create pull request artifact
+        id: pr-artifact
         if: ${{ steps.pr.outputs.pull-request-number }}
-        run: echo ${{ steps.pr.outputs.pull-request-number }} >> pr-${{ matrix.app.slug }}.txt
+        run: |
+          echo ${{ steps.pr.outputs.pull-request-number }} >> pr-${{ matrix.app.slug }}.txt
+          echo "merge=true" >> ${GITHUB_OUTPUT}
 
       - name: Upload pull request artifact
         if: ${{ steps.pr.outputs.pull-request-number }}
@@ -141,11 +144,14 @@ jobs:
         with:
           name: pr-${{ matrix.app.slug }}
           path: pr-${{ matrix.app.slug }}.txt
+    outputs:
+      merge: ${{ steps.pr-artifact.outputs.merge }}
 
   merge-prs:
     name: Merge pull requests
     needs: update-apps
     runs-on: ubuntu-latest
+    if: ${{ !cancelled() && contains(fromJSON('["success", "failure"]'), needs.update-apps.result) && needs.update-apps.outputs.merge }}
     permissions:
       pull-requests: write
     steps:
