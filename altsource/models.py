@@ -17,7 +17,6 @@ class App(BaseModel):
     name: str
     repo: HttpUrl
     slug: str
-    include: list[str] = Field(default_factory=list)
     developer: str
     pattern: re.Pattern
     subtitle: str
@@ -36,7 +35,6 @@ class App(BaseModel):
         | None
     ) = None
     platform: t.Literal["ios", "tvos"]
-    app_store_bundle_id: str | None = None
 
     @computed_field
     @property
