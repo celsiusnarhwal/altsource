@@ -102,10 +102,6 @@ jobs:
 #        if: ${{ matrix.app.platform == 'tvos' }}
 #        run: mise use -g github:bartoszj/acextract
 
-      - name: Extract tvOS icon
-        if: ${{ matrix.app.platform == 'tvos' }}
-        run: unzip -p ${{ fromJSON(env.RELEASE).ipa_name }} "Payload/*.app" | swift tvos_icon.swift "Payload/*.app" tvos_icon.png
-
       - name: Update AltSource (manual)
         run: |
           uv run ${{ github.workspace }}/altsource/update_app.py

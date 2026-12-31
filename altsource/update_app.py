@@ -1,5 +1,4 @@
 import contextlib
-import fnmatch
 import json
 import os
 import plistlib
@@ -20,29 +19,32 @@ altsource = json.loads(altsource_file.read_text())
 app = App.model_validate_json(os.getenv("APP"))  # ty: ignore[invalid-argument-type]
 release = Release.model_validate_json(os.getenv("RELEASE"))  # ty: ignore[invalid-argument-type]
 
-with ZipFile(release.ipa_name) as archive:
+with TemporaryDirectory() as tmpdir, contextlib.chdir(tmpdir):
+    ZipFile(release.ipa_name).extractall()
     info_plist = plistlib.loads(
-        archive.read(fnmatch.filter(archive.namelist(), "Payload/*.app/Info.plist")[0])
+        next(Path.cwd().glob("Payload/*.app/Info.plist")).read_bytes()
     )
 
     match app.platform:
         case "ios":
             app_icon = BytesIO(
-                archive.read(
-                    fnmatch.filter(
-                        archive.namelist(),
-                        f"Payload/*.app/{info_plist['CFBundleIcons']['CFBundlePrimaryIcon']['CFBundleIconFiles'][0]}@2x.png",
-                    )[0]
-                )
+                next(
+                    Path.cwd().glob(
+                        f"Payload/*.app/{info_plist['CFBundleIcons']['CFBundlePrimaryIcon']['CFBundleIconFiles'][0]}@2x.png"
+                    )
+                ).read_bytes()
             )
         case "tvos":
-            with TemporaryDirectory() as tmpdir, contextlib.chdir(tmpdir):
-                subprocess.run(
-                    ["acextract", "-i", "Payload/*.app/Assets.car", "-o", "."]
-                )
-                path = Path("App Icon1280x768.png")
-                hachitool.warning(path.resolve().as_posix())
-                app_icon = BytesIO(Path("App Icon1280x768.png").read_bytes())
+            subprocess.run(
+                [
+                    "swift",
+                    "icon.swift",
+                    next(Path.cwd().glob("Payload/*.app")),
+                    "tvos_icon.png",
+                ]
+            )
+
+            app_icon = BytesIO(Path("tvos_icon.png").read_bytes())
 
 app_entry: dict = next(
     a
