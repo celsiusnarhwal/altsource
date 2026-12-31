@@ -115,14 +115,6 @@ jobs:
           S3_SECRET_ACCESS_KEY: ${{ secrets.S3_SECRET_ACCESS_KEY }}
           FORGEJO_TOKEN: ${{ secrets.FORGEJO_TOKEN }}
 
-      - name: Get GitHub token for ${{ github.repository }}
-        id: token
-        uses: qoomon/actions--access-token@v4
-        with:
-          permissions: |
-            contents: write
-            pull-requests: write
-
       - name: Set PR branch prefix
         id: pr-branch-prefix
         run: echo "prefix=create-pull-request/patch-${{ github.run_id }}" >> ${GITHUB_OUTPUT}
@@ -134,7 +126,6 @@ jobs:
           add-paths: altsource.json
           sign-commits: true
           branch: ${{ steps.pr-branch-prefix.outputs.prefix }}-${{ matrix.app.slug }}
-          token: ${{ steps.token.outputs.token }}
     outputs:
       pull-request-number: ${{ steps.pr.outputs.pull-request-number }}
       pr-branch-prefix: ${{ steps.pr-branch-prefix.outputs.prefix }}
@@ -146,6 +137,7 @@ jobs:
     if: ${{ !cancelled() && contains(fromJSON('["success", "failure"]'), needs.update-apps.result) && needs.update-apps.outputs.pull-request-number }}
     permissions:
       id-token: write
+      pull-requests: write
     steps:
       - name: Checkout ${{ github.repository }}
         uses: actions/checkout@v7
@@ -161,6 +153,8 @@ jobs:
           --json number \
           --jq '.[].number' \
           | xargs -I {} gh pr merge --squash --delete-branch {}
+        with:
+          GH_TOKEN: ${{ github.token }}
 
       - name: Merge pull requests (fallback)
         if: ${{ steps.merge.outcome == 'failure' }}
