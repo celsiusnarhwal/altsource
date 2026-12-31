@@ -33,7 +33,7 @@ match app.platform:
         subprocess.run(
             [
                 "swift",
-                "icon.swift",
+                Path(__file__).parent / "tvos_icon.swift",
                 next(Path.cwd().glob("Payload/*.app")),
                 "tvos_icon.png",
             ]
