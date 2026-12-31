@@ -129,61 +129,34 @@ jobs:
         with:
           add-paths: altsource.json
           sign-commits: true
+          branch: create-pull-request/patch-${{ github.run_id }}-${{ github.run_attempt }}-${{ matrix.app.slug }}
           token: ${{ steps.token.outputs.token }}
 
-      - name: Create pull request artifact
-        id: pr-artifact
-        if: ${{ steps.pr.outputs.pull-request-number }}
-        run: |
-          echo ${{ steps.pr.outputs.pull-request-number }} >> pr-${{ matrix.app.slug }}.txt
-          echo "merge=true" >> ${GITHUB_OUTPUT}
-
-      - name: Upload pull request artifact
-        if: ${{ steps.pr.outputs.pull-request-number }}
-        uses: actions/upload-artifact@v7
-        with:
-          name: pr-${{ matrix.app.slug }}
-          path: pr-${{ matrix.app.slug }}.txt
     outputs:
-      merge: ${{ steps.pr-artifact.outputs.merge }}
+      pull-request-number: ${{ steps.pr.outputs.pull-request-number }}
 
   merge-prs:
     name: Merge pull requests
     needs: update-apps
     runs-on: ubuntu-latest
-    if: ${{ !cancelled() && contains(fromJSON('["success", "failure"]'), needs.update-apps.result) && needs.update-apps.outputs.merge }}
+    if: ${{ !cancelled() && contains(fromJSON('["success", "failure"]'), needs.update-apps.result) && needs.update-apps.outputs.pull-request-number }}
     permissions:
-      pull-requests: write
       id-token: write
     steps:
-      - name: Set Up uv
-        uses: astral-sh/setup-uv@v10.2.0
-
-      - name: Download pull request artifacts
-        uses: actions/download-artifact@v7
-        with:
-          pattern: pr-*
-          path: prs
-          merge-multiple: true
-
       - name: Get GitHub token for ${{ github.repository }}
         id: token
         uses: qoomon/actions--access-token@v4
         with:
           permissions: |
-            contents: write
             pull-requests: write
 
       - name: Merge pull requests
-        shell: uvx xonsh {0}
         run: |
-          from pathlib import Path
-          
-          for pr in {f.read_text().strip() for f in Path("prs").glob("pr-*.txt")}:
-            gh pr merge --squash --delete-branch @(pr)
+          npx @github/copilot -p "Merge all PRs from branches matching the pattern 
+          create-pull-request/patch-${{ github.run_id }}-${{ github.run_attempt }}-*. 
+          Resolve merge conflicts as needed."
         env:
-          GH_REPO: ${{ github.repository }}
-          GH_TOKEN: ${{ steps.token.outputs.token }}
+          COPILOT_GITHUB_TOKEN: ${{ steps.token.outputs.token }}
         
 
 
