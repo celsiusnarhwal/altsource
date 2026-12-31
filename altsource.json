@@ -339,7 +339,7 @@
       "versions": [
         {
           "version": "2.1.0.32",
-          "date": "2026-12-31T22:38:52Z",
+          "date": "2026-12-31T22:48:58Z",
           "localizedDescription": "> \ud83d\udcc5 **Originally published on GitHub:** Thu, 31 Dec 2026 14:54:31 GMT\n> \ud83c\udff7\ufe0f  **Git tag created:** Thu, 31 Dec 2026 14:50:14 GMT\n\n### Mac player\n\n- The Back button, title and window buttons no longer sit right against the top edge of the window.\n- The window takes the shape of the video when playback starts, so there are no black bars around it. You can still resize it, and it returns to its earlier size when you close the player.\n- The playback controls disappear as soon as the pointer leaves the window.\n\n\nBuilt from main (`258b75fe`), based on upstream Dusk 2.1.0. Unsigned; bundle IDs `com.celsiusnarhwal.dusk` (iOS/iPadOS, macOS) and `com.celsiusnarhwal.dusk.tvos` (tvOS).\n\nMac (macOS 26 or later): unzip `Dusk-macOS.zip` and move Dusk to Applications. macOS blocks the first launch because the app is not notarized; allow it in System Settings > Privacy & Security > Open Anyway.\n\nVersion 2.1.0.32, build 1.32. The AltStore source entries are in `altstore.json`.\n\n<!-- Release notes generated using configuration in .github/release.yml at 258b75feffb60238f0813ff492aa46ad3df9d90c -->\n\n## What's Changed\n* Mac player: video-shaped window, roomier Back button, controls leave with the pointer by @celsiusnarhwal in https://github.com/celsiusnarhwal/dusk-player/pull/92\n\n\n**Full Changelog**: https://github.com/celsiusnarhwal/dusk-player/compare/v2.1.0-fork.31...v2.1.0-fork.32",
           "downloadURL": "https://git.seika.computer/celsiusnarhwal/dusk-player/releases/download/v2.1.0-fork.32/Dusk-tvOS.ipa",
           "size": 48586784,
@@ -350,12 +350,12 @@
         }
       ],
       "appPermissions": {
-        "entitlements": [
-          "com.apple.security.application-groups"
-        ],
         "privacy": {
           "NSLocalNetworkUsageDescription": "Dusk uses your local network to connect to media servers on your Wi-Fi."
-        }
+        },
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ]
       },
       "iconURL": "https://altsource-icons.celsiusnarhwal.dev/com.celsiusnarhwal.dusk.tvos.png"
     },
