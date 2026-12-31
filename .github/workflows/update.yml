@@ -175,7 +175,7 @@ jobs:
             --model claude-haiku-5-5
             --allow-dangerously-skip-permissions
           prompt: |
-            Merge all PRs from branches matching the pattern vreate-pull-request/patch-${{ github.run_id }}-*. 
+            Merge all PRs from branches with the prefix ${{ needs.update-apps.outputs.pr-branch-prefix }}. 
             Resolve merge conflicts as needed. Squash commits. Delete the source branches 
             once the PRs are merged.
 
