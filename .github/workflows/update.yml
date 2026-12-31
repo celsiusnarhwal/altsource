@@ -154,6 +154,7 @@ jobs:
     if: ${{ !cancelled() && contains(fromJSON('["success", "failure"]'), needs.update-apps.result) && needs.update-apps.outputs.merge }}
     permissions:
       pull-requests: write
+      id-token: write
     steps:
       - name: Set Up uv
         uses: astral-sh/setup-uv@v10.2.0
