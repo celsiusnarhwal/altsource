@@ -127,7 +127,7 @@
       "developerName": "Google and YTKACE contributors",
       "subtitle": "A free and open-source YouTube enhancer",
       "localizedDescription": "YTKACE is an enhancement mod for YouTube. For more information, visit YTKACE's repository: https://github.com/itzzace/ytkace",
-      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cf/ba/d3/cfbad38b-4063-8c53-7905-955799cb51fa/logo_youtube_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/100x100bb.jpg",
+      "iconURL": "https://altsource-icons.celsiusnarhwal.dev/com.google.ios.youtube.png",
       "tintColor": "#f03",
       "category": "photo-video",
       "screenshots": {
@@ -212,7 +212,7 @@
       "versions": [
         {
           "version": "21.51.1",
-          "date": "2026-12-30T20:56:11Z",
+          "date": "2026-12-31T22:40:39Z",
           "localizedDescription": "What's new:\n\u2022 Queue while casting: Play next and Play last go to the TV's queue, and the app reconnects to the TV when you reopen it (Local Queue is now called Queue)\n\u2022 Audio Quality for downloads: Ask, Best, Medium or Low\n\u2022 Audio Track: original audio or a language you choose, and Skip Auto-Dubs\n\u2022 Top Bar Buttons glass: Off, Grouped or Individual\n\u2022 Swipe Speed Step: change the hold speed by 0.25x or 0.5x per step\n\u2022 Private Lookups for SponsorBlock\n\u2022 Remove Membership Card under videos\n\u2022 Hide Download in Fullscreen for Shorts\n\u2022 Choose what goes in the action bar's \u22ef menu and rename its buttons\n\u2022 Playlist downloads retry pages and videos that fail\n\nFixed:\n\u2022 Videos stopping with an error on TV Streams\n\u2022 Loop turning itself off when a new video opens\n\u2022 Lock screen player and Dynamic Island not opening the app when sideloaded\n\u2022 Shorts auto-scroll skipping Shorts\n\u2022 YouTube's top player buttons not working next to YTKACE's\n\u2022 Glass tab bar showing too big and too high\n\u2022 Tab bar staying dark after leaving a Short\n\u2022 DeArrow titles showing in the wrong place\n\u2022 Gray rows in Watch Later with OLED\n\u2022 Community posts with vertical videos removed by Remove Shorts\n\u2022 Default speed not always applied\n\u2022 Captions turning on when a video opens with Always Off\n\u2022 Doubled PiP captions and the Audio Track list on iPad\n\u2022 Captions, dubs and SponsorBlock in YTKACE's own PiP player\n\u2022 Save opening the wrong menu, and the action bar order on iPad\n\u2022 Account rows in Glass Menus, glass sheets in landscape, and settings buttons cut off at the top\n\u2022 Right-to-left fixes in the player, menus and button editor\n\u2022 iPhone Duo: Subscriptions dropping to one column after rotating\n\u2022 Missing translations in the backup menu, Ambient Mode and AirPlay captions\n\nYouTube 21.51.1 requires iOS 17, so there are two IPAs:\n\u2022 `YTKACE_1.3.2_YouTube_21.51.1.ipa` for iOS 17 and newer\n\u2022 `YTKACE_1.3.2_YouTube_iOS16_21.33.6.ipa` for iOS 16\n",
           "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.2/YTKACE_1.3.2_YouTube_21.51.1.ipa",
           "size": 147025223,
@@ -223,33 +223,33 @@
         }
       ],
       "appPermissions": {
-        "privacy": {
-          "NSUserTrackingUsageDescription": "To personalize ads and provide ad measurement, YouTube will link activity from this app with activity from non-Google apps and websites.",
-          "NSLocalNetworkUsageDescription": "Access to your network allows YouTube to discover and connect to devices such as your TV.",
-          "NSContactsUsageDescription": "Your contacts will be sent to YouTube servers to help you find friends to share videos with.",
-          "NSMicrophoneUsageDescription": "This lets you include audio with your videos and search using your voice.",
-          "NSCameraUsageDescription": "This lets you create videos using the app.",
-          "NSBluetoothPeripheralUsageDescription": "YouTube needs bluetooth access to scan for nearby Cast devices.",
-          "NSLocationWhenInUseUsageDescription": "This enables local content discovery, improved recommendations, and enhanced search results.",
-          "NSPhotoLibraryUsageDescription": "This lets you upload media you've already created.",
-          "NSAppleMusicUsageDescription": "This lets you add your own audio files to your videos."
-        },
         "entitlements": [
-          "com.apple.security.application-groups",
-          "com.apple.developer.networking.multicast",
-          "com.apple.developer.declared-age-range",
-          "com.apple.developer.associated-domains",
-          "com.apple.developer.networking.wifi-info",
           "com.apple.developer.usernotifications.time-sensitive",
-          "com.apple.developer.storekit.request-data",
-          "com.apple.developer.group-session",
-          "com.apple.developer.usernotifications.communication",
           "aps-environment",
           "com.apple.developer.device-information.user-assigned-device-name",
-          "com.apple.developer.siri",
           "keychain-access-groups",
-          "com.apple.developer.coremedia.allow-alternate-video-decoder-selection"
-        ]
+          "com.apple.developer.networking.multicast",
+          "com.apple.developer.siri",
+          "com.apple.developer.associated-domains",
+          "com.apple.developer.networking.wifi-info",
+          "com.apple.security.application-groups",
+          "com.apple.developer.usernotifications.communication",
+          "com.apple.developer.coremedia.allow-alternate-video-decoder-selection",
+          "com.apple.developer.declared-age-range",
+          "com.apple.developer.storekit.request-data",
+          "com.apple.developer.group-session"
+        ],
+        "privacy": {
+          "NSCameraUsageDescription": "This lets you create videos using the app.",
+          "NSAppleMusicUsageDescription": "This lets you add your own audio files to your videos.",
+          "NSUserTrackingUsageDescription": "To personalize ads and provide ad measurement, YouTube will link activity from this app with activity from non-Google apps and websites.",
+          "NSLocationWhenInUseUsageDescription": "This enables local content discovery, improved recommendations, and enhanced search results.",
+          "NSBluetoothPeripheralUsageDescription": "YouTube needs bluetooth access to scan for nearby Cast devices.",
+          "NSPhotoLibraryUsageDescription": "This lets you upload media you've already created.",
+          "NSContactsUsageDescription": "Your contacts will be sent to YouTube servers to help you find friends to share videos with.",
+          "NSLocalNetworkUsageDescription": "Access to your network allows YouTube to discover and connect to devices such as your TV.",
+          "NSMicrophoneUsageDescription": "This lets you include audio with your videos and search using your voice."
+        }
       },
       "buildVersion": "21.50.4",
       "marketingVersion": "1.2.2"
