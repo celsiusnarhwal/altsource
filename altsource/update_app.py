@@ -2,6 +2,7 @@ import fnmatch
 import json
 import os
 import plistlib
+import subprocess
 from io import BytesIO
 from pathlib import Path
 from zipfile import ZipFile
@@ -22,14 +23,19 @@ with ZipFile(release.ipa_name) as archive:
         archive.read(fnmatch.filter(archive.namelist(), "Payload/*.app/Info.plist")[0])
     )
 
-    app_icon = BytesIO(
-        archive.read(
-            fnmatch.filter(
-                archive.namelist(),
-                f"Payload/*.app/{info_plist['CFBundleIcons']['CFBundlePrimaryIcon']['CFBundleIconFiles'][0]}@2x.png",
-            )[0]
-        )
-    )
+    match app.platform:
+        case "ios":
+            app_icon = BytesIO(
+                archive.read(
+                    fnmatch.filter(
+                        archive.namelist(),
+                        f"Payload/*.app/{info_plist['CFBundleIcons']['CFBundlePrimaryIcon']['CFBundleIconFiles'][0]}@2x.png",
+                    )[0]
+                )
+            )
+        case "tvos":
+            subprocess.run(["acextract", "-i", "Payload/*.app/Assets.car", "-o", "."])
+            app_icon = BytesIO(Path("App Icon 1280x768.png").read_bytes())
 
 app_entry: dict = next(
     a

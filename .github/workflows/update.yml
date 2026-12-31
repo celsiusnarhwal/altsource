@@ -96,6 +96,14 @@ jobs:
           --app-tint-color "${{ matrix.app.color }}" \
           --app-category "${{ matrix.app.category }}" \
 
+      - name: Install mise
+        if: ${{ matrix.app.platform == tvos }}
+        uses: jdx/mise-action@v5
+
+      - name: Install acextract
+        if: ${{ matrix.app.platform == tvos }}
+        run: mise use -g github:bartoszj/acextract
+
       - name: Update AltSource (manual)
         run: |
           uv run ${{ github.workspace }}/altsource/update_app.py
@@ -105,6 +113,7 @@ jobs:
           S3_ACCESS_KEY_ID: ${{ secrets.S3_ACCESS_KEY_ID }}
           S3_SECRET_ACCESS_KEY: ${{ secrets.S3_SECRET_ACCESS_KEY }}
           FORGEJO_TOKEN: ${{ secrets.FORGEJO_TOKEN }}
+          APP_PLATFORM: ${{
 
       - name: Get GitHub token for ${{ github.repository }}
         id: token

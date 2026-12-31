@@ -18,10 +18,10 @@ class App(BaseModel):
     repo: HttpUrl
     slug: str
     include: list[str] = Field(default_factory=list)
-    developer: str | None = None
-    pattern: re.Pattern | None = None
-    subtitle: str | None = None
-    color: Color | None = None
+    developer: str
+    pattern: re.Pattern
+    subtitle: str
+    color: Color
     category: (
         t.Literal[
             "developer",
@@ -35,6 +35,7 @@ class App(BaseModel):
         ]
         | None
     ) = None
+    platform: t.Literal["ios", "tvos"]
     app_store_bundle_id: str | None = None
 
     @computed_field

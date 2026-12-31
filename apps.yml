@@ -7,6 +7,7 @@
   color: '#5865F2'
   category: social
   app_store_bundle_id: com.hammerandchisel.discord
+  platform: ios
 
 - name: YTKACE
   slug: ytkace
@@ -17,6 +18,7 @@
   color: '#FF0033'
   category: photo-video
   app_store_bundle_id: com.google.ios.youtube
+  platform: ios
 
 - name: Dusk
   slug: dusk
@@ -28,6 +30,7 @@
   pattern: 'Dusk\.ipa'
   color: '#F99872'
   category: entertainment
+  platform: ios
 
 - name: Dusk for Apple TV
   slug: dusk-tvos
@@ -39,6 +42,7 @@
   pattern: 'Dusk-tvOS\.ipa'
   color: '#F99872'
   category: entertainment
+  platform: tvos
 
 - name: Telephoto
   slug: telephoto
@@ -48,3 +52,4 @@
   pattern: 'Telephoto\.ipa'
   color: "#352DB0"
   category: utilities
+  platform: ios
