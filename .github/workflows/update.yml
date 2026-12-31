@@ -131,7 +131,6 @@ jobs:
           sign-commits: true
           branch: create-pull-request/patch-${{ github.run_id }}-${{ github.run_attempt }}-${{ matrix.app.slug }}
           token: ${{ steps.token.outputs.token }}
-
     outputs:
       pull-request-number: ${{ steps.pr.outputs.pull-request-number }}
 
@@ -154,7 +153,7 @@ jobs:
         run: |
           npx @github/copilot -p "Merge all PRs from branches matching the pattern 
           create-pull-request/patch-${{ github.run_id }}-${{ github.run_attempt }}-*. 
-          Resolve merge conflicts as needed."
+          Resolve merge conflicts as needed. Delete the source branches once the PRs are merged."
         env:
           COPILOT_GITHUB_TOKEN: ${{ steps.token.outputs.token }}
         
