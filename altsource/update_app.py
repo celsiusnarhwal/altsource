@@ -32,14 +32,14 @@ match app.platform:
     case "tvos":
         subprocess.run(
             [
-                "swift",
-                Path(__file__).parent / "tvos_icon.swift",
-                next(Path.cwd().glob("Payload/*.app")),
-                "tvos_icon.png",
+                "acextract",
+                "-i",
+                next(Path.cwd().glob("Payload/*.app/Assets.car")),
+                "-o",
+                ".",
             ]
         )
-
-        app_icon = BytesIO(Path("tvos_icon.png").read_bytes())
+        app_icon = BytesIO(Path("App Icon1280x768.png").read_bytes())
 
 app_entry: dict = next(
     a
