@@ -1,4 +1,4 @@
-name: Update Apps
+name: Update apps
 
 on:
   #  schedule:
