@@ -6,7 +6,6 @@
   developer: Discord Inc. and Rain contributors
   color: '#5865F2'
   category: social
-  app_store_bundle_id: com.hammerandchisel.discord
   platform: ios
 
 - name: YTKACE
@@ -17,7 +16,6 @@
   developer: Google and YTKACE contributors
   color: '#FF0033'
   category: photo-video
-  app_store_bundle_id: com.google.ios.youtube
   platform: ios
 
 - name: Dusk
@@ -25,8 +23,6 @@
   developer: Marvin von Rappard and celsius narhwal
   subtitle: A beautiful native Plex client for Apple platforms
   repo: https://github.com/celsiusnarhwal/dusk-player
-  include: [dusk-tvos]
-  app_store_bundle_id: com.dusk-player.app
   pattern: 'Dusk\.ipa'
   color: '#F99872'
   category: entertainment
@@ -37,8 +33,6 @@
   developer: Marvin von Rappard and celsius narhwal
   subtitle: A beautiful native Plex client for Apple platforms
   repo: https://github.com/celsiusnarhwal/dusk-player
-  include: [dusk]
-  app_store_bundle_id: com.dusk-player.app
   pattern: 'Dusk-tvOS\.ipa'
   color: '#F99872'
   category: entertainment

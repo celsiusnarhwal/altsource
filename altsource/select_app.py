@@ -9,7 +9,7 @@ from altsource.models import App
 ta = TypeAdapter(list[App])
 apps = ta.validate_python(yaml.safe_load(open("apps.yml")))
 
-if input_apps := os.getenv("INPUT_APP"):
+if input_apps := os.getenv("INPUT_APPS"):
     if selected_app := next((a for a in apps if a.slug in input_apps.split(",")), None):
         output_apps = [selected_app]
     else:
