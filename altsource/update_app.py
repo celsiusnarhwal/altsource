@@ -63,7 +63,6 @@ app_entry["versions"][0].update(
     }
 )
 
-hachitool.notice("Uploading app icon to altsource-icons.celsiusnarhwal.dev")
 file_key = info_plist["CFBundleIdentifier"] + ".png"
 
 icons_dir = Path("icons")
