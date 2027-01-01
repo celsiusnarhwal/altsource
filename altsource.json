@@ -176,7 +176,7 @@
       "versions": [
         {
           "version": "2.1.0.33",
-          "date": "2027-01-01T04:12:49Z",
+          "date": "2027-01-01T14:35:34Z",
           "localizedDescription": "> \ud83d\udcc5 **Originally published on GitHub:** Fri, 01 Jan 2027 03:19:09 GMT\n> \ud83c\udff7\ufe0f  **Git tag created:** Fri, 01 Jan 2027 03:10:13 GMT\n\n- **App icon:** Dusk now keeps track of the icon you picked itself, so the App Icon menu marks the right one and picking Dusk should bring the default icon back on iPhone, iPad and Apple TV. If the system refuses a change, Dusk shows why. If you were already using another icon when you updated, pick one once so the menu catches up.\n- **Apple TV:** the scrubber glides about 30% less far after a flick.\n\n\nBuilt from main (`9d3a2726`), based on upstream Dusk 2.1.0. Unsigned; bundle IDs `com.celsiusnarhwal.dusk` (iOS/iPadOS, macOS) and `com.celsiusnarhwal.dusk.tvos` (tvOS).\n\nMac (macOS 26 or later): unzip `Dusk-macOS.zip` and move Dusk to Applications. macOS blocks the first launch because the app is not notarized; allow it in System Settings > Privacy & Security > Open Anyway.\n\nVersion 2.1.0.33, build 1.33. The AltStore source entries are in `altstore.json`.\n\n<!-- Release notes generated using configuration in .github/release.yml at 9d3a2726105b9892b23b94fd86baac46e773d79c -->\n\n## What's Changed\n* Apple TV player: shorten the scrub glide by @celsiusnarhwal in https://github.com/celsiusnarhwal/dusk-player/pull/93\n* Keep track of the picked app icon when the system doesn't by @celsiusnarhwal in https://github.com/celsiusnarhwal/dusk-player/pull/94\n\n\n**Full Changelog**: https://github.com/celsiusnarhwal/dusk-player/compare/v2.1.0-fork.32...v2.1.0-fork.33",
           "downloadURL": "https://git.seika.computer/celsiusnarhwal/dusk-player/releases/download/v2.1.0-fork.33/Dusk-tvOS.ipa",
           "size": 49197909,
@@ -187,12 +187,12 @@
         }
       ],
       "appPermissions": {
-        "privacy": {
-          "NSLocalNetworkUsageDescription": "Dusk uses your local network to connect to media servers on your Wi-Fi."
-        },
         "entitlements": [
           "com.apple.security.application-groups"
-        ]
+        ],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Dusk uses your local network to connect to media servers on your Wi-Fi."
+        }
       },
       "iconURL": "https://git.seika.computer/celsiusnarhwal/altsource/raw/branch/main/icons/com.celsiusnarhwal.dusk.tvos.png"
     },
