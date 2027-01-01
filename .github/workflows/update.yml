@@ -160,10 +160,10 @@ jobs:
         if: ${{ steps.merge.outcome == 'failure' }}
         uses: anthropics/claude-code-action@v1
         with:
-          anthropic_federation_rule_id: fdrl_01BWLvUbUJNScz2knrgLYhXy
-          anthropic_organization_id: a196e082-78a8-4576-a643-da1f3de7b06e
-          anthropic_service_account_id: svac_01Q3LzjjTTp1C34tWoPBmkj4
-          anthropic_workspace_id: wrkspc_01SBJNZPiGPeWEj1Fsajncbe
+          anthropic_federation_rule_id: ${{ env.ANTHROPIC_FEDERATION_RULE_ID }}
+          anthropic_organization_id: ${{ env.ANTHROPIC_ORGANIZATION_ID }}
+          anthropic_service_account_id: ${{ env.ANTHROPIC_SERVICE_ACCOUNT_ID }}
+          anthropic_workspace_id: ${{ env.ANTHROPIC_WORKSPACE_ID }}
           claude_args: |
             --model claude-haiku-5-5
             --allow-dangerously-skip-permissions
