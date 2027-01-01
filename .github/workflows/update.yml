@@ -99,11 +99,9 @@ jobs:
           --app-category "${{ matrix.app.category }}" \
 
       - name: Install mise
-        if: ${{ matrix.app.platform == 'tvos' }}
         uses: jdx/mise-action@v5
 
       - name: Install acextract
-        if: ${{ matrix.app.platform == 'tvos' }}
         run: mise use -g github:bartoszj/acextract
 
       - name: Update AltSource (manual)
@@ -143,33 +141,42 @@ jobs:
         with:
           fetch-depth: 0
 
+      - name: Get pull requests
+        id: prs
+        run: |
+          {
+            echo 'prs<<EOF'
+            gh pr list \
+            --limit 1000 \
+            --json number,headRefName \
+            --jq '.[] | select(.headRefName | startswith("${{ needs.update-apps.outputs.pr-branch-prefix }}")) | .number'
+            echo EOF
+          } >> ${GITHUB_OUTPUT}
+
       - name: Merge pull requests
         id: merge
         continue-on-error: true
-        shell: bash
-        run: |
-          gh pr list \
-          --limit 1000 \
-          --json number,headRefName \
-          --jq '.[] | select(.headRefName | startswith("${{ needs.update-apps.outputs.pr-branch-prefix }}")) | .number' \
-          | xargs -I {} gh pr merge --squash --delete-branch {}
-        env:
-          GH_TOKEN: ${{ github.token }}
+        run: echo "${{ steps.prs.outputs.prs }}" | xargs -I {} gh pr merge --squash --delete-branch {}
 
       - name: Merge pull requests (fallback)
         if: ${{ steps.merge.outcome == 'failure' }}
+        id: merge-fallback
         uses: anthropics/claude-code-action@v1
         with:
-          anthropic_federation_rule_id: fdrl_01BWLvUbUJNScz2knrgLYhXy
-          anthropic_organization_id: a196e082-78a8-4576-a643-da1f3de7b06e
-          anthropic_service_account_id: svac_01Q3LzjjTTp1C34tWoPBmkj4
-          anthropic_workspace_id: wrkspc_01SBJNZPiGPeWEj1Fsajncbe
+          anthropic_federation_rule_id: ${{ vars.ANTHROPIC_FEDERATION_RULE_ID }}
+          anthropic_organization_id: ${{ vars.ANTHROPIC_ORGANIZATION_ID }}
+          anthropic_service_account_id: ${{ vars.ANTHROPIC_SERVICE_ACCOUNT_ID }}
+          anthropic_workspace_id: ${{ vars.ANTHROPIC_WORKSPACE_ID }}
           claude_args: |
             --model claude-haiku-5-5
             --allow-dangerously-skip-permissions
           prompt: |
-            Merge all PRs from branches with the prefix identfied by the PR_BRANCH_PREFIX enviroment variable. 
+            Merge all PRs from branches with the prefix identfied by the PR_BRANCH_PREFIX environment variable. 
             Resolve merge conflicts as needed. Squash commits. Delete the source branches 
             once the PRs are merged.
-          env:
-            PR_BRANCH_PREFIX: ${{ needs.update-apps.outputs.pr-branch-prefix }}
+        env:
+          PR_BRANCH_PREFIX: ${{ needs.update-apps.outputs.pr-branch-prefix }}
+
+      - name: Close unmerged pull requests
+        if: ${{ always() && steps.merge.outcome != 'success' && steps.merge-fallback.outcome != 'success' }}
+        run: echo "${{ steps.prs.outputs.prs }}" | xargs -I {} gh pr close --delete-branch {}
