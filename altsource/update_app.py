@@ -58,6 +58,7 @@ with contextlib.chdir(app_archive):
 
     subprocess.run(["acextract", "-i", "Assets.car", "-o", "assets"])
 
+    hachitool.notice(f"Primary icon name: {primary_icon_name}")
     app_icon = max(
         (
             f.resolve()
