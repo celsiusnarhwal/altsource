@@ -105,10 +105,10 @@ jobs:
       - name: Extract app icon
         uses: anthropics/claude-code-action@v1
         with:
-          anthropic_federation_rule_id: ${{ env.ANTHROPIC_FEDERATION_RULE_ID }}
-          anthropic_organization_id: ${{ env.ANTHROPIC_ORGANIZATION_ID }}
-          anthropic_service_account_id: ${{ env.ANTHROPIC_SERVICE_ACCOUNT_ID }}
-          anthropic_workspace_id: ${{ env.ANTHROPIC_WORKSPACE_ID }}
+          anthropic_federation_rule_id: ${{ vars.ANTHROPIC_FEDERATION_RULE_ID }}
+          anthropic_organization_id: ${{ vars.ANTHROPIC_ORGANIZATION_ID }}
+          anthropic_service_account_id: ${{ vars.ANTHROPIC_SERVICE_ACCOUNT_ID }}
+          anthropic_workspace_id: ${{ vars.ANTHROPIC_WORKSPACE_ID }}
           claude_args: |
             --model claude-haiku-5-5
             --allow-dangerously-skip-permissions
@@ -170,10 +170,10 @@ jobs:
         if: ${{ steps.merge.outcome == 'failure' }}
         uses: anthropics/claude-code-action@v1
         with:
-          anthropic_federation_rule_id: ${{ env.ANTHROPIC_FEDERATION_RULE_ID }}
-          anthropic_organization_id: ${{ env.ANTHROPIC_ORGANIZATION_ID }}
-          anthropic_service_account_id: ${{ env.ANTHROPIC_SERVICE_ACCOUNT_ID }}
-          anthropic_workspace_id: ${{ env.ANTHROPIC_WORKSPACE_ID }}
+          anthropic_federation_rule_id: ${{ vars.ANTHROPIC_FEDERATION_RULE_ID }}
+          anthropic_organization_id: ${{ vars.ANTHROPIC_ORGANIZATION_ID }}
+          anthropic_service_account_id: ${{ vars.ANTHROPIC_SERVICE_ACCOUNT_ID }}
+          anthropic_workspace_id: ${{ vars.ANTHROPIC_WORKSPACE_ID }}
           claude_args: |
             --model claude-haiku-5-5
             --allow-dangerously-skip-permissions
