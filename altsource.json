@@ -206,23 +206,23 @@
       "category": "other",
       "versions": [
         {
-          "version": "1.7.6",
-          "date": "2027-01-01T21:38:17Z",
-          "localizedDescription": "> \ud83d\udcc5 **Originally published on GitHub:** Fri, 01 Jan 2027 21:37:08 GMT\n> \ud83c\udff7\ufe0f  **Git tag created:** Fri, 01 Jan 2027 21:32:17 GMT\n\n- The Options tab has a gear for its icon.\n",
-          "downloadURL": "https://git.seika.computer/celsiusnarhwal/BariStore/releases/download/v1.7.6-standalone.3/BariStore.ipa",
-          "size": 23218397,
-          "sha256": "44963e5fdd52be4439740ca7eca9d4001f4175d249738dd9e4230df3c82d6243",
+          "version": "1.7.7",
+          "date": "2027-01-01T22:08:18Z",
+          "localizedDescription": "> \ud83d\udcc5 **Originally published on GitHub:** Fri, 01 Jan 2027 22:06:48 GMT\n> \ud83c\udff7\ufe0f  **Git tag created:** Fri, 01 Jan 2027 22:01:47 GMT\n\n- Signing in with an Apple ID works again after Apple's latest change.\n- A source that lists an app in several variants shows all of them, and updates follow the one you installed.\n- Options \u203a Loopback VPN \u203a Remote endpoint uses a loopback on another machine, such as your router.\n- Clearer messages when a download is a web page, and when the VPN's own address is in the way.\n",
+          "downloadURL": "https://git.seika.computer/celsiusnarhwal/BariStore/releases/download/v1.7.7-standalone.1/BariStore.ipa",
+          "size": 23248224,
+          "sha256": "b9fc2100adbff8f953d4bc1a08093c4d9fdfb1acc782973cee7b641dd4cf42ff",
           "minOSVersion": "17.4",
-          "buildVersion": "3",
-          "marketingVersion": "1.7.6-standalone.3"
+          "buildVersion": "1",
+          "marketingVersion": "1.7.7-standalone.1"
         }
       ],
       "appPermissions": {
         "entitlements": [],
         "privacy": {
           "NSMicrophoneUsageDescription": "To record a video you add to a report.",
-          "NSCameraUsageDescription": "To take a picture you add to a report or use as an app's icon.",
-          "NSLocalNetworkUsageDescription": "BariStore pairs with this device and installs apps on it over the local network."
+          "NSLocalNetworkUsageDescription": "BariStore pairs with this device and installs apps on it over the local network.",
+          "NSCameraUsageDescription": "To take a picture you add to a report or use as an app's icon."
         }
       }
     },
