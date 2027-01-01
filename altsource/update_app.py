@@ -62,7 +62,7 @@ with contextlib.chdir(app_archive):
         (
             f.resolve()
             for f in Path("assets").glob(f"{primary_icon_name}*.png")
-            if next(re.finditer(rf"^\w+", f.name), "") == primary_icon_name
+            if next(re.finditer(r"^\w+", f.name), "") == primary_icon_name
         ),
         key=lambda f: Image.open(f).size,
     )
