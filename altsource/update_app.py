@@ -22,13 +22,11 @@ info_plist = plistlib.loads(
 
 match app.platform:
     case "ios":
-        app_icon = BytesIO(
-            next(
+        app_icon = next(
                 Path.cwd().glob(
                     f"Payload/*.app/{info_plist['CFBundleIcons']['CFBundlePrimaryIcon']['CFBundleIconFiles'][0]}@2x.png"
                 )
-            ).read_bytes()
-        )
+            )
     case "tvos":
         subprocess.run(
             [
@@ -39,7 +37,7 @@ match app.platform:
                 ".",
             ]
         )
-        app_icon = BytesIO(Path("App Icon1280x768.png").read_bytes())
+        app_icon = Path("App Icon1280x768.png")
 
 app_entry: dict = next(
     a
@@ -68,20 +66,11 @@ app_entry["versions"][0].update(
 hachitool.notice("Uploading app icon to altsource-icons.celsiusnarhwal.dev")
 file_key = info_plist["CFBundleIdentifier"] + ".png"
 
-s3 = boto3.client(
-    "s3",
-    endpoint_url=os.getenv("S3_ENDPOINT"),
-    aws_access_key_id=os.getenv("S3_ACCESS_KEY_ID"),
-    aws_secret_access_key=os.getenv("S3_SECRET_ACCESS_KEY"),
-)
-s3.upload_fileobj(
-    app_icon,
-    os.getenv("S3_BUCKET"),
-    file_key,
-    ExtraArgs={"ContentType": "image/png"},
-)
+icons_dir = Path("icons")
+icons_dir.mkdir(parents=True, exist_ok=True)
+icons_dir.joinpath(file_key).write_bytes(app_icon.read_bytes())
 
-app_entry["iconURL"] = f"https://altsource-icons.celsiusnarhwal.dev/{file_key}"
+app_entry["iconURL"] = f"https://git.seika.computer/celsiusnarhwal/altsource/raw/branch/main/icons/{file_key}"
 
 hachitool.notice("Writing altsource.json")
 altsource_file.write_text(json.dumps(altsource, indent=2))
