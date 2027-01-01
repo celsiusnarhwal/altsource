@@ -27,7 +27,7 @@ app_entry: dict = next(
 )
 
 for key in ["localizedDescription", "screenshots"]:
-    app_entry.pop(key)
+    app_entry.pop(key, None)
 
 latest_version = app_entry["versions"][0]
 
