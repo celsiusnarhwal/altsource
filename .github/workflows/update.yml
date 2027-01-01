@@ -109,7 +109,6 @@ jobs:
           anthropic_organization_id: ${{ vars.ANTHROPIC_ORGANIZATION_ID }}
           anthropic_service_account_id: ${{ vars.ANTHROPIC_SERVICE_ACCOUNT_ID }}
           anthropic_workspace_id: ${{ vars.ANTHROPIC_WORKSPACE_ID }}
-          show_full_output: ${{ runner.debug == '1' && true || false }}
           claude_args: |
             --model claude-haiku-5-5
             --allow-dangerously-skip-permissions
