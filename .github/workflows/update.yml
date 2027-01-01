@@ -152,6 +152,8 @@ jobs:
             --jq '.[] | select(.headRefName | startswith("${{ needs.update-apps.outputs.pr-branch-prefix }}")) | .number'
             echo EOF
           } >> ${GITHUB_OUTPUT}
+        env:
+          GH_TOKEN: ${{ github.token }}
 
       - name: Merge pull requests
         id: merge
