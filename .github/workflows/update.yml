@@ -181,5 +181,5 @@ jobs:
             Merge all PRs from branches with the prefix identfied by the PR_BRANCH_PREFIX enviroment variable. 
             Resolve merge conflicts as needed. Squash commits. Delete the source branches 
             once the PRs are merged.
-          env:
-            PR_BRANCH_PREFIX: ${{ needs.update-apps.outputs.pr-branch-prefix }}
+        env:
+          PR_BRANCH_PREFIX: ${{ needs.update-apps.outputs.pr-branch-prefix }}
