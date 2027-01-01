@@ -67,9 +67,9 @@ app_entry["versions"][0].update(
 
 icon_filename = info_plist["CFBundleIdentifier"] + ".png"
 
-icons_dir = Path("icons")
-icons_dir.mkdir(parents=True, exist_ok=True)
-icons_dir.joinpath(icon_filename).write_bytes(app_icon.read_bytes())
+# icons_dir = Path("icons")
+# icons_dir.mkdir(parents=True, exist_ok=True)
+# icons_dir.joinpath(icon_filename).write_bytes(app_icon.read_bytes())
 
 app_entry["iconURL"] = f"https://git.seika.computer/celsiusnarhwal/altsource/raw/branch/main/icons/{icon_filename}"
 
