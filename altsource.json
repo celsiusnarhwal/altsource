@@ -207,22 +207,22 @@
       "versions": [
         {
           "version": "1.7.6",
-          "date": "2027-01-01T21:18:13Z",
-          "localizedDescription": "> \ud83d\udcc5 **Originally published on GitHub:** Fri, 01 Jan 2027 21:16:50 GMT\n> \ud83c\udff7\ufe0f  **Git tag created:** Fri, 01 Jan 2027 21:11:45 GMT\n\n- The Featured tab is now called Home, with a house for its icon.\n",
-          "downloadURL": "https://git.seika.computer/celsiusnarhwal/BariStore/releases/download/v1.7.6-standalone.2/BariStore.ipa",
-          "size": 23218128,
-          "sha256": "e144b9f818f704dba9d9c061905f5a29a5b8880e31594bd6ba15996ccb6c897a",
+          "date": "2027-01-01T21:38:17Z",
+          "localizedDescription": "> \ud83d\udcc5 **Originally published on GitHub:** Fri, 01 Jan 2027 21:37:08 GMT\n> \ud83c\udff7\ufe0f  **Git tag created:** Fri, 01 Jan 2027 21:32:17 GMT\n\n- The Options tab has a gear for its icon.\n",
+          "downloadURL": "https://git.seika.computer/celsiusnarhwal/BariStore/releases/download/v1.7.6-standalone.3/BariStore.ipa",
+          "size": 23218397,
+          "sha256": "44963e5fdd52be4439740ca7eca9d4001f4175d249738dd9e4230df3c82d6243",
           "minOSVersion": "17.4",
-          "buildVersion": "2",
-          "marketingVersion": "1.7.6-standalone.2"
+          "buildVersion": "3",
+          "marketingVersion": "1.7.6-standalone.3"
         }
       ],
       "appPermissions": {
         "entitlements": [],
         "privacy": {
           "NSMicrophoneUsageDescription": "To record a video you add to a report.",
-          "NSLocalNetworkUsageDescription": "BariStore pairs with this device and installs apps on it over the local network.",
-          "NSCameraUsageDescription": "To take a picture you add to a report or use as an app's icon."
+          "NSCameraUsageDescription": "To take a picture you add to a report or use as an app's icon.",
+          "NSLocalNetworkUsageDescription": "BariStore pairs with this device and installs apps on it over the local network."
         }
       }
     },
