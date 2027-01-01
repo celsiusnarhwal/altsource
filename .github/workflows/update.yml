@@ -85,7 +85,7 @@ jobs:
       - name: Download ${{ matrix.app.name }}
         run: |
           curl -fsSLO ${{ fromJSON(env.RELEASE).ipa_url }}
-          unzip ${{ fromJSON(env.RELEASE).ipa_name }}
+          unzip ${{ fromJSON(env.RELEASE).ipa_name }} -d ${{ matrix.app.slug }}
 
       - name: Update AltSource (altsource CLI)
         run: |
