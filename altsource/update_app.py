@@ -2,11 +2,9 @@ import contextlib
 import json
 import os
 import plistlib
-import re
 import subprocess
 from pathlib import Path
 
-import hachitool
 from PIL import Image
 
 from altsource.models import App, Release
@@ -31,9 +29,6 @@ for key in ["localizedDescription", "screenshots"]:
 
 latest_version = app_entry["versions"][0]
 
-hachitool.notice(
-    f"Building version entry for {app.repo_slug} {release.marketing_version or latest_version['version']}"
-)
 
 app_entry["versions"].clear()
 app_entry["versions"].append(latest_version)
@@ -56,11 +51,10 @@ with contextlib.chdir(app_archive):
         case "tvos":
             primary_icon_name = info_plist["CFBundleIcons"]["CFBundlePrimaryIcon"]
 
-    subprocess.run(["acextract", "-i", "Assets.car", "-o", "assets"])
+    subprocess.run(["acextract", "-i", "Assets.car", "-o", "."])
 
-    hachitool.notice(f"Primary icon name: {primary_icon_name}")
     app_icon = max(
-        (f.resolve() for f in Path("assets").glob(f"{primary_icon_name}*.png")),
+        (f.resolve() for f in Path.cwd().glob(f"{primary_icon_name}*.png")),
         key=lambda f: Image.open(f).size,
     )
 
@@ -74,5 +68,4 @@ app_entry["iconURL"] = (
     f"https://git.seika.computer/celsiusnarhwal/altsource/raw/branch/main/icons/{icon_filename}"
 )
 
-hachitool.notice("Writing altsource.json")
 altsource_file.write_text(json.dumps(altsource, indent=2))

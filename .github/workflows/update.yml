@@ -159,6 +159,8 @@ jobs:
         id: merge
         continue-on-error: true
         run: echo "${{ steps.prs.outputs.prs }}" | xargs -I {} gh pr merge --squash --delete-branch {}
+        env:
+          GH_TOKEN: ${{ github.token }}
 
       - name: Merge pull requests (fallback)
         if: ${{ steps.merge.outcome == 'failure' }}
