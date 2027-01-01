@@ -98,17 +98,27 @@ jobs:
           --app-tint-color "${{ matrix.app.color }}" \
           --app-category "${{ matrix.app.category }}" \
 
-      - name: Install mise
-        if: ${{ matrix.app.platform == 'tvos' }}
-        uses: jdx/mise-action@v5
-
-      - name: Install acextract
-        if: ${{ matrix.app.platform == 'tvos' }}
-        run: mise use -g github:bartoszj/acextract
-
       - name: Update AltSource (manual)
         run: |
           uv run ${{ github.workspace }}/altsource/update_app.py
+
+      - name: Extract app icon
+        uses: anthropics/claude-code-action@v1
+        with:
+          anthropic_federation_rule_id: ${{ env.ANTHROPIC_FEDERATION_RULE_ID }}
+          anthropic_organization_id: ${{ env.ANTHROPIC_ORGANIZATION_ID }}
+          anthropic_service_account_id: ${{ env.ANTHROPIC_SERVICE_ACCOUNT_ID }}
+          anthropic_workspace_id: ${{ env.ANTHROPIC_WORKSPACE_ID }}
+          claude_args: |
+            --model claude-haiku-5-5
+            --allow-dangerously-skip-permissions
+          prompt: |
+            Extract the highest-resolution default app icon from fhe IPA
+            identified by the IPA_FILE environment cariable and place it
+            at icons/<bundle_id>.png, where <bundle_id> is the app's
+            bundle ID.
+        env:
+          IPA_FILE: ${{ fromJSON(env.RELEASE).ipa_name }}
 
       - name: Set PR branch prefix
         id: pr-branch-prefix
