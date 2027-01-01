@@ -5,7 +5,6 @@ import subprocess
 from io import BytesIO
 from pathlib import Path
 
-import boto3
 import hachitool
 
 from altsource.models import App, Release
@@ -45,6 +44,9 @@ app_entry: dict = next(
     if a["bundleIdentifier"] == info_plist["CFBundleIdentifier"]
 )
 
+for key in ["localizedDescription", "screenshots"]:
+    app_entry.pop(key)
+    
 latest_version = app_entry["versions"][0]
 
 hachitool.notice(
@@ -63,11 +65,11 @@ app_entry["versions"][0].update(
     }
 )
 
-file_key = info_plist["CFBundleIdentifier"] + ".png"
+icon_filename = info_plist["CFBundleIdentifier"] + ".png"
 
 icons_dir = Path("icons")
 icons_dir.mkdir(parents=True, exist_ok=True)
-icons_dir.joinpath(file_key).write_bytes(app_icon.read_bytes())
+icons_dir.joinpath(icon_filename).write_bytes(app_icon.read_bytes())
 
 app_entry["iconURL"] = f"https://git.seika.computer/celsiusnarhwal/altsource/raw/branch/main/icons/{file_key}"
 
