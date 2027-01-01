@@ -19,25 +19,6 @@ info_plist = plistlib.loads(
     next(Path.cwd().glob("Payload/*.app/Info.plist")).read_bytes()
 )
 
-match app.platform:
-    case "ios":
-        app_icon = next(
-                Path.cwd().glob(
-                    f"Payload/*.app/{info_plist['CFBundleIcons']['CFBundlePrimaryIcon']['CFBundleIconFiles'][0]}@2x.png"
-                )
-            )
-    case "tvos":
-        subprocess.run(
-            [
-                "acextract",
-                "-i",
-                next(Path.cwd().glob("Payload/*.app/Assets.car")),
-                "-o",
-                ".",
-            ]
-        )
-        app_icon = Path("App Icon1280x768.png")
-
 app_entry: dict = next(
     a
     for a in altsource["apps"]
@@ -66,10 +47,6 @@ app_entry["versions"][0].update(
 )
 
 icon_filename = info_plist["CFBundleIdentifier"] + ".png"
-
-# icons_dir = Path("icons")
-# icons_dir.mkdir(parents=True, exist_ok=True)
-# icons_dir.joinpath(icon_filename).write_bytes(app_icon.read_bytes())
 
 app_entry["iconURL"] = f"https://git.seika.computer/celsiusnarhwal/altsource/raw/branch/main/icons/{icon_filename}"
 
