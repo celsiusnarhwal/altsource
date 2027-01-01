@@ -207,7 +207,7 @@
       "versions": [
         {
           "version": "1.7.6",
-          "date": "2027-01-01T04:24:39Z",
+          "date": "2027-01-01T17:57:55Z",
           "localizedDescription": "> \ud83d\udcc5 **Originally published on GitHub:** Fri, 01 Jan 2027 00:10:24 GMT\n> \ud83c\udff7\ufe0f  **Git tag created:** Fri, 01 Jan 2027 00:05:23 GMT\n\n- An app keeps the capabilities it came signed with, such as HealthKit, where Apple allows them.\n- A certificate can sign under a custom App ID too.\n- Sources and All apps have a button that reads every source again.\n- The Search key hides the keyboard, and a refused Apple ID gets a clearer message.\n",
           "downloadURL": "https://git.seika.computer/celsiusnarhwal/BariStore/releases/download/v1.7.6-standalone.1/BariStore.ipa",
           "size": 23217680,
@@ -218,12 +218,12 @@
         }
       ],
       "appPermissions": {
+        "entitlements": [],
         "privacy": {
           "NSLocalNetworkUsageDescription": "BariStore pairs with this device and installs apps on it over the local network.",
-          "NSCameraUsageDescription": "To take a picture you add to a report or use as an app's icon.",
-          "NSMicrophoneUsageDescription": "To record a video you add to a report."
-        },
-        "entitlements": []
+          "NSMicrophoneUsageDescription": "To record a video you add to a report.",
+          "NSCameraUsageDescription": "To take a picture you add to a report or use as an app's icon."
+        }
       }
     },
     {
