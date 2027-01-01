@@ -119,15 +119,15 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.1.2",
-          "date": "2027-01-01T04:24:36Z",
-          "localizedDescription": "> \ud83d\udcc5 **Originally published on GitHub:** Wed, 30 Dec 2026 03:27:40 GMT\n> \ud83c\udff7\ufe0f  **Git tag created:** Wed, 30 Dec 2026 03:21:17 GMT\n\n## What's Changed\n* Add altstore.json to every release by @celsiusnarhwal in https://github.com/celsiusnarhwal/telephoto/pull/1\n* Release 0.1.2 by @celsiusnarhwal in https://github.com/celsiusnarhwal/telephoto/pull/2\n\n## New Contributors\n* @celsiusnarhwal made their first contribution in https://github.com/celsiusnarhwal/telephoto/pull/1\n\n**Full Changelog**: https://github.com/celsiusnarhwal/telephoto/compare/v0.1.1...v0.1.2",
-          "downloadURL": "https://git.seika.computer/celsiusnarhwal/telephoto/releases/download/v0.1.2/Telephoto.ipa",
-          "size": 1047921,
-          "sha256": "67ebede2a2d205fd3167a562f420878598e374a8d015cee19618f2192098b5fb",
+          "version": "0.2.0",
+          "date": "2027-01-01T18:41:38Z",
+          "localizedDescription": "> \ud83d\udcc5 **Originally published on GitHub:** Fri, 01 Jan 2027 18:40:17 GMT\n> \ud83c\udff7\ufe0f  **Git tag created:** Fri, 01 Jan 2027 18:39:45 GMT\n\n## What's Changed\n* Leave the icon out of releases by @celsiusnarhwal in https://github.com/celsiusnarhwal/telephoto/pull/3\n* Stop publishing altstore.json by @celsiusnarhwal in https://github.com/celsiusnarhwal/telephoto/pull/4\n* Add an option to open to a specific Apple TV by @celsiusnarhwal in https://github.com/celsiusnarhwal/telephoto/pull/5\n* Update AltSource on release, and release 0.2.0 by @celsiusnarhwal in https://github.com/celsiusnarhwal/telephoto/pull/6\n\n\n**Full Changelog**: https://github.com/celsiusnarhwal/telephoto/compare/v0.1.2...v0.2.0",
+          "downloadURL": "https://git.seika.computer/celsiusnarhwal/telephoto/releases/download/v0.2.0/Telephoto.ipa",
+          "size": 1052422,
+          "sha256": "ed0d9d5343146ae65f4881310a3e74d18b7776b5ff964a0e77d3ac79b2255cb9",
           "minOSVersion": "17.0",
-          "buildVersion": "9",
-          "marketingVersion": "0.1.2"
+          "buildVersion": "20",
+          "marketingVersion": "0.2.0"
         }
       ],
       "appPermissions": {
