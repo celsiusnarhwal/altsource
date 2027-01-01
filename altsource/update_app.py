@@ -60,11 +60,7 @@ with contextlib.chdir(app_archive):
 
     hachitool.notice(f"Primary icon name: {primary_icon_name}")
     app_icon = max(
-        (
-            f.resolve()
-            for f in Path("assets").glob(f"{primary_icon_name}*.png")
-            if next(re.finditer(r"^[A-Za-z\s]+", f.name)) == primary_icon_name
-        ),
+        (f.resolve() for f in Path("assets").glob(f"{primary_icon_name}*.png")),
         key=lambda f: Image.open(f).size,
     )
 
