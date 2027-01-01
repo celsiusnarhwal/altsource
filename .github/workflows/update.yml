@@ -115,7 +115,7 @@ jobs:
             --allow-dangerously-skip-permissions
           prompt: |
             Extract the highest-resolution default app icon from fhe IPA
-            identified by the IPA_FILE environment cariable and place it
+            identified by the IPA_FILE environment variable and place it
             at icons/<bundle_id>.png, where <bundle_id> is the app's
             bundle ID.
         env:
