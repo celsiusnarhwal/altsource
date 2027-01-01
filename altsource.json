@@ -346,45 +346,27 @@
       "bundleIdentifier": "com.celsiusnarhwal.baristore",
       "developerName": "Bar\u0131\u015f Mert Demirci and celsius narhwal",
       "subtitle": "A modern alternative App Store for iOS",
-      "localizedDescription": "My amazing app description.",
-      "iconURL": "https://altsource-icons.celsiusnarhwal.dev/com.celsiusnarhwal.baristore.png",
+      "iconURL": "https://git.seika.computer/celsiusnarhwal/altsource/raw/branch/main/icons/com.celsiusnarhwal.baristore.png",
       "tintColor": "#203b80",
       "category": "other",
-      "screenshots": [
-        {
-          "height": 2778,
-          "imageURL": "https://picsum.photos/seed/com.celsiusnarhwal.baristore_1/1284/2778",
-          "width": 1284
-        },
-        {
-          "height": 2778,
-          "imageURL": "https://picsum.photos/seed/com.celsiusnarhwal.baristore_2/1284/2778",
-          "width": 1284
-        },
-        {
-          "height": 2778,
-          "imageURL": "https://picsum.photos/seed/com.celsiusnarhwal.baristore_3/1284/2778",
-          "width": 1284
-        }
-      ],
       "versions": [
         {
-          "version": "1.7.5",
-          "date": "2026-12-31T22:50:05Z",
-          "localizedDescription": "> \ud83d\udcc5 **Originally published on GitHub:** Thu, 31 Dec 2026 12:47:19 GMT\n> \ud83c\udff7\ufe0f  **Git tag created:** Thu, 31 Dec 2026 12:33:39 GMT\n\n- Installs, updates and refreshes go on while you use another app or lock the screen.\n- On iOS 26 or newer a Live Activity shows how far they are. Its stop button cancels them.\n- Refreshing BariStore itself no longer makes a list inside the app longer each time.\n",
-          "downloadURL": "https://git.seika.computer/celsiusnarhwal/BariStore/releases/download/v1.7.5-standalone.6/BariStore.ipa",
-          "size": 23194698,
-          "sha256": "cf314dfc61d37de60f7ccdcf224f9bb65cc2e013f12bacd9d5bcabf4935fada8",
+          "version": "1.7.6",
+          "date": "2027-01-01T04:24:39Z",
+          "localizedDescription": "> \ud83d\udcc5 **Originally published on GitHub:** Fri, 01 Jan 2027 00:10:24 GMT\n> \ud83c\udff7\ufe0f  **Git tag created:** Fri, 01 Jan 2027 00:05:23 GMT\n\n- An app keeps the capabilities it came signed with, such as HealthKit, where Apple allows them.\n- A certificate can sign under a custom App ID too.\n- Sources and All apps have a button that reads every source again.\n- The Search key hides the keyboard, and a refused Apple ID gets a clearer message.\n",
+          "downloadURL": "https://git.seika.computer/celsiusnarhwal/BariStore/releases/download/v1.7.6-standalone.1/BariStore.ipa",
+          "size": 23217680,
+          "sha256": "85fb93293d9c76477c983529c1a9edad07ff75ef2e4c29ceb2fc8ec344a8206d",
           "minOSVersion": "17.4",
-          "buildVersion": "6",
-          "marketingVersion": "1.7.5-standalone.6"
+          "buildVersion": "1",
+          "marketingVersion": "1.7.6-standalone.1"
         }
       ],
       "appPermissions": {
         "privacy": {
-          "NSMicrophoneUsageDescription": "To record a video you add to a report.",
           "NSLocalNetworkUsageDescription": "BariStore pairs with this device and installs apps on it over the local network.",
-          "NSCameraUsageDescription": "To take a picture you add to a report or use as an app's icon."
+          "NSCameraUsageDescription": "To take a picture you add to a report or use as an app's icon.",
+          "NSMicrophoneUsageDescription": "To record a video you add to a report."
         },
         "entitlements": []
       }
