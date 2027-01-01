@@ -6,9 +6,6 @@ authors = [
 ]
 requires-python = ">=3.14"
 dependencies = [
-    "boto3>=1.45.10",
-    "boto3-stubs~=1.45.10",
-    "deepmerge>=4.0.1",
     "hachitool>=1.0.2",
     "httpx2>=2.18.1",
     "pydantic>=2.14.4",
