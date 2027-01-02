@@ -28,7 +28,6 @@ for key in ["localizedDescription", "screenshots"]:
 
 latest_version = app_entry["versions"][0]
 
-
 app_entry["versions"].clear()
 app_entry["versions"].append(latest_version)
 
