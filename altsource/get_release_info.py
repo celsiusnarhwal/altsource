@@ -4,13 +4,12 @@ import re
 import subprocess
 
 import hachitool
-import httpx2 as httpx
 import semver
 from pyforgejo import PyforgejoApi
 
 from altsource.models import App, Release
 
-app = App.model_validate_json(os.getenv("APP"))  # ty: ignore[invalid-argument-type]
+app = App.get()
 
 if app.is_private:
     forgejo = PyforgejoApi(

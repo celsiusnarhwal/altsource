@@ -1,6 +1,5 @@
 import contextlib
 import json
-import os
 import plistlib
 import subprocess
 from pathlib import Path
@@ -12,8 +11,8 @@ from altsource.models import App, Release
 altsource_file = Path("altsource.json")
 altsource = json.loads(altsource_file.read_text())
 
-app = App.model_validate_json(os.getenv("APP"))  # ty: ignore[invalid-argument-type]
-release = Release.model_validate_json(os.getenv("RELEASE"))  # ty: ignore[invalid-argument-type]
+app = App.get()
+release = Release.get()
 
 app_archive = next(Path(app.slug).glob("Payload/*.app"))
 info_plist = plistlib.loads(app_archive.joinpath("Info.plist").read_bytes())

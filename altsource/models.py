@@ -1,13 +1,12 @@
+import os
 import re
 import typing as t
 
 from pydantic import (
     BaseModel,
-    Field,
     HttpUrl,
     computed_field,
     field_serializer,
-    model_validator,
 )
 from pydantic_extra_types.color import Color
 from pydantic_extra_types.semantic_version import SemanticVersion
@@ -22,15 +21,15 @@ class App(BaseModel):
     subtitle: str
     color: Color
     category: t.Literal[
-            "developer",
-            "entertainment",
-            "games",
-            "lifestyle",
-            "other",
-            "photo-video",
-            "social",
-            "utilities",
-        ]
+        "developer",
+        "entertainment",
+        "games",
+        "lifestyle",
+        "other",
+        "photo-video",
+        "social",
+        "utilities",
+    ]
     platform: t.Literal["ios", "tvos"]
     enabled: bool = True
 
@@ -59,9 +58,23 @@ class App(BaseModel):
     def serialize_color(cls, v: Color) -> str:
         return v.as_hex()
 
+    @classmethod
+    def get(cls) -> t.Self:
+        if serialized := os.getenv("APP"):
+            return cls.model_validate_json(serialized)
+
+        raise Exception("Environment variable APP is not set")
+
 
 class Release(BaseModel):
     ipa_name: str
     ipa_url: HttpUrl
     marketing_version: SemanticVersion | None
     release_notes: str
+
+    @classmethod
+    def get(cls) -> t.Self:
+        if serialized := os.getenv("RELEASE"):
+            return cls.model_validate_json(serialized)
+
+        raise Exception("Environment variable RELEASE is not set")
