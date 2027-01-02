@@ -119,15 +119,15 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.1.2",
-          "date": "2027-01-01T04:24:36Z",
-          "localizedDescription": "> \ud83d\udcc5 **Originally published on GitHub:** Wed, 30 Dec 2026 03:27:40 GMT\n> \ud83c\udff7\ufe0f  **Git tag created:** Wed, 30 Dec 2026 03:21:17 GMT\n\n## What's Changed\n* Add altstore.json to every release by @celsiusnarhwal in https://github.com/celsiusnarhwal/telephoto/pull/1\n* Release 0.1.2 by @celsiusnarhwal in https://github.com/celsiusnarhwal/telephoto/pull/2\n\n## New Contributors\n* @celsiusnarhwal made their first contribution in https://github.com/celsiusnarhwal/telephoto/pull/1\n\n**Full Changelog**: https://github.com/celsiusnarhwal/telephoto/compare/v0.1.1...v0.1.2",
-          "downloadURL": "https://git.seika.computer/celsiusnarhwal/telephoto/releases/download/v0.1.2/Telephoto.ipa",
-          "size": 1047921,
-          "sha256": "67ebede2a2d205fd3167a562f420878598e374a8d015cee19618f2192098b5fb",
+          "version": "0.2.0",
+          "date": "2027-01-01T18:41:38Z",
+          "localizedDescription": "> \ud83d\udcc5 **Originally published on GitHub:** Fri, 01 Jan 2027 18:40:17 GMT\n> \ud83c\udff7\ufe0f  **Git tag created:** Fri, 01 Jan 2027 18:39:45 GMT\n\n## What's Changed\n* Leave the icon out of releases by @celsiusnarhwal in https://github.com/celsiusnarhwal/telephoto/pull/3\n* Stop publishing altstore.json by @celsiusnarhwal in https://github.com/celsiusnarhwal/telephoto/pull/4\n* Add an option to open to a specific Apple TV by @celsiusnarhwal in https://github.com/celsiusnarhwal/telephoto/pull/5\n* Update AltSource on release, and release 0.2.0 by @celsiusnarhwal in https://github.com/celsiusnarhwal/telephoto/pull/6\n\n\n**Full Changelog**: https://github.com/celsiusnarhwal/telephoto/compare/v0.1.2...v0.2.0",
+          "downloadURL": "https://git.seika.computer/celsiusnarhwal/telephoto/releases/download/v0.2.0/Telephoto.ipa",
+          "size": 1052422,
+          "sha256": "ed0d9d5343146ae65f4881310a3e74d18b7776b5ff964a0e77d3ac79b2255cb9",
           "minOSVersion": "17.0",
-          "buildVersion": "9",
-          "marketingVersion": "0.1.2"
+          "buildVersion": "20",
+          "marketingVersion": "0.2.0"
         }
       ],
       "appPermissions": {
@@ -148,7 +148,7 @@
       "versions": [
         {
           "version": "2.1.0.33",
-          "date": "2027-01-01T04:13:04Z",
+          "date": "2027-01-01T17:52:23Z",
           "localizedDescription": "> \ud83d\udcc5 **Originally published on GitHub:** Fri, 01 Jan 2027 03:19:09 GMT\n> \ud83c\udff7\ufe0f  **Git tag created:** Fri, 01 Jan 2027 03:10:13 GMT\n\n- **App icon:** Dusk now keeps track of the icon you picked itself, so the App Icon menu marks the right one and picking Dusk should bring the default icon back on iPhone, iPad and Apple TV. If the system refuses a change, Dusk shows why. If you were already using another icon when you updated, pick one once so the menu catches up.\n- **Apple TV:** the scrubber glides about 30% less far after a flick.\n\n\nBuilt from main (`9d3a2726`), based on upstream Dusk 2.1.0. Unsigned; bundle IDs `com.celsiusnarhwal.dusk` (iOS/iPadOS, macOS) and `com.celsiusnarhwal.dusk.tvos` (tvOS).\n\nMac (macOS 26 or later): unzip `Dusk-macOS.zip` and move Dusk to Applications. macOS blocks the first launch because the app is not notarized; allow it in System Settings > Privacy & Security > Open Anyway.\n\nVersion 2.1.0.33, build 1.33. The AltStore source entries are in `altstore.json`.\n\n<!-- Release notes generated using configuration in .github/release.yml at 9d3a2726105b9892b23b94fd86baac46e773d79c -->\n\n## What's Changed\n* Apple TV player: shorten the scrub glide by @celsiusnarhwal in https://github.com/celsiusnarhwal/dusk-player/pull/93\n* Keep track of the picked app icon when the system doesn't by @celsiusnarhwal in https://github.com/celsiusnarhwal/dusk-player/pull/94\n\n\n**Full Changelog**: https://github.com/celsiusnarhwal/dusk-player/compare/v2.1.0-fork.32...v2.1.0-fork.33",
           "downloadURL": "https://git.seika.computer/celsiusnarhwal/dusk-player/releases/download/v2.1.0-fork.33/Dusk.ipa",
           "size": 92866692,
@@ -176,7 +176,7 @@
       "versions": [
         {
           "version": "2.1.0.33",
-          "date": "2027-01-01T17:47:04Z",
+          "date": "2027-01-01T17:52:30Z",
           "localizedDescription": "> \ud83d\udcc5 **Originally published on GitHub:** Fri, 01 Jan 2027 03:19:09 GMT\n> \ud83c\udff7\ufe0f  **Git tag created:** Fri, 01 Jan 2027 03:10:13 GMT\n\n- **App icon:** Dusk now keeps track of the icon you picked itself, so the App Icon menu marks the right one and picking Dusk should bring the default icon back on iPhone, iPad and Apple TV. If the system refuses a change, Dusk shows why. If you were already using another icon when you updated, pick one once so the menu catches up.\n- **Apple TV:** the scrubber glides about 30% less far after a flick.\n\n\nBuilt from main (`9d3a2726`), based on upstream Dusk 2.1.0. Unsigned; bundle IDs `com.celsiusnarhwal.dusk` (iOS/iPadOS, macOS) and `com.celsiusnarhwal.dusk.tvos` (tvOS).\n\nMac (macOS 26 or later): unzip `Dusk-macOS.zip` and move Dusk to Applications. macOS blocks the first launch because the app is not notarized; allow it in System Settings > Privacy & Security > Open Anyway.\n\nVersion 2.1.0.33, build 1.33. The AltStore source entries are in `altstore.json`.\n\n<!-- Release notes generated using configuration in .github/release.yml at 9d3a2726105b9892b23b94fd86baac46e773d79c -->\n\n## What's Changed\n* Apple TV player: shorten the scrub glide by @celsiusnarhwal in https://github.com/celsiusnarhwal/dusk-player/pull/93\n* Keep track of the picked app icon when the system doesn't by @celsiusnarhwal in https://github.com/celsiusnarhwal/dusk-player/pull/94\n\n\n**Full Changelog**: https://github.com/celsiusnarhwal/dusk-player/compare/v2.1.0-fork.32...v2.1.0-fork.33",
           "downloadURL": "https://git.seika.computer/celsiusnarhwal/dusk-player/releases/download/v2.1.0-fork.33/Dusk-tvOS.ipa",
           "size": 49197909,
@@ -187,12 +187,12 @@
         }
       ],
       "appPermissions": {
-        "entitlements": [
-          "com.apple.security.application-groups"
-        ],
         "privacy": {
           "NSLocalNetworkUsageDescription": "Dusk uses your local network to connect to media servers on your Wi-Fi."
-        }
+        },
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ]
       },
       "iconURL": "https://git.seika.computer/celsiusnarhwal/altsource/raw/branch/main/icons/com.celsiusnarhwal.dusk.tvos.png"
     },
@@ -206,24 +206,24 @@
       "category": "other",
       "versions": [
         {
-          "version": "1.7.6",
-          "date": "2027-01-01T04:24:39Z",
-          "localizedDescription": "> \ud83d\udcc5 **Originally published on GitHub:** Fri, 01 Jan 2027 00:10:24 GMT\n> \ud83c\udff7\ufe0f  **Git tag created:** Fri, 01 Jan 2027 00:05:23 GMT\n\n- An app keeps the capabilities it came signed with, such as HealthKit, where Apple allows them.\n- A certificate can sign under a custom App ID too.\n- Sources and All apps have a button that reads every source again.\n- The Search key hides the keyboard, and a refused Apple ID gets a clearer message.\n",
-          "downloadURL": "https://git.seika.computer/celsiusnarhwal/BariStore/releases/download/v1.7.6-standalone.1/BariStore.ipa",
-          "size": 23217680,
-          "sha256": "85fb93293d9c76477c983529c1a9edad07ff75ef2e4c29ceb2fc8ec344a8206d",
+          "version": "1.7.7",
+          "date": "2027-01-01T22:08:18Z",
+          "localizedDescription": "> \ud83d\udcc5 **Originally published on GitHub:** Fri, 01 Jan 2027 22:06:48 GMT\n> \ud83c\udff7\ufe0f  **Git tag created:** Fri, 01 Jan 2027 22:01:47 GMT\n\n- Signing in with an Apple ID works again after Apple's latest change.\n- A source that lists an app in several variants shows all of them, and updates follow the one you installed.\n- Options \u203a Loopback VPN \u203a Remote endpoint uses a loopback on another machine, such as your router.\n- Clearer messages when a download is a web page, and when the VPN's own address is in the way.\n",
+          "downloadURL": "https://git.seika.computer/celsiusnarhwal/BariStore/releases/download/v1.7.7-standalone.1/BariStore.ipa",
+          "size": 23248224,
+          "sha256": "b9fc2100adbff8f953d4bc1a08093c4d9fdfb1acc782973cee7b641dd4cf42ff",
           "minOSVersion": "17.4",
           "buildVersion": "1",
-          "marketingVersion": "1.7.6-standalone.1"
+          "marketingVersion": "1.7.7-standalone.1"
         }
       ],
       "appPermissions": {
+        "entitlements": [],
         "privacy": {
+          "NSMicrophoneUsageDescription": "To record a video you add to a report.",
           "NSLocalNetworkUsageDescription": "BariStore pairs with this device and installs apps on it over the local network.",
-          "NSCameraUsageDescription": "To take a picture you add to a report or use as an app's icon.",
-          "NSMicrophoneUsageDescription": "To record a video you add to a report."
-        },
-        "entitlements": []
+          "NSCameraUsageDescription": "To take a picture you add to a report or use as an app's icon."
+        }
       }
     },
     {
