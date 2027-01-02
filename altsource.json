@@ -120,7 +120,7 @@
       "versions": [
         {
           "version": "0.2.0",
-          "date": "2027-01-01T18:41:38Z",
+          "date": "2027-01-02T01:33:08Z",
           "localizedDescription": "> \ud83d\udcc5 **Originally published on GitHub:** Fri, 01 Jan 2027 18:40:17 GMT\n> \ud83c\udff7\ufe0f  **Git tag created:** Fri, 01 Jan 2027 18:39:45 GMT\n\n## What's Changed\n* Leave the icon out of releases by @celsiusnarhwal in https://github.com/celsiusnarhwal/telephoto/pull/3\n* Stop publishing altstore.json by @celsiusnarhwal in https://github.com/celsiusnarhwal/telephoto/pull/4\n* Add an option to open to a specific Apple TV by @celsiusnarhwal in https://github.com/celsiusnarhwal/telephoto/pull/5\n* Update AltSource on release, and release 0.2.0 by @celsiusnarhwal in https://github.com/celsiusnarhwal/telephoto/pull/6\n\n\n**Full Changelog**: https://github.com/celsiusnarhwal/telephoto/compare/v0.1.2...v0.2.0",
           "downloadURL": "https://git.seika.computer/celsiusnarhwal/telephoto/releases/download/v0.2.0/Telephoto.ipa",
           "size": 1052422,
